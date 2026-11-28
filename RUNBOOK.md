@@ -20,10 +20,11 @@ This branch (`pipeline`) holds the tooling and the content inventory. Finished v
 
 ## Slots (America/New_York, use the correct -05:00 / -04:00 offset)
 
-- TikTok: 9:00 AM, 12:00 PM, 4:00 PM (3 a day).
+- TikTok: 9:00 AM, 12:00 PM, 4:00 PM, 7:00 PM (4 a day; 7 PM evening slot added 2026-11-28 as a test, Hunter approved). Compare 7 PM posts' views/follows against the other slots in the daily summary after a week.
 - YouTube: 9:00 AM and 12:00 PM only. Buffer refused a 3rd YouTube post in one day ("maximum YouTube allows in a day (2)"). If that limit lifts, add 4:00 PM.
   - The YouTube limit is a ROLLING 24 h window and Buffer sends a few minutes late, so a plain 9 AM + 12 PM every day fails (failed 11-25 and 11-26). Rule: each YouTube post must be more than 24 h after the YouTube post two before it. With the 9 AM / 12 PM slots that is the repeating pattern "9+12, 12, 9" (4 posts per 3 days). See `youtube_spacing_rule` in inventory.json.
-- Buffer free plan: at most 10 scheduled posts per channel. Keep each channel 3 days ahead, no more.
+- Buffer free plan: at most 10 scheduled posts per channel. TikTok at 4/day: fill up to 10 scheduled (about 2.5 days ahead), never more. YouTube: keep 3 days ahead.
+- So each daily run needs 4 new TikTok episodes ready: keep at least 8 rendered-but-unscheduled TikTok episodes in the inventory (render the next story when fewer remain).
 
 ## Each day
 
@@ -31,7 +32,7 @@ This branch (`pipeline`) holds the tooling and the content inventory. Finished v
 2. Check yesterday's posts in Buffer (`get_post`); set status `published` + link, or handle errors.
 3. Pull stats (`get_post includeMetrics` / `get_aggregated_post_metrics`) into `stats`. Add `"fetched_at": "<ISO time>"` to each snapshot so views per hour is exact.
 4. Run `python3 -I scripts/trending.py inventory.json --write`. This scores every post and stores the `trending` block (see "Story selection").
-5. If fewer than 4 unscheduled rendered episodes remain, pick the next story by trending score (see "Story selection"): download, confirm license, plan cuts at scene changes (`ffmpeg ... select='gt(scene,0.3)'`) and subtitle gaps, 50-90 s each, end on a cliffhanger, make a cover with `scripts/cover.py` and render with `scripts/render.py --cover` (see "Follow prompts and covers"), push mp4s + cover PNGs to `media`, add episodes to the inventory. Add the new series to `series_meta` with its tags and `accent` colour.
+5. If fewer than 8 unscheduled rendered episodes remain, pick the next story by trending score (see "Story selection"): download, confirm license, plan cuts at scene changes (`ffmpeg ... select='gt(scene,0.3)'`) and subtitle gaps, 50-90 s each, end on a cliffhanger, make a cover with `scripts/cover.py` and render with `scripts/render.py --cover` (see "Follow prompts and covers"), push mp4s + cover PNGs to `media`, add episodes to the inventory. Add the new series to `series_meta` with its tags and `accent` colour.
 6. Fill free slots up to 3 days ahead per channel, in order.
 7. Commit `inventory.json` and post a short summary in the project thread (what was scheduled, any errors, the top 3 posts by trending score, and which story is next and why).
 
