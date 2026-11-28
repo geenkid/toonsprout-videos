@@ -85,7 +85,8 @@ Safe sources (Hunter suggested posting anything with a credit; Claude explained 
 - US public domain: everything published 1930 or earlier, plus 1930s-50s cartoons whose copyright wasn't renewed (Ub Iwerks ComiColor, Van Beuren Rainbow Parade, Fleischer Color Classics, Famous Studios Noveltoons, etc.).
 - Skip anything built on a still-trademarked character (Superman, Popeye, Betty Boop, Casper, Felix, Mickey, Bugs/Looney Tunes, Rudolph), anything Disney even if PD (Content ID claims), and archive.org items mislabelled as public domain (modern TV shows, Disney/Pixar, anime).
 - Silent films need a sound bed; a modern score uploaded with a silent film may be copyrighted. Only use a film's own audio if it is from the original release.
-- Network: only these archive.org storage hosts download from the cloud: `dn600307.us.archive.org`, `dn601207.us.archive.org`. To find usable items: run an `advancedsearch.php` query (e.g. `collection:classic_cartoons AND licenseurl:*publicdomain*`) and check each item's `archive.org/metadata/<id>` `d1`/`d2` for one of those hosts. Other hosts are refused until Hunter allows them in the environment's network settings.
+- Network: Hunter set the cloud environment to unrestricted internet access on 2026-11-28, so any archive.org storage host, Hugging Face (Whisper models for subtitles) and other film sources work. Find items with `archive.org/advancedsearch.php` (e.g. `collection:classic_cartoons AND licenseurl:*publicdomain*`), then `archive.org/metadata/<id>` for files.
+- Subtitles: for dialogue films, `pip install faster-whisper` and transcribe to SRT (model `small` or `medium`, English), check a few lines by eye, then pass the SRT to render.py.
 
 ## render.py
 

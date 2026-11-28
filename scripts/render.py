@@ -85,6 +85,14 @@ def fit(text, path, size, maxw=1000):
     return size
 title_fs = fit(A.title, FB, 92)
 hook_fs = fit(texts['hook'], F, 72, 960)
+# credit: one line if it fits at 26 px, else split into two lines at a sentence/comma break
+cr = A.credit
+if ImageFont.truetype(F, 26).getlength(cr) > 1000:
+    cuts = [m.end() for m in re.finditer(r'[.,;)] ', cr)] or [len(cr) // 2]
+    k = min(cuts, key=lambda c: abs(c - len(cr) / 2))
+    cr = cr[:k].strip() + '\n' + cr[k:].strip()
+open(f'{d}/credit.txt', 'w').write(cr)
+credit_fs = fit(cr, F, 26, 1000)
 E0 = round(D, 3)
 endon = f"enable='gte(t,{E0})'"
 fc = (
@@ -102,7 +110,7 @@ fc = (
     f"drawtext=fontfile={FB}:textfile={d}/end2.txt:fontsize=84:fontcolor=black:box=1:boxcolor=0xFFD54A:boxborderw=26:x=(w-tw)/2:y=860:{endon},"
     f"drawtext=fontfile={FB}:textfile={d}/end3.txt:fontsize=120:fontcolor=0xFFD54A:borderw=6:bordercolor=black:x=(w-tw)/2:y=1010:{endon},"
     f"drawtext=fontfile={F}:textfile={d}/end4.txt:fontsize=46:fontcolor=white:x=(w-tw)/2:y=1210:{endon},"
-    f"drawtext=fontfile={F}:textfile={d}/credit.txt:fontsize=26:fontcolor=white@0.7:x=(w-tw)/2:y=h-80,format=yuv420p[main];"
+    f"drawtext=fontfile={F}:textfile={d}/credit.txt:fontsize={credit_fs}:fontcolor=white@0.75:line_spacing=6:x=(w-tw)/2:y=h-50-th,format=yuv420p[main];"
     f"[0:a]aresample=48000,aformat=channel_layouts=stereo,loudnorm=I=-14:TP=-1.5,afade=t=out:st={max(D - 0.8, 0):.2f}:d=0.8,apad=whole_dur={D + A.endcard:.3f}[amain]"
 )
 inputs = ['-ss', str(start), '-t', f'{D:.3f}', '-i', A.src]
@@ -115,7 +123,7 @@ else:
     fc += ";[main]null[v];[amain]anull[aout]"
 subprocess.run(['ffmpeg', '-v', 'error', '-y', *inputs, '-filter_complex', fc,
                 '-map', '[v]', '-map', '[aout]', '-dn', '-map_chapters', '-1',
-                '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-maxrate', '3500k', '-bufsize', '7000k',
+                '-c:v', 'libx264', '-preset', 'fast', '-crf', '20', '-maxrate', '3500k', '-bufsize', '7000k',
                 '-profile:v', 'high', '-r', '24', '-c:a', 'aac', '-b:a', '160k', '-ac', '2',
                 '-movflags', '+faststart', A.out], check=True)
 print(A.out, 'ok')

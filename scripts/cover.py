@@ -88,14 +88,14 @@ def build(frame_path, title, part, total, out, accent):
         d.text(((W - tw) / 2, y), ln, font=f, fill='white', stroke_width=8, stroke_fill='black')
         y += f.size + 10
     # PART badge
-    label = f'PART {part}'
-    pf = ImageFont.truetype(BLACK, 190)
+    label = f'PART {part}' if total > 1 else 'FULL STORY'
+    pf = ImageFont.truetype(BLACK, 190 if total > 1 else 140)
     tw = d.textlength(label, font=pf)
     bx0, by0 = (W - tw) / 2 - 50, by + band_h - 150
     d.rounded_rectangle([bx0, by0, bx0 + tw + 100, by0 + 240], radius=48, fill=YELLOW, outline='black', width=8)
     d.text(((W - tw) / 2, by0 + 8), label, font=pf, fill='black')
     of = ImageFont.truetype(BOLD, 64)
-    s = f'of {total}' if part < total else 'FINALE'
+    s = f'of {total}' if part < total else ('FINALE' if total > 1 else 'in one video')
     tw = d.textlength(s, font=of)
     d.text(((W - tw) / 2, by0 + 270), s, font=of, fill='white', stroke_width=5, stroke_fill='black')
     # brand line
