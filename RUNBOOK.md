@@ -20,7 +20,8 @@ This branch (`pipeline`) holds the tooling and the content inventory. Finished v
 
 ## Slots (America/New_York, use the correct -05:00 / -04:00 offset)
 
-- TikTok: 9:00 AM, 12:00 PM, 4:00 PM, 7:00 PM (4 a day; 7 PM evening slot added 2026-11-28 as a test, Hunter approved). Compare 7 PM posts' views/follows against the other slots in the daily summary after a week.
+- TikTok: 9:00 AM, 12:00 PM, 4:00 PM, 7:00 PM (4 a day; 7 PM evening slot added 2026-11-28 as a test, Hunter approved).
+  - From 2026-11-29 the owner's daily routine targets 8 TikTok posts/day. Extra slots added on top of the four: 7:00 AM, 10:30 AM, 2:00 PM, 9:00 PM. Two series can run in parallel (one in the 9/12/4/7 slots, one in the extra slots); the paid plan lifted the 10-scheduled-post cap. At 8/day the channel uses about 8 rendered episodes a day, so render a new story every run. Compare 7 PM posts' views/follows against the other slots in the daily summary after a week.
 - YouTube: 9:00 AM and 12:00 PM only. Buffer refused a 3rd YouTube post in one day ("maximum YouTube allows in a day (2)"). If that limit lifts, add 4:00 PM.
   - The YouTube limit is a ROLLING 24 h window and Buffer sends a few minutes late, so a plain 9 AM + 12 PM every day fails (failed 11-25 and 11-26). Rule: each YouTube post must be more than 24 h after the YouTube post two before it. With the 9 AM / 12 PM slots that is the repeating pattern "9+12, 12, 9" (4 posts per 3 days). See `youtube_spacing_rule` in inventory.json.
 - Buffer free plan: at most 10 scheduled posts per channel. TikTok at 4/day: fill up to 10 scheduled (about 2.5 days ahead), never more. YouTube: keep 3 days ahead.
