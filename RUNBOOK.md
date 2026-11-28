@@ -31,7 +31,7 @@ This branch (`pipeline`) holds the tooling and the content inventory. Finished v
 2. Check yesterday's posts in Buffer (`get_post`); set status `published` + link, or handle errors.
 3. Pull stats (`get_post includeMetrics` / `get_aggregated_post_metrics`) into `stats`. Add `"fetched_at": "<ISO time>"` to each snapshot so views per hour is exact.
 4. Run `python3 -I scripts/trending.py inventory.json --write`. This scores every post and stores the `trending` block (see "Story selection").
-5. If fewer than 4 unscheduled rendered episodes remain, pick the next story by trending score (see "Story selection"): download, confirm license, plan cuts at scene changes (`ffmpeg ... select='gt(scene,0.3)'`) and subtitle gaps, 50-90 s each, end on a cliffhanger, render with `scripts/render.py`, push mp4s to `media`, add episodes to the inventory. Add the new series to `series_meta` with its tags.
+5. If fewer than 4 unscheduled rendered episodes remain, pick the next story by trending score (see "Story selection"): download, confirm license, plan cuts at scene changes (`ffmpeg ... select='gt(scene,0.3)'`) and subtitle gaps, 50-90 s each, end on a cliffhanger, make a cover with `scripts/cover.py` and render with `scripts/render.py --cover` (see "Follow prompts and covers"), push mp4s + cover PNGs to `media`, add episodes to the inventory. Add the new series to `series_meta` with its tags and `accent` colour.
 6. Fill free slots up to 3 days ahead per channel, in order.
 7. Commit `inventory.json` and post a short summary in the project thread (what was scheduled, any errors, the top 3 posts by trending score, and which story is next and why).
 
@@ -62,8 +62,37 @@ How to use it:
 - Keep the gap between parts of a series at 1-3 days (current schedule already does this).
 - Things Hunter can do by hand (the API can't): pin Part 1 of the current series on the TikTok profile, and reply to comments.
 
+## Follow prompts and covers (every episode, from 2026-11-28)
+
+Hunter's goal is followers, not just views. Every new episode gets all of this; `render.py` + `cover.py` do it automatically:
+
+- **Cover / profile grid.** `scripts/cover.py` makes a 1080x1920 branded cover: series title at the top, the most colourful sharp frame from the part in the middle (or `--at SECONDS` to pick a better moment, e.g. the scariest frame for a spooky Part 1), a big yellow `PART n` badge, `of N` / `FINALE`, and the line `TOONSPROUT · CLASSIC CARTOON STORIES` in the series accent colour. All text sits inside the centre 3:4 area the TikTok grid shows. Same layout for every series so the grid looks like one channel; the accent colour changes per series (`series_meta.<series>.accent`).
+- The cover is baked into the video as its first 3 frames (0.125 s). When creating the TikTok post, set the video asset `metadata.thumbnailOffset: 0` so Buffer/TikTok uses it as the cover. YouTube Shorts chooses its own thumbnail (Buffer can't set one for Shorts); the cover frame is still frame 0.
+- **First second:** hook text on screen immediately (question or threat, under 8 words).
+- **Progress bar** (thin yellow line at the bottom) so viewers see the part is short and stay.
+- **Halfway follow nudge:** yellow pill for 3 s at 50%: "Follow so you don't miss Part n+1" (finale: "Follow for a new story every day").
+- **Cliffhanger end card:** the last frame freezes for 2.5 s, dimmed, with "TO BE CONTINUED..." + "FOLLOW for PART n+1" + "Tap + on our profile picture →". Finale: "THE END" + "FOLLOW for a new story every day". So cut each part *just before* a reveal.
+- **Captions:** burned-in subtitles whenever an SRT exists. Speech-to-text is still blocked (huggingface.co refused), so prefer films with no dialogue, music-driven cartoons, or ones with SRT files.
+- **Post text:** one-line tease + question for comments + "Follow for Part n+1 👀" + 3-5 hashtags (#cartoon #animation #classiccartoons + genre tag, e.g. #spooky #halloween #fantasy). Every post text carries the credit line.
+- Episodes rendered before 2026-11-28 (Sintel, Sprite Fright, Big Buck Bunny, Caminandes, Elephants Dream) don't have these; don't re-render them, just let them finish.
+
+## Genres and sources
+
+Rotate genres so the channel isn't one note, then let the trending score decide which genres get more series: spooky/creepy classics, fantasy, funny animals, comedy/slapstick, adventure, weird/silent oddities, and seasonal (Christmas in December, Halloween in October).
+
+Safe sources (Hunter suggested posting anything with a credit; Claude explained on 2026-11-28 that a credit doesn't give rights and copyrighted clips get muted/struck, so the license rule stays):
+- Blender open movies (CC BY).
+- US public domain: everything published 1930 or earlier, plus 1930s-50s cartoons whose copyright wasn't renewed (Ub Iwerks ComiColor, Van Beuren Rainbow Parade, Fleischer Color Classics, Famous Studios Noveltoons, etc.).
+- Skip anything built on a still-trademarked character (Superman, Popeye, Betty Boop, Casper, Felix, Mickey, Bugs/Looney Tunes, Rudolph), anything Disney even if PD (Content ID claims), and archive.org items mislabelled as public domain (modern TV shows, Disney/Pixar, anime).
+- Silent films need a sound bed; a modern score uploaded with a silent film may be copyrighted. Only use a film's own audio if it is from the original release.
+- Network: Hunter set the cloud environment to unrestricted internet access on 2026-11-28, so any archive.org storage host, Hugging Face (Whisper models for subtitles) and other film sources work. Find items with `archive.org/advancedsearch.php` (e.g. `collection:classic_cartoons AND licenseurl:*publicdomain*`), then `archive.org/metadata/<id>` for files.
+- Subtitles: for dialogue films, `pip install faster-whisper` and transcribe to SRT (model `small` or `medium`, English), check a few lines by eye, then pass the SRT to render.py.
+
 ## render.py
 
-`python3 -I scripts/render.py SRC SRT START END TITLE "PART n of N" "Hook|line 2" "Credit line" OUT.mp4`
+```
+python3 -I scripts/cover.py SRC START END "TITLE" n N OUT_cover.png --accent RRGGBB [--at SECONDS]
+python3 -I scripts/render.py SRC SRT START END "TITLE" "PART n of N" "Hook|line 2" "Credit line" OUT.mp4 --cover OUT_cover.png
+```
 
-1080x1920, blurred background, burned subtitles, hook text for the first 3.5 s, H.264 capped at 3.5 Mbps so files stay under 100 MB. Use an empty SRT file for films with no dialogue.
+1080x1920, blurred background, burned subtitles, hook text for the first 3.5 s, progress bar, halfway follow nudge, 2.5 s end card, cover as the first frames, H.264 capped at 3.5 Mbps so files stay under 100 MB (an ~85 s part is ~40 MB). Use an empty SRT file for films with no dialogue. Final video length = END - START + 2.6 s. Look at a few frames (cover, 1 s, halfway, end card) before pushing.

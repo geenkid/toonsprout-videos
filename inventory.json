@@ -764,6 +764,531 @@
     "note": "YouTube order: Big Buck Bunny 1-3 and Caminandes come first"
    },
    "stats": {}
+  },
+  {
+   "id": "the-headless-horseman-1",
+   "series": "The Headless Horseman",
+   "part": 1,
+   "total": 6,
+   "source": "https://dn601207.us.archive.org/0/items/TheHeadlessHorseman/TheHeadlessHorseman1934.mp4",
+   "license": "Public domain (US): 1934 Ub Iwerks ComiColor cartoon, copyright not renewed. archive.org item also tagged CC BY 3.0 by uploader.",
+   "evidence": "https://archive.org/details/TheHeadlessHorseman (Ub Iwerks Cartoon, 1934; licenseurl creativecommons.org/licenses/by/3.0); ComiColor series is widely listed as public domain",
+   "credit": "\"The Headless Horseman\" (1934), Ub Iwerks / Celebrity Productions. Public domain, via archive.org/details/TheHeadlessHorseman",
+   "cut": [
+    26.5,
+    98.1
+   ],
+   "duration_s": 74.22,
+   "hook": "Never read this book|after dark...",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/headlesshorseman/hh_part1.mp4",
+   "cover_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/headlesshorseman/hh_part1_cover.png",
+   "style": "v2: cover frame 0 + progress bar + halfway follow nudge + end card",
+   "captions": "Original 1934 soundtrack, music with a little dialogue; no subtitles (speech-to-text was blocked when rendered)",
+   "youtube_title": "He read the cursed book (The Headless Horseman Part 1) #shorts",
+   "caption": "The Headless Horseman Part 1: Ichabod just read the one book you should never read in Sleepy Hollow... Would you believe the legend? \ud83d\udc7b Follow for Part 2 \ud83d\udc40 #cartoon #classiccartoons #spooky #animation #headlesshorseman\n\"The Headless Horseman\" (1934), Ub Iwerks / Celebrity Productions. Public domain, via archive.org/details/TheHeadlessHorseman",
+   "tiktok": {
+    "status": "scheduled",
+    "buffer_post_id": "6b0b01d5f8adb18796e91eec",
+    "due": "2026-11-30T09:00:00-05:00",
+    "thumbnail_offset_ms": 0
+   },
+   "youtube": {
+    "status": "rendered",
+    "note": "YouTube order: after Elephants Dream"
+   },
+   "stats": {}
+  },
+  {
+   "id": "the-headless-horseman-2",
+   "series": "The Headless Horseman",
+   "part": 2,
+   "total": 6,
+   "source": "https://dn601207.us.archive.org/0/items/TheHeadlessHorseman/TheHeadlessHorseman1934.mp4",
+   "license": "Public domain (US): 1934 Ub Iwerks ComiColor cartoon, copyright not renewed. archive.org item also tagged CC BY 3.0 by uploader.",
+   "evidence": "https://archive.org/details/TheHeadlessHorseman (Ub Iwerks Cartoon, 1934; licenseurl creativecommons.org/licenses/by/3.0); ComiColor series is widely listed as public domain",
+   "credit": "\"The Headless Horseman\" (1934), Ub Iwerks / Celebrity Productions. Public domain, via archive.org/details/TheHeadlessHorseman",
+   "cut": [
+    98.1,
+    209.4
+   ],
+   "duration_s": 113.96,
+   "hook": "He thinks he's|got the girl",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/headlesshorseman/hh_part2.mp4",
+   "cover_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/headlesshorseman/hh_part2_cover.png",
+   "style": "v2: cover frame 0 + progress bar + halfway follow nudge + end card",
+   "captions": "Original 1934 soundtrack, music with a little dialogue; no subtitles (speech-to-text was blocked when rendered)",
+   "youtube_title": "He thinks he's got the girl (The Headless Horseman Part 2) #shorts",
+   "caption": "The Headless Horseman Part 2: Ichabod is sure Katrina is his. Brom might disagree. Who's winning her heart? \ud83d\udc40 Follow for Part 3 \ud83d\udc40 #cartoon #classiccartoons #spooky #animation #headlesshorseman\n\"The Headless Horseman\" (1934), Ub Iwerks / Celebrity Productions. Public domain, via archive.org/details/TheHeadlessHorseman",
+   "tiktok": {
+    "status": "scheduled",
+    "buffer_post_id": "6b0b01e7f8adb18796e92510",
+    "due": "2026-11-30T12:00:00-05:00",
+    "thumbnail_offset_ms": 0
+   },
+   "youtube": {
+    "status": "rendered",
+    "note": "YouTube order: after Elephants Dream"
+   },
+   "stats": {}
+  },
+  {
+   "id": "the-headless-horseman-3",
+   "series": "The Headless Horseman",
+   "part": 3,
+   "total": 6,
+   "source": "https://dn601207.us.archive.org/0/items/TheHeadlessHorseman/TheHeadlessHorseman1934.mp4",
+   "license": "Public domain (US): 1934 Ub Iwerks ComiColor cartoon, copyright not renewed. archive.org item also tagged CC BY 3.0 by uploader.",
+   "evidence": "https://archive.org/details/TheHeadlessHorseman (Ub Iwerks Cartoon, 1934; licenseurl creativecommons.org/licenses/by/3.0); ComiColor series is widely listed as public domain",
+   "credit": "\"The Headless Horseman\" (1934), Ub Iwerks / Celebrity Productions. Public domain, via archive.org/details/TheHeadlessHorseman",
+   "cut": [
+    209.4,
+    284.7
+   ],
+   "duration_s": 77.92,
+   "hook": "Someone here|wants him gone",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/headlesshorseman/hh_part3.mp4",
+   "cover_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/headlesshorseman/hh_part3_cover.png",
+   "style": "v2: cover frame 0 + progress bar + halfway follow nudge + end card",
+   "captions": "Original 1934 soundtrack, music with a little dialogue; no subtitles (speech-to-text was blocked when rendered)",
+   "youtube_title": "Someone at this party wants him gone (The Headless Horseman Part 3) #shorts",
+   "caption": "The Headless Horseman Part 3: The party is on, but one guest is NOT happy. What would you do in Ichabod's shoes? Follow for Part 4 \ud83d\udc40 #cartoon #classiccartoons #spooky #animation #headlesshorseman\n\"The Headless Horseman\" (1934), Ub Iwerks / Celebrity Productions. Public domain, via archive.org/details/TheHeadlessHorseman",
+   "tiktok": {
+    "status": "scheduled",
+    "buffer_post_id": "6b0b01e8b0bf5e42476212ff",
+    "due": "2026-11-30T16:00:00-05:00",
+    "thumbnail_offset_ms": 0
+   },
+   "youtube": {
+    "status": "rendered",
+    "note": "YouTube order: after Elephants Dream"
+   },
+   "stats": {}
+  },
+  {
+   "id": "the-headless-horseman-4",
+   "series": "The Headless Horseman",
+   "part": 4,
+   "total": 6,
+   "source": "https://dn601207.us.archive.org/0/items/TheHeadlessHorseman/TheHeadlessHorseman1934.mp4",
+   "license": "Public domain (US): 1934 Ub Iwerks ComiColor cartoon, copyright not renewed. archive.org item also tagged CC BY 3.0 by uploader.",
+   "evidence": "https://archive.org/details/TheHeadlessHorseman (Ub Iwerks Cartoon, 1934; licenseurl creativecommons.org/licenses/by/3.0); ComiColor series is widely listed as public domain",
+   "credit": "\"The Headless Horseman\" (1934), Ub Iwerks / Celebrity Productions. Public domain, via archive.org/details/TheHeadlessHorseman",
+   "cut": [
+    284.7,
+    363.6
+   ],
+   "duration_s": 81.53,
+   "hook": "Brom has a|wicked plan...",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/headlesshorseman/hh_part4.mp4",
+   "cover_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/headlesshorseman/hh_part4_cover.png",
+   "style": "v2: cover frame 0 + progress bar + halfway follow nudge + end card",
+   "captions": "Original 1934 soundtrack, music with a little dialogue; no subtitles (speech-to-text was blocked when rendered)",
+   "youtube_title": "Brom's wicked plan (The Headless Horseman Part 4) #shorts",
+   "caption": "The Headless Horseman Part 4: Brom has a plan to get rid of Ichabod for good. What do you think it is? Follow for Part 5 \ud83d\udc40 #cartoon #classiccartoons #spooky #animation #headlesshorseman\n\"The Headless Horseman\" (1934), Ub Iwerks / Celebrity Productions. Public domain, via archive.org/details/TheHeadlessHorseman",
+   "tiktok": {
+    "status": "scheduled",
+    "buffer_post_id": "6b0b01e9b0bf5e424762133d",
+    "due": "2026-12-01T09:00:00-05:00",
+    "thumbnail_offset_ms": 0
+   },
+   "youtube": {
+    "status": "rendered",
+    "note": "YouTube order: after Elephants Dream"
+   },
+   "stats": {}
+  },
+  {
+   "id": "the-headless-horseman-5",
+   "series": "The Headless Horseman",
+   "part": 5,
+   "total": 6,
+   "source": "https://dn601207.us.archive.org/0/items/TheHeadlessHorseman/TheHeadlessHorseman1934.mp4",
+   "license": "Public domain (US): 1934 Ub Iwerks ComiColor cartoon, copyright not renewed. archive.org item also tagged CC BY 3.0 by uploader.",
+   "evidence": "https://archive.org/details/TheHeadlessHorseman (Ub Iwerks Cartoon, 1934; licenseurl creativecommons.org/licenses/by/3.0); ComiColor series is widely listed as public domain",
+   "credit": "\"The Headless Horseman\" (1934), Ub Iwerks / Celebrity Productions. Public domain, via archive.org/details/TheHeadlessHorseman",
+   "cut": [
+    363.6,
+    406.7
+   ],
+   "duration_s": 45.73,
+   "hook": "Don't take the road|through the woods",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/headlesshorseman/hh_part5.mp4",
+   "cover_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/headlesshorseman/hh_part5_cover.png",
+   "style": "v2: cover frame 0 + progress bar + halfway follow nudge + end card",
+   "captions": "Original 1934 soundtrack, music with a little dialogue; no subtitles (speech-to-text was blocked when rendered)",
+   "youtube_title": "Don't take the road through the woods (The Headless Horseman Part 5) #shorts",
+   "caption": "The Headless Horseman Part 5: Midnight. Alone. The road through the haunted woods. Would you go? \ud83c\udf32 Follow for Part 6 \ud83d\udc40 #cartoon #classiccartoons #spooky #animation #headlesshorseman\n\"The Headless Horseman\" (1934), Ub Iwerks / Celebrity Productions. Public domain, via archive.org/details/TheHeadlessHorseman",
+   "tiktok": {
+    "status": "scheduled",
+    "buffer_post_id": "6b0b01eaf8adb18796e92976",
+    "due": "2026-12-01T12:00:00-05:00",
+    "thumbnail_offset_ms": 0
+   },
+   "youtube": {
+    "status": "rendered",
+    "note": "YouTube order: after Elephants Dream"
+   },
+   "stats": {}
+  },
+  {
+   "id": "the-headless-horseman-6",
+   "series": "The Headless Horseman",
+   "part": 6,
+   "total": 6,
+   "source": "https://dn601207.us.archive.org/0/items/TheHeadlessHorseman/TheHeadlessHorseman1934.mp4",
+   "license": "Public domain (US): 1934 Ub Iwerks ComiColor cartoon, copyright not renewed. archive.org item also tagged CC BY 3.0 by uploader.",
+   "evidence": "https://archive.org/details/TheHeadlessHorseman (Ub Iwerks Cartoon, 1934; licenseurl creativecommons.org/licenses/by/3.0); ComiColor series is widely listed as public domain",
+   "credit": "\"The Headless Horseman\" (1934), Ub Iwerks / Celebrity Productions. Public domain, via archive.org/details/TheHeadlessHorseman",
+   "cut": [
+    406.7,
+    503.5
+   ],
+   "duration_s": 99.42,
+   "hook": "The Headless Horseman|is coming!",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/headlesshorseman/hh_part6.mp4",
+   "cover_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/headlesshorseman/hh_part6_cover.png",
+   "style": "v2: cover frame 0 + progress bar + halfway follow nudge + end card",
+   "captions": "Original 1934 soundtrack, music with a little dialogue; no subtitles (speech-to-text was blocked when rendered)",
+   "youtube_title": "The Headless Horseman is coming! (The Headless Horseman Part 6, finale) #shorts",
+   "caption": "The Headless Horseman Part 6 (finale): The Headless Horseman rides! Did you see that ending coming? \ud83c\udf83 Follow for a new story every day! #cartoon #classiccartoons #spooky #animation #headlesshorseman\n\"The Headless Horseman\" (1934), Ub Iwerks / Celebrity Productions. Public domain, via archive.org/details/TheHeadlessHorseman",
+   "tiktok": {
+    "status": "rendered"
+   },
+   "youtube": {
+    "status": "rendered",
+    "note": "YouTube order: after Elephants Dream"
+   },
+   "stats": {}
+  },
+  {
+   "id": "wing-it-1",
+   "series": "Wing It!",
+   "part": 1,
+   "total": 2,
+   "source": "https://ia803106.us.archive.org/32/items/wing_it/wing_it.mp4",
+   "license": "CC BY 4.0",
+   "evidence": "https://archive.org/details/wing_it (licenseurl CC BY 4.0, creator Blender Studio); studio.blender.org/projects/wing-it/",
+   "credit": "\"Wing It!\" (c) Blender Studio, studio.blender.org. CC BY 4.0 (creativecommons.org/licenses/by/4.0)",
+   "cut": [
+    4.0,
+    89.6
+   ],
+   "duration_s": 88.22,
+   "hook": "A cat, a dog|and a homemade rocket",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/wingit/wingit_part1.mp4",
+   "cover_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/wingit/wingit_part1_cover.png",
+   "style": "v2: cover frame 0 + progress bar + halfway follow nudge + end card",
+   "captions": "No dialogue",
+   "youtube_title": "A cat, a dog and a homemade rocket (Wing It! Part 1) #shorts",
+   "caption": "Wing It! Part 1: A cat and a dog build a rocket out of junk. Would you get in? \ud83d\ude80 Follow for Part 2 \ud83d\udc40 #cartoon #animation #funnyanimals #cat #dog\n\"Wing It!\" (c) Blender Studio, studio.blender.org. CC BY 4.0 (creativecommons.org/licenses/by/4.0)",
+   "tiktok": {
+    "status": "rendered"
+   },
+   "youtube": {
+    "status": "rendered",
+    "note": "YouTube order: after Elephants Dream"
+   },
+   "stats": {}
+  },
+  {
+   "id": "wing-it-2",
+   "series": "Wing It!",
+   "part": 2,
+   "total": 2,
+   "source": "https://ia803106.us.archive.org/32/items/wing_it/wing_it.mp4",
+   "license": "CC BY 4.0",
+   "evidence": "https://archive.org/details/wing_it (licenseurl CC BY 4.0, creator Blender Studio); studio.blender.org/projects/wing-it/",
+   "credit": "\"Wing It!\" (c) Blender Studio, studio.blender.org. CC BY 4.0 (creativecommons.org/licenses/by/4.0)",
+   "cut": [
+    89.6,
+    182.6
+   ],
+   "duration_s": 95.62,
+   "hook": "What could|possibly go wrong?",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/wingit/wingit_part2.mp4",
+   "cover_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/wingit/wingit_part2_cover.png",
+   "style": "v2: cover frame 0 + progress bar + halfway follow nudge + end card",
+   "captions": "No dialogue",
+   "youtube_title": "What could possibly go wrong? (Wing It! Part 2, finale) #shorts",
+   "caption": "Wing It! Part 2 (finale): Liftoff! Is this going to end well? \ud83d\ude02 Follow for a new story every day! #cartoon #animation #funnyanimals #cat #dog\n\"Wing It!\" (c) Blender Studio, studio.blender.org. CC BY 4.0 (creativecommons.org/licenses/by/4.0)",
+   "tiktok": {
+    "status": "rendered"
+   },
+   "youtube": {
+    "status": "rendered",
+    "note": "YouTube order: after Elephants Dream"
+   },
+   "stats": {}
+  },
+  {
+   "id": "the-sunshine-makers-1",
+   "series": "The Sunshine Makers",
+   "part": 1,
+   "total": 6,
+   "source": "https://dn601207.us.archive.org/0/items/The_Sunshine_Makers_1935/The_Sunshine_Makers_1935.avi",
+   "license": "Public domain (US): 1935 Van Beuren Studios cartoon, copyright not renewed. Sponsor title/end cards (Borden's) are cut out.",
+   "evidence": "https://archive.org/details/The_Sunshine_Makers_1935 (Van Beuren Studios, 1935); widely listed as a public-domain cartoon",
+   "credit": "\"The Sunshine Makers\" (1935), Van Beuren Studios. Public domain, via archive.org/details/The_Sunshine_Makers_1935",
+   "cut": [
+    18,
+    98.0
+   ],
+   "duration_s": 82.62,
+   "hook": "They bottle|sunshine?!",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/sunshinemakers/sm_part1.mp4",
+   "cover_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/sunshinemakers/sm_part1_cover.png",
+   "style": "v2: cover frame 0 + progress bar + halfway follow nudge + end card",
+   "captions": "No dialogue",
+   "youtube_title": "These gnomes bottle sunshine (The Sunshine Makers Part 1) #shorts",
+   "caption": "The Sunshine Makers Part 1: A village of gnomes that bottles SUNSHINE. What would you put in a bottle? \u2600\ufe0f Follow for Part 2 \ud83d\udc40 #cartoon #classiccartoons #fantasy #animation #gnomes\n\"The Sunshine Makers\" (1935), Van Beuren Studios. Public domain, via archive.org/details/The_Sunshine_Makers_1935",
+   "tiktok": {
+    "status": "rendered"
+   },
+   "youtube": {
+    "status": "rendered",
+    "note": "YouTube order: after Elephants Dream"
+   },
+   "stats": {}
+  },
+  {
+   "id": "the-sunshine-makers-2",
+   "series": "The Sunshine Makers",
+   "part": 2,
+   "total": 6,
+   "source": "https://dn601207.us.archive.org/0/items/The_Sunshine_Makers_1935/The_Sunshine_Makers_1935.avi",
+   "license": "Public domain (US): 1935 Van Beuren Studios cartoon, copyright not renewed. Sponsor title/end cards (Borden's) are cut out.",
+   "evidence": "https://archive.org/details/The_Sunshine_Makers_1935 (Van Beuren Studios, 1935); widely listed as a public-domain cartoon",
+   "credit": "\"The Sunshine Makers\" (1935), Van Beuren Studios. Public domain, via archive.org/details/The_Sunshine_Makers_1935",
+   "cut": [
+    98.0,
+    170.3
+   ],
+   "duration_s": 74.92,
+   "hook": "Something is watching|from the woods",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/sunshinemakers/sm_part2.mp4",
+   "cover_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/sunshinemakers/sm_part2_cover.png",
+   "style": "v2: cover frame 0 + progress bar + halfway follow nudge + end card",
+   "captions": "No dialogue",
+   "youtube_title": "Something watches from the dark woods (The Sunshine Makers Part 2) #shorts",
+   "caption": "The Sunshine Makers Part 2: Deep in the dark woods, someone is watching the gnomes... Who do you think it is? \ud83d\udc40 Follow for Part 3 \ud83d\udc40 #cartoon #classiccartoons #fantasy #animation #gnomes\n\"The Sunshine Makers\" (1935), Van Beuren Studios. Public domain, via archive.org/details/The_Sunshine_Makers_1935",
+   "tiktok": {
+    "status": "rendered"
+   },
+   "youtube": {
+    "status": "rendered",
+    "note": "YouTube order: after Elephants Dream"
+   },
+   "stats": {}
+  },
+  {
+   "id": "the-sunshine-makers-3",
+   "series": "The Sunshine Makers",
+   "part": 3,
+   "total": 6,
+   "source": "https://dn601207.us.archive.org/0/items/The_Sunshine_Makers_1935/The_Sunshine_Makers_1935.avi",
+   "license": "Public domain (US): 1935 Van Beuren Studios cartoon, copyright not renewed. Sponsor title/end cards (Borden's) are cut out.",
+   "evidence": "https://archive.org/details/The_Sunshine_Makers_1935 (Van Beuren Studios, 1935); widely listed as a public-domain cartoon",
+   "credit": "\"The Sunshine Makers\" (1935), Van Beuren Studios. Public domain, via archive.org/details/The_Sunshine_Makers_1935",
+   "cut": [
+    170.3,
+    253.9
+   ],
+   "duration_s": 86.22,
+   "hook": "The goblins|HATE happiness",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/sunshinemakers/sm_part3.mp4",
+   "cover_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/sunshinemakers/sm_part3_cover.png",
+   "style": "v2: cover frame 0 + progress bar + halfway follow nudge + end card",
+   "captions": "No dialogue",
+   "youtube_title": "The goblins HATE happiness (The Sunshine Makers Part 3) #shorts",
+   "caption": "The Sunshine Makers Part 3: Meet the goblins. They can't stand anything happy. Team gnome or team goblin? Follow for Part 4 \ud83d\udc40 #cartoon #classiccartoons #fantasy #animation #gnomes\n\"The Sunshine Makers\" (1935), Van Beuren Studios. Public domain, via archive.org/details/The_Sunshine_Makers_1935",
+   "tiktok": {
+    "status": "rendered"
+   },
+   "youtube": {
+    "status": "rendered",
+    "note": "YouTube order: after Elephants Dream"
+   },
+   "stats": {}
+  },
+  {
+   "id": "the-sunshine-makers-4",
+   "series": "The Sunshine Makers",
+   "part": 4,
+   "total": 6,
+   "source": "https://dn601207.us.archive.org/0/items/The_Sunshine_Makers_1935/The_Sunshine_Makers_1935.avi",
+   "license": "Public domain (US): 1935 Van Beuren Studios cartoon, copyright not renewed. Sponsor title/end cards (Borden's) are cut out.",
+   "evidence": "https://archive.org/details/The_Sunshine_Makers_1935 (Van Beuren Studios, 1935); widely listed as a public-domain cartoon",
+   "credit": "\"The Sunshine Makers\" (1935), Van Beuren Studios. Public domain, via archive.org/details/The_Sunshine_Makers_1935",
+   "cut": [
+    253.9,
+    333.4
+   ],
+   "duration_s": 82.12,
+   "hook": "The goblins|attack!",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/sunshinemakers/sm_part4.mp4",
+   "cover_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/sunshinemakers/sm_part4_cover.png",
+   "style": "v2: cover frame 0 + progress bar + halfway follow nudge + end card",
+   "captions": "No dialogue",
+   "youtube_title": "The goblins attack! (The Sunshine Makers Part 4) #shorts",
+   "caption": "The Sunshine Makers Part 4: The goblins are coming for the gnome village! How would you fight back? Follow for Part 5 \ud83d\udc40 #cartoon #classiccartoons #fantasy #animation #gnomes\n\"The Sunshine Makers\" (1935), Van Beuren Studios. Public domain, via archive.org/details/The_Sunshine_Makers_1935",
+   "tiktok": {
+    "status": "rendered"
+   },
+   "youtube": {
+    "status": "rendered",
+    "note": "YouTube order: after Elephants Dream"
+   },
+   "stats": {}
+  },
+  {
+   "id": "the-sunshine-makers-5",
+   "series": "The Sunshine Makers",
+   "part": 5,
+   "total": 6,
+   "source": "https://dn601207.us.archive.org/0/items/The_Sunshine_Makers_1935/The_Sunshine_Makers_1935.avi",
+   "license": "Public domain (US): 1935 Van Beuren Studios cartoon, copyright not renewed. Sponsor title/end cards (Borden's) are cut out.",
+   "evidence": "https://archive.org/details/The_Sunshine_Makers_1935 (Van Beuren Studios, 1935); widely listed as a public-domain cartoon",
+   "credit": "\"The Sunshine Makers\" (1935), Van Beuren Studios. Public domain, via archive.org/details/The_Sunshine_Makers_1935",
+   "cut": [
+    333.4,
+    409.1
+   ],
+   "duration_s": 78.33,
+   "hook": "Gnomes vs goblins:|who wins?",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/sunshinemakers/sm_part5.mp4",
+   "cover_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/sunshinemakers/sm_part5_cover.png",
+   "style": "v2: cover frame 0 + progress bar + halfway follow nudge + end card",
+   "captions": "No dialogue",
+   "youtube_title": "Gnomes vs goblins: who wins? (The Sunshine Makers Part 5) #shorts",
+   "caption": "The Sunshine Makers Part 5: Gnomes vs goblins: the battle is ON. Who are you rooting for? \u2694\ufe0f Follow for Part 6 \ud83d\udc40 #cartoon #classiccartoons #fantasy #animation #gnomes\n\"The Sunshine Makers\" (1935), Van Beuren Studios. Public domain, via archive.org/details/The_Sunshine_Makers_1935",
+   "tiktok": {
+    "status": "rendered"
+   },
+   "youtube": {
+    "status": "rendered",
+    "note": "YouTube order: after Elephants Dream"
+   },
+   "stats": {}
+  },
+  {
+   "id": "the-sunshine-makers-6",
+   "series": "The Sunshine Makers",
+   "part": 6,
+   "total": 6,
+   "source": "https://dn601207.us.archive.org/0/items/The_Sunshine_Makers_1935/The_Sunshine_Makers_1935.avi",
+   "license": "Public domain (US): 1935 Van Beuren Studios cartoon, copyright not renewed. Sponsor title/end cards (Borden's) are cut out.",
+   "evidence": "https://archive.org/details/The_Sunshine_Makers_1935 (Van Beuren Studios, 1935); widely listed as a public-domain cartoon",
+   "credit": "\"The Sunshine Makers\" (1935), Van Beuren Studios. Public domain, via archive.org/details/The_Sunshine_Makers_1935",
+   "cut": [
+    409.1,
+    453.5
+   ],
+   "duration_s": 47.04,
+   "hook": "You won't guess|how this ends",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/sunshinemakers/sm_part6.mp4",
+   "cover_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/sunshinemakers/sm_part6_cover.png",
+   "style": "v2: cover frame 0 + progress bar + halfway follow nudge + end card",
+   "captions": "No dialogue",
+   "youtube_title": "You won't guess how this ends (The Sunshine Makers Part 6, finale) #shorts",
+   "caption": "The Sunshine Makers Part 6 (finale): The ending of this 1935 cartoon... did you see it coming? \ud83d\ude02 Follow for a new story every day! #cartoon #classiccartoons #fantasy #animation #gnomes\n\"The Sunshine Makers\" (1935), Van Beuren Studios. Public domain, via archive.org/details/The_Sunshine_Makers_1935",
+   "tiktok": {
+    "status": "rendered"
+   },
+   "youtube": {
+    "status": "rendered",
+    "note": "YouTube order: after Elephants Dream"
+   },
+   "stats": {}
+  },
+  {
+   "id": "caminandes-llama-drama-1",
+   "series": "Caminandes: Llama Drama",
+   "part": 1,
+   "total": 1,
+   "source": "https://dn600203.us.archive.org/0/items/Caminandes1LlamaDrama/01_llama_drama_1080p.mp4",
+   "license": "CC BY 3.0",
+   "evidence": "https://archive.org/details/Caminandes1LlamaDrama (licenseurl CC BY 3.0); Blender Foundation, caminandes.com",
+   "credit": "\"Caminandes: Llama Drama\" (c) Blender Foundation, caminandes.com. CC BY 3.0 (creativecommons.org/licenses/by/3.0)",
+   "cut": [
+    1.5,
+    74.0
+   ],
+   "duration_s": 75.12,
+   "hook": "This llama just wants|to cross the road",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/caminandes/llamadrama_part1.mp4",
+   "cover_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/caminandes/llamadrama_part1_cover.png",
+   "style": "v2: cover frame 0 + progress bar + halfway follow nudge + end card",
+   "captions": "No dialogue",
+   "youtube_title": "This llama just wants to cross the road (Caminandes: Llama Drama) #shorts",
+   "caption": "Caminandes: Llama Drama: Koro the llama has ONE goal: get across the road. How hard can it be? \ud83e\udd99 Follow for a new story every day! #cartoon #animation #funnyanimals #llama #comedy\n\"Caminandes: Llama Drama\" (c) Blender Foundation, caminandes.com. CC BY 3.0 (creativecommons.org/licenses/by/3.0)",
+   "tiktok": {
+    "status": "rendered"
+   },
+   "youtube": {
+    "status": "rendered",
+    "note": "YouTube order: after Elephants Dream"
+   },
+   "stats": {}
+  },
+  {
+   "id": "caminandes-llamigos-1",
+   "series": "Caminandes: Llamigos",
+   "part": 1,
+   "total": 2,
+   "source": "https://dn800304.us.archive.org/0/items/CaminandesLlamigos/Caminandes_%20Llamigos-1080p.mp4",
+   "license": "CC BY 3.0",
+   "evidence": "https://archive.org/details/CaminandesLlamigos (licenseurl CC BY 3.0); Blender Foundation, caminandes.com",
+   "credit": "\"Caminandes: Llamigos\" (c) Blender Foundation, caminandes.com. CC BY 3.0 (creativecommons.org/licenses/by/3.0)",
+   "cut": [
+    1.0,
+    66.4
+   ],
+   "duration_s": 68.03,
+   "hook": "Llama vs penguin:|one berry left",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/caminandes/llamigos_part1.mp4",
+   "cover_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/caminandes/llamigos_part1_cover.png",
+   "style": "v2: cover frame 0 + progress bar + halfway follow nudge + end card",
+   "captions": "No dialogue",
+   "youtube_title": "Llama vs penguin: one berry left (Caminandes: Llamigos Part 1) #shorts",
+   "caption": "Caminandes: Llamigos Part 1: A hungry llama, a sneaky penguin, and one last berry. Who gets it? \ud83e\udd99\ud83d\udc27 Follow for Part 2 \ud83d\udc40 #cartoon #animation #funnyanimals #llama #penguin\n\"Caminandes: Llamigos\" (c) Blender Foundation, caminandes.com. CC BY 3.0 (creativecommons.org/licenses/by/3.0)",
+   "tiktok": {
+    "status": "rendered"
+   },
+   "youtube": {
+    "status": "rendered",
+    "note": "YouTube order: after Elephants Dream"
+   },
+   "stats": {}
+  },
+  {
+   "id": "caminandes-llamigos-2",
+   "series": "Caminandes: Llamigos",
+   "part": 2,
+   "total": 2,
+   "source": "https://dn800304.us.archive.org/0/items/CaminandesLlamigos/Caminandes_%20Llamigos-1080p.mp4",
+   "license": "CC BY 3.0",
+   "evidence": "https://archive.org/details/CaminandesLlamigos (licenseurl CC BY 3.0); Blender Foundation, caminandes.com",
+   "credit": "\"Caminandes: Llamigos\" (c) Blender Foundation, caminandes.com. CC BY 3.0 (creativecommons.org/licenses/by/3.0)",
+   "cut": [
+    66.4,
+    135.5
+   ],
+   "duration_s": 71.72,
+   "hook": "Where did|they go?!",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/caminandes/llamigos_part2.mp4",
+   "cover_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/caminandes/llamigos_part2_cover.png",
+   "style": "v2: cover frame 0 + progress bar + halfway follow nudge + end card",
+   "captions": "No dialogue",
+   "youtube_title": "Where did they go?! (Caminandes: Llamigos Part 2, finale) #shorts",
+   "caption": "Caminandes: Llamigos Part 2 (finale): They fell WHERE?! Who are you rooting for now? Follow for a new story every day! #cartoon #animation #funnyanimals #llama #penguin\n\"Caminandes: Llamigos\" (c) Blender Foundation, caminandes.com. CC BY 3.0 (creativecommons.org/licenses/by/3.0)",
+   "tiktok": {
+    "status": "rendered"
+   },
+   "youtube": {
+    "status": "rendered",
+    "note": "YouTube order: after Elephants Dream"
+   },
+   "stats": {}
   }
  ],
  "test_posts": [
@@ -788,39 +1313,11 @@
    "evidence": "https://archive.org/details/BBOGulliversTravels1939 (licenseurl publicdomain/mark/1.0)",
    "notes": "76 min, ~25 parts; needs speech-to-text subtitles (faster-whisper; model download needs huggingface.co allowed)",
    "genre": "episodic cartoon adventure",
-   "blocked": "2026-11-25: huggingface.co is refused by the network proxy, so the Whisper model can't download. Needs huggingface.co allowed in the environment, or a decision to post without dialogue subtitles.",
+   "blocked": "2026-11-28: huggingface.co is now allowed in the environment; try faster-whisper (pip) for subtitles. If the model still can not download, report it.",
    "tags": [
     "classic-cartoon",
     "adventure",
     "dialogue"
-   ]
-  },
-  {
-   "series": "Caminandes: Llama Drama",
-   "download": "https://download.blender.org/demo/movies/caminandes_llama_drama.mp4.zip (confirm path)",
-   "license": "CC BY 3.0 (confirm on end card)",
-   "evidence": "Blender Foundation / caminandes.org",
-   "notes": "~1.5 min, one episode, no dialogue",
-   "genre": "funny animal",
-   "blocked": "2026-11-26: not on download.blender.org. Found on archive.org (Caminandes1LlamaDrama on dn600203, CaminandesLlamigos on dn800304, both CC BY 3.0) but those storage hosts are refused by the network proxy.",
-   "tags": [
-    "funny-animal",
-    "comedy",
-    "no-dialogue"
-   ]
-  },
-  {
-   "series": "Caminandes: Llamigos",
-   "download": "https://studio.blender.org/films/caminandes-3/ (find direct file)",
-   "license": "CC BY 4.0 (confirm)",
-   "evidence": "Blender Studio",
-   "notes": "~2.5 min, one episode, no dialogue",
-   "genre": "funny animal",
-   "blocked": "2026-11-26: not on download.blender.org. Found on archive.org (Caminandes1LlamaDrama on dn600203, CaminandesLlamigos on dn800304, both CC BY 3.0) but those storage hosts are refused by the network proxy.",
-   "tags": [
-    "funny-animal",
-    "comedy",
-    "no-dialogue"
    ]
   },
   {
@@ -830,25 +1327,11 @@
    "evidence": "https://archive.org/details/CosmosLaundromatFirstCycle (licenseurl CC BY 4.0, creator Blender Foundation)",
    "notes": "~12 min, ~5 parts, English subtitles included",
    "genre": "surreal comedy/drama",
-   "blocked": "2026-11-26: dn600201.us.archive.org refused by the network proxy",
+   "blocked": "2026-11-28: host now allowed (dn600201). Unblocked; surreal tag scores low, so pick only if its score rises.",
    "tags": [
     "surreal",
     "funny-animal",
     "dialogue"
-   ]
-  },
-  {
-   "series": "Wing It!",
-   "download": "https://ia803106.us.archive.org/32/items/wing_it/wing_it.mp4",
-   "license": "CC BY 4.0",
-   "evidence": "https://archive.org/details/wing_it (licenseurl CC BY 4.0, creator Blender Studio); confirm on studio.blender.org end card",
-   "notes": "~4 min, 2 parts, no dialogue",
-   "genre": "funny animal",
-   "blocked": "2026-11-26: ia803106.us.archive.org refused by the network proxy",
-   "tags": [
-    "funny-animal",
-    "comedy",
-    "no-dialogue"
    ]
   },
   {
@@ -904,6 +1387,38 @@
     "no-dialogue"
    ],
    "added": "2026-11-28 by trending-score thread, license not yet confirmed"
+  },
+  {
+   "series": "How a Mosquito Operates (1912)",
+   "download": "https://dn600307.us.archive.org/0/items/WinsorMcCay1912HowAMosquitoOperates/Winsor_McCay_(1912)_How_a_Mosquito_Operates.mp4",
+   "license": "Public domain (1912, Winsor McCay)",
+   "evidence": "https://archive.org/details/WinsorMcCay1912HowAMosquitoOperates (Public Domain Mark 1.0)",
+   "notes": "6 min, silent with intertitles, ~4 parts. File has NO audio track: needs a public-domain sound bed (e.g. a pre-1926 recording or audio from a PD cartoon) before posting.",
+   "genre": "creepy-funny creature",
+   "tags": [
+    "creature",
+    "comedy",
+    "weird",
+    "no-dialogue"
+   ],
+   "blocked": "2026-11-28: needs a public-domain music bed",
+   "added": "2026-11-28"
+  },
+  {
+   "series": "The Cameraman's Revenge (1912)",
+   "download": "https://dn600307.us.archive.org/0/items/TheCameramansRevenge/TheCameramansRevenge.mp4",
+   "license": "Public domain (1912, Ladislas Starevich); archive item CC0",
+   "evidence": "https://archive.org/details/TheCameramansRevenge",
+   "notes": "12.8 min stop-motion with real beetles, ~8 parts, great hook ('these are REAL bugs'). Its soundtrack is an unknown modern score: replace it with a public-domain sound bed before posting.",
+   "genre": "weird stop-motion comedy",
+   "tags": [
+    "weird",
+    "creature",
+    "comedy",
+    "no-dialogue"
+   ],
+   "blocked": "2026-11-28: soundtrack of unknown copyright, needs a public-domain music bed",
+   "added": "2026-11-28"
   }
  ],
  "youtube_spacing_rule": "YouTube (via Buffer) allows 2 posts per ROLLING 24 h, and Buffer sends a few minutes late. Each YouTube post must be more than 24 h after the YouTube post two before it. Using only the 9 AM / 12 PM slots that gives the pattern 9+12, 12, 9, 9+12, 12, 9 ... (4 posts per 3 days). Example from 2026-11-27: 27th 9+12, 28th 12, 29th 9, 30th 9+12, Dec 1 12, Dec 2 9.",
@@ -949,6 +1464,52 @@
     "surreal",
     "dialogue"
    ]
+  },
+  "The Headless Horseman": {
+   "tags": [
+    "spooky",
+    "classic-cartoon",
+    "comedy"
+   ],
+   "accent": "FF8A3D",
+   "added": "2026-11-28"
+  },
+  "Wing It!": {
+   "tags": [
+    "funny-animal",
+    "comedy",
+    "no-dialogue"
+   ],
+   "accent": "FF5A5A",
+   "added": "2026-11-28"
+  },
+  "Caminandes: Llama Drama": {
+   "tags": [
+    "funny-animal",
+    "comedy",
+    "no-dialogue"
+   ],
+   "accent": "F2A33A",
+   "added": "2026-11-28"
+  },
+  "Caminandes: Llamigos": {
+   "tags": [
+    "funny-animal",
+    "comedy",
+    "no-dialogue"
+   ],
+   "accent": "7FD3F7",
+   "added": "2026-11-28"
+  },
+  "The Sunshine Makers": {
+   "tags": [
+    "fantasy",
+    "classic-cartoon",
+    "creature",
+    "no-dialogue"
+   ],
+   "accent": "6EC6FF",
+   "added": "2026-11-28"
   }
  },
  "tag_priors": {
@@ -964,7 +1525,9 @@
   "dialogue": 50,
   "classic-cartoon": 50,
   "adventure": 50,
-  "surreal": 35
+  "surreal": 35,
+  "seasonal": 65,
+  "weird": 50
  },
  "trending": {
   "computed_at": "2026-11-28T02:44+00:00",
