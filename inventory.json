@@ -705,7 +705,7 @@
    "tiktok": {
     "status": "scheduled",
     "buffer_post_id": "6b0a3faceada83daa6bbbe11",
-    "due": "2026-11-29T09:00:00-05:00"
+    "due": "2026-11-28T19:00:00-05:00"
    },
    "youtube": {
     "status": "rendered",
@@ -731,7 +731,7 @@
    "tiktok": {
     "status": "scheduled",
     "buffer_post_id": "6b0a3faeeab081a3f518ff3b",
-    "due": "2026-11-29T12:00:00-05:00"
+    "due": "2026-11-29T09:00:00-05:00"
    },
    "youtube": {
     "status": "rendered",
@@ -757,7 +757,7 @@
    "tiktok": {
     "status": "scheduled",
     "buffer_post_id": "6b0a3faf41454797eae472ab",
-    "due": "2026-11-29T16:00:00-05:00"
+    "due": "2026-11-29T12:00:00-05:00"
    },
    "youtube": {
     "status": "rendered",
@@ -789,7 +789,7 @@
    "tiktok": {
     "status": "scheduled",
     "buffer_post_id": "6b0b01d5f8adb18796e91eec",
-    "due": "2026-11-30T09:00:00-05:00",
+    "due": "2026-11-29T16:00:00-05:00",
     "thumbnail_offset_ms": 0
    },
    "youtube": {
@@ -822,7 +822,7 @@
    "tiktok": {
     "status": "scheduled",
     "buffer_post_id": "6b0b01e7f8adb18796e92510",
-    "due": "2026-11-30T12:00:00-05:00",
+    "due": "2026-11-29T19:00:00-05:00",
     "thumbnail_offset_ms": 0
    },
    "youtube": {
@@ -855,7 +855,7 @@
    "tiktok": {
     "status": "scheduled",
     "buffer_post_id": "6b0b01e8b0bf5e42476212ff",
-    "due": "2026-11-30T16:00:00-05:00",
+    "due": "2026-11-30T09:00:00-05:00",
     "thumbnail_offset_ms": 0
    },
    "youtube": {
@@ -888,7 +888,7 @@
    "tiktok": {
     "status": "scheduled",
     "buffer_post_id": "6b0b01e9b0bf5e424762133d",
-    "due": "2026-12-01T09:00:00-05:00",
+    "due": "2026-11-30T12:00:00-05:00",
     "thumbnail_offset_ms": 0
    },
    "youtube": {
@@ -921,7 +921,7 @@
    "tiktok": {
     "status": "scheduled",
     "buffer_post_id": "6b0b01eaf8adb18796e92976",
-    "due": "2026-12-01T12:00:00-05:00",
+    "due": "2026-11-30T16:00:00-05:00",
     "thumbnail_offset_ms": 0
    },
    "youtube": {
@@ -952,7 +952,10 @@
    "youtube_title": "The Headless Horseman is coming! (The Headless Horseman Part 6, finale) #shorts",
    "caption": "The Headless Horseman Part 6 (finale): The Headless Horseman rides! Did you see that ending coming? \ud83c\udf83 Follow for a new story every day! #cartoon #classiccartoons #spooky #animation #headlesshorseman\n\"The Headless Horseman\" (1934), Ub Iwerks / Celebrity Productions. Public domain, via archive.org/details/TheHeadlessHorseman",
    "tiktok": {
-    "status": "rendered"
+    "status": "scheduled",
+    "buffer_post_id": "6b0b247f6deb644351cf1ee4",
+    "due": "2026-11-30T19:00:00-05:00",
+    "thumbnail_offset_ms": 0
    },
    "youtube": {
     "status": "rendered",
