@@ -62,6 +62,15 @@
       "shares": 0,
       "source": "Buffer metrics, refreshed 2026-11-27 13:56Z (TikTok) / 21:31Z (YouTube)",
       "avg_watch_s": 10.79
+     },
+     "2026-11-28": {
+      "views": 330,
+      "reactions": 17,
+      "comments": 0,
+      "shares": 0,
+      "avg_watch_s": 10.76,
+      "fetched_at": "2026-11-28T12:57:42Z",
+      "source": "Buffer metrics (metricsUpdatedAt), read 2026-11-29 00:45Z"
      }
     },
     "youtube": {
@@ -158,6 +167,15 @@
       "shares": 0,
       "source": "Buffer metrics, refreshed 2026-11-27 13:56Z (TikTok) / 21:31Z (YouTube)",
       "avg_watch_s": 20.82
+     },
+     "2026-11-28": {
+      "views": 45,
+      "reactions": 2,
+      "comments": 0,
+      "shares": 0,
+      "avg_watch_s": 20.4,
+      "fetched_at": "2026-11-28T12:57:42Z",
+      "source": "Buffer metrics (metricsUpdatedAt), read 2026-11-29 00:45Z"
      }
     },
     "youtube": {
@@ -225,6 +243,15 @@
       "shares": 0,
       "source": "Buffer metrics, refreshed 2026-11-27 13:56Z (TikTok) / 21:31Z (YouTube)",
       "avg_watch_s": 11.88
+     },
+     "2026-11-28": {
+      "views": 98,
+      "reactions": 1,
+      "comments": 0,
+      "shares": 0,
+      "avg_watch_s": 11.81,
+      "fetched_at": "2026-11-28T12:57:42Z",
+      "source": "Buffer metrics (metricsUpdatedAt), read 2026-11-29 00:45Z"
      }
     },
     "youtube": {
@@ -306,6 +333,15 @@
       "shares": 0,
       "source": "Buffer metrics, refreshed 2026-11-27 13:56Z (TikTok) / 21:31Z (YouTube)",
       "avg_watch_s": 10.98
+     },
+     "2026-11-28": {
+      "views": 178,
+      "reactions": 7,
+      "comments": 0,
+      "shares": 0,
+      "avg_watch_s": 10.79,
+      "fetched_at": "2026-11-28T12:57:42Z",
+      "source": "Buffer metrics (metricsUpdatedAt), read 2026-11-29 00:45Z"
      }
     },
     "youtube": {
@@ -372,6 +408,15 @@
       "shares": 1,
       "source": "Buffer metrics, refreshed 2026-11-27 13:56Z (TikTok) / 21:31Z (YouTube)",
       "avg_watch_s": 20.1
+     },
+     "2026-11-28": {
+      "views": 958,
+      "reactions": 83,
+      "comments": 0,
+      "shares": 1,
+      "avg_watch_s": 19.76,
+      "fetched_at": "2026-11-28T12:57:42Z",
+      "source": "Buffer metrics (metricsUpdatedAt), read 2026-11-29 00:45Z"
      }
     },
     "youtube": {
@@ -411,7 +456,8 @@
    "youtube": {
     "status": "scheduled",
     "buffer_post_id": "6b05c87804f9f3a5e6fdd018",
-    "due": "2026-11-28T12:00:00-05:00"
+    "due": "2026-11-28T12:00:00-05:00",
+    "note": "2026-11-28 run: YouTube channel LOCKED in Buffer (3rd channel think_twice1234 added, plan allows 2); cannot read/confirm this post."
    },
    "stats": {
     "tiktok": {
@@ -431,6 +477,15 @@
       "shares": 0,
       "source": "Buffer metrics, refreshed 2026-11-27 13:56Z (TikTok) / 21:31Z (YouTube)",
       "avg_watch_s": 33.6
+     },
+     "2026-11-28": {
+      "views": 58,
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0,
+      "avg_watch_s": 35.01,
+      "fetched_at": "2026-11-28T12:57:42Z",
+      "source": "Buffer metrics (metricsUpdatedAt), read 2026-11-29 00:45Z"
      }
     }
    }
@@ -461,7 +516,8 @@
    "youtube": {
     "status": "scheduled",
     "buffer_post_id": "6b05c8799694e6b5670493b0",
-    "due": "2026-11-29T09:00:00-05:00"
+    "due": "2026-11-29T09:00:00-05:00",
+    "note": "2026-11-28 run: YouTube channel LOCKED in Buffer (3rd channel think_twice1234 added, plan allows 2); cannot read/confirm this post."
    },
    "stats": {
     "tiktok": {
@@ -472,6 +528,15 @@
       "shares": 0,
       "source": "Buffer metrics, refreshed 2026-11-27 13:56Z (TikTok) / 21:31Z (YouTube)",
       "avg_watch_s": 23.74
+     },
+     "2026-11-28": {
+      "views": 137,
+      "reactions": 5,
+      "comments": 0,
+      "shares": 0,
+      "avg_watch_s": 24.04,
+      "fetched_at": "2026-11-28T12:57:42Z",
+      "source": "Buffer metrics (metricsUpdatedAt), read 2026-11-29 00:45Z"
      }
     }
    }
@@ -502,7 +567,8 @@
    "youtube": {
     "status": "scheduled",
     "buffer_post_id": "6b05c87a9694e6b56704957d",
-    "due": "2026-11-30T09:00:00-05:00"
+    "due": "2026-11-30T09:00:00-05:00",
+    "note": "2026-11-28 run: YouTube channel LOCKED in Buffer (3rd channel think_twice1234 added, plan allows 2); cannot read/confirm this post."
    },
    "stats": {
     "tiktok": {
@@ -513,6 +579,15 @@
       "shares": 0,
       "source": "Buffer metrics, refreshed 2026-11-27 13:56Z (TikTok) / 21:31Z (YouTube)",
       "avg_watch_s": 31.5
+     },
+     "2026-11-28": {
+      "views": 329,
+      "reactions": 13,
+      "comments": 1,
+      "shares": 0,
+      "avg_watch_s": 32.53,
+      "fetched_at": "2026-11-28T12:57:42Z",
+      "source": "Buffer metrics (metricsUpdatedAt), read 2026-11-29 00:45Z"
      }
     }
    }
@@ -543,9 +618,22 @@
    "youtube": {
     "status": "scheduled",
     "buffer_post_id": "6b05c87b3f48af62c2221a9e",
-    "due": "2026-11-30T12:00:00-05:00"
+    "due": "2026-11-30T12:00:00-05:00",
+    "note": "2026-11-28 run: YouTube channel LOCKED in Buffer (3rd channel think_twice1234 added, plan allows 2); cannot read/confirm this post."
    },
-   "stats": {}
+   "stats": {
+    "tiktok": {
+     "2026-11-28": {
+      "views": 241,
+      "reactions": 16,
+      "comments": 1,
+      "shares": 0,
+      "avg_watch_s": 50.08,
+      "fetched_at": "2026-11-28T12:57:42Z",
+      "source": "Buffer metrics (metricsUpdatedAt), read 2026-11-29 00:45Z"
+     }
+    }
+   }
   },
   {
    "id": "big-buck-bunny-1",
@@ -574,7 +662,19 @@
    "youtube": {
     "status": "rendered"
    },
-   "stats": {}
+   "stats": {
+    "tiktok": {
+     "2026-11-28": {
+      "views": 112,
+      "reactions": 2,
+      "comments": 0,
+      "shares": 0,
+      "avg_watch_s": 12.84,
+      "fetched_at": "2026-11-28T12:57:42Z",
+      "source": "Buffer metrics (metricsUpdatedAt), read 2026-11-29 00:45Z"
+     }
+    }
+   }
   },
   {
    "id": "big-buck-bunny-2",
@@ -603,7 +703,19 @@
    "youtube": {
     "status": "rendered"
    },
-   "stats": {}
+   "stats": {
+    "tiktok": {
+     "2026-11-28": {
+      "views": 327,
+      "reactions": 16,
+      "comments": 0,
+      "shares": 1,
+      "avg_watch_s": 39.28,
+      "fetched_at": "2026-11-28T12:57:42Z",
+      "source": "Buffer metrics (metricsUpdatedAt), read 2026-11-29 00:45Z"
+     }
+    }
+   }
   },
   {
    "id": "big-buck-bunny-3",
@@ -624,9 +736,10 @@
    "youtube_title": "Payback time (Big Buck Bunny Part 3, finale) #shorts",
    "caption": "The traps are set and the bullies walk right in. Who wins? Tell us below, and follow for the next story.",
    "tiktok": {
-    "status": "scheduled",
+    "status": "published",
     "buffer_post_id": "6b078137a791bea1b23dfd9d",
-    "due": "2026-11-28T09:00:00-05:00"
+    "due": "2026-11-28T09:00:00-05:00",
+    "link": "https://tiktok.com/@toonsprout0/video/7713222513047637261"
    },
    "youtube": {
     "status": "rendered"
@@ -652,9 +765,10 @@
    "youtube_title": "How far would a llama go for one snack? (Caminandes: Gran Dillama) #shorts",
    "caption": "One hungry llama, one tasty bush, one electric fence. How far would you go for a snack? Watch to the end.",
    "tiktok": {
-    "status": "scheduled",
+    "status": "published",
     "buffer_post_id": "6b07828f9f6dda31ccae3b68",
-    "due": "2026-11-28T12:00:00-05:00"
+    "due": "2026-11-28T12:00:00-05:00",
+    "link": "https://tiktok.com/@toonsprout0/video/7713269143503441166"
    },
    "youtube": {
     "status": "rendered"
@@ -677,9 +791,10 @@
    "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/elephantsdream/ed_part1.mp4",
    "youtube_title": "Two strangers trapped in an endless machine (Elephants Dream Part 1) #shorts",
    "tiktok": {
-    "status": "scheduled",
+    "status": "published",
     "buffer_post_id": "6b0a3fabeada83daa6bbbd97",
-    "due": "2026-11-28T16:00:00-05:00"
+    "due": "2026-11-28T16:00:00-05:00",
+    "link": "https://tiktok.com/@toonsprout0/video/7713330336410717453"
    },
    "youtube": {
     "status": "rendered",
@@ -703,9 +818,10 @@
    "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/elephantsdream/ed_part2.mp4",
    "youtube_title": "The machine is alive (Elephants Dream Part 2) #shorts",
    "tiktok": {
-    "status": "scheduled",
+    "status": "published",
     "buffer_post_id": "6b0a3faceada83daa6bbbe11",
-    "due": "2026-11-28T19:00:00-05:00"
+    "due": "2026-11-28T19:00:00-05:00",
+    "link": "https://tiktok.com/@toonsprout0/video/7713376685126667533"
    },
    "youtube": {
     "status": "rendered",
@@ -785,7 +901,7 @@
    "style": "v2: cover frame 0 + progress bar + halfway follow nudge + end card",
    "captions": "Original 1934 soundtrack, music with a little dialogue; no subtitles (speech-to-text was blocked when rendered)",
    "youtube_title": "He read the cursed book (The Headless Horseman Part 1) #shorts",
-   "caption": "The Headless Horseman Part 1: Ichabod just read the one book you should never read in Sleepy Hollow... Would you believe the legend? \ud83d\udc7b Follow for Part 2 \ud83d\udc40 #cartoon #classiccartoons #spooky #animation #headlesshorseman\n\"The Headless Horseman\" (1934), Ub Iwerks / Celebrity Productions. Public domain, via archive.org/details/TheHeadlessHorseman",
+   "caption": "The Headless Horseman Part 1: Ichabod just read the one book you should never read in Sleepy Hollow... Would you believe the legend? 👻 Follow for Part 2 👀 #cartoon #classiccartoons #spooky #animation #headlesshorseman\n\"The Headless Horseman\" (1934), Ub Iwerks / Celebrity Productions. Public domain, via archive.org/details/TheHeadlessHorseman",
    "tiktok": {
     "status": "scheduled",
     "buffer_post_id": "6b0b01d5f8adb18796e91eec",
@@ -818,7 +934,7 @@
    "style": "v2: cover frame 0 + progress bar + halfway follow nudge + end card",
    "captions": "Original 1934 soundtrack, music with a little dialogue; no subtitles (speech-to-text was blocked when rendered)",
    "youtube_title": "He thinks he's got the girl (The Headless Horseman Part 2) #shorts",
-   "caption": "The Headless Horseman Part 2: Ichabod is sure Katrina is his. Brom might disagree. Who's winning her heart? \ud83d\udc40 Follow for Part 3 \ud83d\udc40 #cartoon #classiccartoons #spooky #animation #headlesshorseman\n\"The Headless Horseman\" (1934), Ub Iwerks / Celebrity Productions. Public domain, via archive.org/details/TheHeadlessHorseman",
+   "caption": "The Headless Horseman Part 2: Ichabod is sure Katrina is his. Brom might disagree. Who's winning her heart? 👀 Follow for Part 3 👀 #cartoon #classiccartoons #spooky #animation #headlesshorseman\n\"The Headless Horseman\" (1934), Ub Iwerks / Celebrity Productions. Public domain, via archive.org/details/TheHeadlessHorseman",
    "tiktok": {
     "status": "scheduled",
     "buffer_post_id": "6b0b01e7f8adb18796e92510",
@@ -851,7 +967,7 @@
    "style": "v2: cover frame 0 + progress bar + halfway follow nudge + end card",
    "captions": "Original 1934 soundtrack, music with a little dialogue; no subtitles (speech-to-text was blocked when rendered)",
    "youtube_title": "Someone at this party wants him gone (The Headless Horseman Part 3) #shorts",
-   "caption": "The Headless Horseman Part 3: The party is on, but one guest is NOT happy. What would you do in Ichabod's shoes? Follow for Part 4 \ud83d\udc40 #cartoon #classiccartoons #spooky #animation #headlesshorseman\n\"The Headless Horseman\" (1934), Ub Iwerks / Celebrity Productions. Public domain, via archive.org/details/TheHeadlessHorseman",
+   "caption": "The Headless Horseman Part 3: The party is on, but one guest is NOT happy. What would you do in Ichabod's shoes? Follow for Part 4 👀 #cartoon #classiccartoons #spooky #animation #headlesshorseman\n\"The Headless Horseman\" (1934), Ub Iwerks / Celebrity Productions. Public domain, via archive.org/details/TheHeadlessHorseman",
    "tiktok": {
     "status": "scheduled",
     "buffer_post_id": "6b0b01e8b0bf5e42476212ff",
@@ -884,7 +1000,7 @@
    "style": "v2: cover frame 0 + progress bar + halfway follow nudge + end card",
    "captions": "Original 1934 soundtrack, music with a little dialogue; no subtitles (speech-to-text was blocked when rendered)",
    "youtube_title": "Brom's wicked plan (The Headless Horseman Part 4) #shorts",
-   "caption": "The Headless Horseman Part 4: Brom has a plan to get rid of Ichabod for good. What do you think it is? Follow for Part 5 \ud83d\udc40 #cartoon #classiccartoons #spooky #animation #headlesshorseman\n\"The Headless Horseman\" (1934), Ub Iwerks / Celebrity Productions. Public domain, via archive.org/details/TheHeadlessHorseman",
+   "caption": "The Headless Horseman Part 4: Brom has a plan to get rid of Ichabod for good. What do you think it is? Follow for Part 5 👀 #cartoon #classiccartoons #spooky #animation #headlesshorseman\n\"The Headless Horseman\" (1934), Ub Iwerks / Celebrity Productions. Public domain, via archive.org/details/TheHeadlessHorseman",
    "tiktok": {
     "status": "scheduled",
     "buffer_post_id": "6b0b01e9b0bf5e424762133d",
@@ -917,7 +1033,7 @@
    "style": "v2: cover frame 0 + progress bar + halfway follow nudge + end card",
    "captions": "Original 1934 soundtrack, music with a little dialogue; no subtitles (speech-to-text was blocked when rendered)",
    "youtube_title": "Don't take the road through the woods (The Headless Horseman Part 5) #shorts",
-   "caption": "The Headless Horseman Part 5: Midnight. Alone. The road through the haunted woods. Would you go? \ud83c\udf32 Follow for Part 6 \ud83d\udc40 #cartoon #classiccartoons #spooky #animation #headlesshorseman\n\"The Headless Horseman\" (1934), Ub Iwerks / Celebrity Productions. Public domain, via archive.org/details/TheHeadlessHorseman",
+   "caption": "The Headless Horseman Part 5: Midnight. Alone. The road through the haunted woods. Would you go? 🌲 Follow for Part 6 👀 #cartoon #classiccartoons #spooky #animation #headlesshorseman\n\"The Headless Horseman\" (1934), Ub Iwerks / Celebrity Productions. Public domain, via archive.org/details/TheHeadlessHorseman",
    "tiktok": {
     "status": "scheduled",
     "buffer_post_id": "6b0b01eaf8adb18796e92976",
@@ -950,7 +1066,7 @@
    "style": "v2: cover frame 0 + progress bar + halfway follow nudge + end card",
    "captions": "Original 1934 soundtrack, music with a little dialogue; no subtitles (speech-to-text was blocked when rendered)",
    "youtube_title": "The Headless Horseman is coming! (The Headless Horseman Part 6, finale) #shorts",
-   "caption": "The Headless Horseman Part 6 (finale): The Headless Horseman rides! Did you see that ending coming? \ud83c\udf83 Follow for a new story every day! #cartoon #classiccartoons #spooky #animation #headlesshorseman\n\"The Headless Horseman\" (1934), Ub Iwerks / Celebrity Productions. Public domain, via archive.org/details/TheHeadlessHorseman",
+   "caption": "The Headless Horseman Part 6 (finale): The Headless Horseman rides! Did you see that ending coming? 🎃 Follow for a new story every day! #cartoon #classiccartoons #spooky #animation #headlesshorseman\n\"The Headless Horseman\" (1934), Ub Iwerks / Celebrity Productions. Public domain, via archive.org/details/TheHeadlessHorseman",
    "tiktok": {
     "status": "scheduled",
     "buffer_post_id": "6b0b247f6deb644351cf1ee4",
@@ -983,7 +1099,7 @@
    "style": "v2: cover frame 0 + progress bar + halfway follow nudge + end card",
    "captions": "No dialogue",
    "youtube_title": "A cat, a dog and a homemade rocket (Wing It! Part 1) #shorts",
-   "caption": "Wing It! Part 1: A cat and a dog build a rocket out of junk. Would you get in? \ud83d\ude80 Follow for Part 2 \ud83d\udc40 #cartoon #animation #funnyanimals #cat #dog\n\"Wing It!\" (c) Blender Studio, studio.blender.org. CC BY 4.0 (creativecommons.org/licenses/by/4.0)",
+   "caption": "Wing It! Part 1: A cat and a dog build a rocket out of junk. Would you get in? 🚀 Follow for Part 2 👀 #cartoon #animation #funnyanimals #cat #dog\n\"Wing It!\" (c) Blender Studio, studio.blender.org. CC BY 4.0 (creativecommons.org/licenses/by/4.0)",
    "tiktok": {
     "status": "scheduled",
     "buffer_post_id": "6b0b29076deb644351d16a82",
@@ -1015,9 +1131,11 @@
    "style": "v2: cover frame 0 + progress bar + halfway follow nudge + end card",
    "captions": "No dialogue",
    "youtube_title": "What could possibly go wrong? (Wing It! Part 2, finale) #shorts",
-   "caption": "Wing It! Part 2 (finale): Liftoff! Is this going to end well? \ud83d\ude02 Follow for a new story every day! #cartoon #animation #funnyanimals #cat #dog\n\"Wing It!\" (c) Blender Studio, studio.blender.org. CC BY 4.0 (creativecommons.org/licenses/by/4.0)",
+   "caption": "Wing It! Part 2 (finale): Liftoff! Is this going to end well? 😂 Follow for a new story every day! #cartoon #animation #funnyanimals #cat #dog\n\"Wing It!\" (c) Blender Studio, studio.blender.org. CC BY 4.0 (creativecommons.org/licenses/by/4.0)",
    "tiktok": {
-    "status": "rendered"
+    "status": "scheduled",
+    "buffer_post_id": "6b0b778d1a50ad40507f3844",
+    "due": "2026-12-01T12:00:00-05:00"
    },
    "youtube": {
     "status": "rendered",
@@ -1045,7 +1163,7 @@
    "style": "v2: cover frame 0 + progress bar + halfway follow nudge + end card",
    "captions": "No dialogue",
    "youtube_title": "These gnomes bottle sunshine (The Sunshine Makers Part 1) #shorts",
-   "caption": "The Sunshine Makers Part 1: A village of gnomes that bottles SUNSHINE. What would you put in a bottle? \u2600\ufe0f Follow for Part 2 \ud83d\udc40 #cartoon #classiccartoons #fantasy #animation #gnomes\n\"The Sunshine Makers\" (1935), Van Beuren Studios. Public domain, via archive.org/details/The_Sunshine_Makers_1935",
+   "caption": "The Sunshine Makers Part 1: A village of gnomes that bottles SUNSHINE. What would you put in a bottle? ☀️ Follow for Part 2 👀 #cartoon #classiccartoons #fantasy #animation #gnomes\n\"The Sunshine Makers\" (1935), Van Beuren Studios. Public domain, via archive.org/details/The_Sunshine_Makers_1935",
    "tiktok": {
     "status": "scheduled",
     "buffer_post_id": "6b0b28f56deb644351d16507",
@@ -1077,7 +1195,7 @@
    "style": "v2: cover frame 0 + progress bar + halfway follow nudge + end card",
    "captions": "No dialogue",
    "youtube_title": "Something watches from the dark woods (The Sunshine Makers Part 2) #shorts",
-   "caption": "The Sunshine Makers Part 2: Deep in the dark woods, someone is watching the gnomes... Who do you think it is? \ud83d\udc40 Follow for Part 3 \ud83d\udc40 #cartoon #classiccartoons #fantasy #animation #gnomes\n\"The Sunshine Makers\" (1935), Van Beuren Studios. Public domain, via archive.org/details/The_Sunshine_Makers_1935",
+   "caption": "The Sunshine Makers Part 2: Deep in the dark woods, someone is watching the gnomes... Who do you think it is? 👀 Follow for Part 3 👀 #cartoon #classiccartoons #fantasy #animation #gnomes\n\"The Sunshine Makers\" (1935), Van Beuren Studios. Public domain, via archive.org/details/The_Sunshine_Makers_1935",
    "tiktok": {
     "status": "scheduled",
     "buffer_post_id": "6b0b28f75d4376bde3d0505d",
@@ -1109,7 +1227,7 @@
    "style": "v2: cover frame 0 + progress bar + halfway follow nudge + end card",
    "captions": "No dialogue",
    "youtube_title": "The goblins HATE happiness (The Sunshine Makers Part 3) #shorts",
-   "caption": "The Sunshine Makers Part 3: Meet the goblins. They can't stand anything happy. Team gnome or team goblin? Follow for Part 4 \ud83d\udc40 #cartoon #classiccartoons #fantasy #animation #gnomes\n\"The Sunshine Makers\" (1935), Van Beuren Studios. Public domain, via archive.org/details/The_Sunshine_Makers_1935",
+   "caption": "The Sunshine Makers Part 3: Meet the goblins. They can't stand anything happy. Team gnome or team goblin? Follow for Part 4 👀 #cartoon #classiccartoons #fantasy #animation #gnomes\n\"The Sunshine Makers\" (1935), Van Beuren Studios. Public domain, via archive.org/details/The_Sunshine_Makers_1935",
    "tiktok": {
     "status": "scheduled",
     "buffer_post_id": "6b0b29065d4376bde3d0552f",
@@ -1141,7 +1259,7 @@
    "style": "v2: cover frame 0 + progress bar + halfway follow nudge + end card",
    "captions": "No dialogue",
    "youtube_title": "The goblins attack! (The Sunshine Makers Part 4) #shorts",
-   "caption": "The Sunshine Makers Part 4: The goblins are coming for the gnome village! How would you fight back? Follow for Part 5 \ud83d\udc40 #cartoon #classiccartoons #fantasy #animation #gnomes\n\"The Sunshine Makers\" (1935), Van Beuren Studios. Public domain, via archive.org/details/The_Sunshine_Makers_1935",
+   "caption": "The Sunshine Makers Part 4: The goblins are coming for the gnome village! How would you fight back? Follow for Part 5 👀 #cartoon #classiccartoons #fantasy #animation #gnomes\n\"The Sunshine Makers\" (1935), Van Beuren Studios. Public domain, via archive.org/details/The_Sunshine_Makers_1935",
    "tiktok": {
     "status": "scheduled",
     "buffer_post_id": "6b0b29086deb644351d16ae6",
@@ -1173,9 +1291,11 @@
    "style": "v2: cover frame 0 + progress bar + halfway follow nudge + end card",
    "captions": "No dialogue",
    "youtube_title": "Gnomes vs goblins: who wins? (The Sunshine Makers Part 5) #shorts",
-   "caption": "The Sunshine Makers Part 5: Gnomes vs goblins: the battle is ON. Who are you rooting for? \u2694\ufe0f Follow for Part 6 \ud83d\udc40 #cartoon #classiccartoons #fantasy #animation #gnomes\n\"The Sunshine Makers\" (1935), Van Beuren Studios. Public domain, via archive.org/details/The_Sunshine_Makers_1935",
+   "caption": "The Sunshine Makers Part 5: Gnomes vs goblins: the battle is ON. Who are you rooting for? ⚔️ Follow for Part 6 👀 #cartoon #classiccartoons #fantasy #animation #gnomes\n\"The Sunshine Makers\" (1935), Van Beuren Studios. Public domain, via archive.org/details/The_Sunshine_Makers_1935",
    "tiktok": {
-    "status": "rendered"
+    "status": "scheduled",
+    "buffer_post_id": "6b0b778cc2c05b6cf4b63d22",
+    "due": "2026-12-01T09:00:00-05:00"
    },
    "youtube": {
     "status": "rendered",
@@ -1203,9 +1323,11 @@
    "style": "v2: cover frame 0 + progress bar + halfway follow nudge + end card",
    "captions": "No dialogue",
    "youtube_title": "You won't guess how this ends (The Sunshine Makers Part 6, finale) #shorts",
-   "caption": "The Sunshine Makers Part 6 (finale): The ending of this 1935 cartoon... did you see it coming? \ud83d\ude02 Follow for a new story every day! #cartoon #classiccartoons #fantasy #animation #gnomes\n\"The Sunshine Makers\" (1935), Van Beuren Studios. Public domain, via archive.org/details/The_Sunshine_Makers_1935",
+   "caption": "The Sunshine Makers Part 6 (finale): The ending of this 1935 cartoon... did you see it coming? 😂 Follow for a new story every day! #cartoon #classiccartoons #fantasy #animation #gnomes\n\"The Sunshine Makers\" (1935), Van Beuren Studios. Public domain, via archive.org/details/The_Sunshine_Makers_1935",
    "tiktok": {
-    "status": "rendered"
+    "status": "scheduled",
+    "buffer_post_id": "6b0b778ec2c05b6cf4b63ec0",
+    "due": "2026-12-01T16:00:00-05:00"
    },
    "youtube": {
     "status": "rendered",
@@ -1233,7 +1355,7 @@
    "style": "v2: cover frame 0 + progress bar + halfway follow nudge + end card",
    "captions": "No dialogue",
    "youtube_title": "This llama just wants to cross the road (Caminandes: Llama Drama) #shorts",
-   "caption": "Caminandes: Llama Drama: Koro the llama has ONE goal: get across the road. How hard can it be? \ud83e\udd99 Follow for a new story every day! #cartoon #animation #funnyanimals #llama #comedy\n\"Caminandes: Llama Drama\" (c) Blender Foundation, caminandes.com. CC BY 3.0 (creativecommons.org/licenses/by/3.0)",
+   "caption": "Caminandes: Llama Drama: Koro the llama has ONE goal: get across the road. How hard can it be? 🦙 Follow for a new story every day! #cartoon #animation #funnyanimals #llama #comedy\n\"Caminandes: Llama Drama\" (c) Blender Foundation, caminandes.com. CC BY 3.0 (creativecommons.org/licenses/by/3.0)",
    "tiktok": {
     "status": "scheduled",
     "buffer_post_id": "6b0b28f46deb644351d164d5",
@@ -1265,7 +1387,7 @@
    "style": "v2: cover frame 0 + progress bar + halfway follow nudge + end card",
    "captions": "No dialogue",
    "youtube_title": "Llama vs penguin: one berry left (Caminandes: Llamigos Part 1) #shorts",
-   "caption": "Caminandes: Llamigos Part 1: A hungry llama, a sneaky penguin, and one last berry. Who gets it? \ud83e\udd99\ud83d\udc27 Follow for Part 2 \ud83d\udc40 #cartoon #animation #funnyanimals #llama #penguin\n\"Caminandes: Llamigos\" (c) Blender Foundation, caminandes.com. CC BY 3.0 (creativecommons.org/licenses/by/3.0)",
+   "caption": "Caminandes: Llamigos Part 1: A hungry llama, a sneaky penguin, and one last berry. Who gets it? 🦙🐧 Follow for Part 2 👀 #cartoon #animation #funnyanimals #llama #penguin\n\"Caminandes: Llamigos\" (c) Blender Foundation, caminandes.com. CC BY 3.0 (creativecommons.org/licenses/by/3.0)",
    "tiktok": {
     "status": "scheduled",
     "buffer_post_id": "6b0b28f664285fb3372e3ffd",
@@ -1308,6 +1430,68 @@
     "note": "YouTube order: after Elephants Dream"
    },
    "stats": {}
+  },
+  {
+   "series": "Coffee Run",
+   "total": 2,
+   "source": "https://archive.org/download/coffee-run/Coffee%20Run.mp4",
+   "license": "CC BY 4.0",
+   "evidence": "https://studio.blender.org/projects/coffee-run/pages/licensing/ (\"released under the Creative Commons Attribution 4.0 license\"); film end card \"licensed as Creative Commons Attribution 4.0\". (archive.org item coffee-run is tagged BY-ND by its uploader; the official Blender Studio licence page governs.)",
+   "credit": "\"Coffee Run\" (c) Blender Studio, studio.blender.org. CC BY 4.0 (creativecommons.org/licenses/by/4.0)",
+   "style": "v2: cover frame 0 + progress bar + halfway follow nudge + end card",
+   "captions": "No dialogue",
+   "stats": {},
+   "id": "coffee-run-1",
+   "part": 1,
+   "cut": [
+    3.5,
+    87.75
+   ],
+   "duration_s": 86.93,
+   "hook": "One coffee.|One very bad day.",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/coffeerun/coffeerun_part1.mp4",
+   "cover_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/coffeerun/coffeerun_part1_cover.png",
+   "youtube_title": "One coffee. One very bad day. (Coffee Run Part 1) #shorts",
+   "caption": "Coffee Run Part 1: One coffee. One very bad day. What's the worst thing that's happened to you on a coffee run? ☕ Follow for Part 2 👀 #cartoon #animation #shortfilm #comedy #blender\n\"Coffee Run\" (c) Blender Studio, studio.blender.org. CC BY 4.0 (creativecommons.org/licenses/by/4.0)",
+   "tiktok": {
+    "status": "scheduled",
+    "buffer_post_id": "6b0b778f6deb644351f1d388",
+    "due": "2026-12-01T19:00:00-05:00"
+   },
+   "youtube": {
+    "status": "rendered"
+   }
+  },
+  {
+   "series": "Coffee Run",
+   "total": 2,
+   "source": "https://archive.org/download/coffee-run/Coffee%20Run.mp4",
+   "license": "CC BY 4.0",
+   "evidence": "https://studio.blender.org/projects/coffee-run/pages/licensing/ (\"released under the Creative Commons Attribution 4.0 license\"); film end card \"licensed as Creative Commons Attribution 4.0\". (archive.org item coffee-run is tagged BY-ND by its uploader; the official Blender Studio licence page governs.)",
+   "credit": "\"Coffee Run\" (c) Blender Studio, studio.blender.org. CC BY 4.0 (creativecommons.org/licenses/by/4.0)",
+   "style": "v2: cover frame 0 + progress bar + halfway follow nudge + end card",
+   "captions": "No dialogue",
+   "stats": {},
+   "id": "coffee-run-2",
+   "part": 2,
+   "cut": [
+    87.75,
+    161.0
+   ],
+   "duration_s": 75.93,
+   "hook": "Can she make it|back in time?",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/coffeerun/coffeerun_part2.mp4",
+   "cover_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/coffeerun/coffeerun_part2_cover.png",
+   "youtube_title": "Can she make it back in time? (Coffee Run Part 2, finale) #shorts",
+   "caption": "Coffee Run Part 2 (finale): Can she make it back in time? The ending hits different. 😢 Did it get you? Follow for a new story every day! #cartoon #animation #shortfilm #comedy #blender\n\"Coffee Run\" (c) Blender Studio, studio.blender.org. CC BY 4.0 (creativecommons.org/licenses/by/4.0)",
+   "tiktok": {
+    "status": "scheduled",
+    "buffer_post_id": "6b0b77905d4376bde3f04a59",
+    "due": "2026-12-02T09:00:00-05:00"
+   },
+   "youtube": {
+    "status": "rendered"
+   }
   }
  ],
  "test_posts": [
@@ -1354,20 +1538,6 @@
    ]
   },
   {
-   "series": "Coffee Run",
-   "download": "find direct file on studio.blender.org/films/ or archive.org",
-   "license": "CC BY 4.0 (confirm on studio.blender.org and end card)",
-   "evidence": "Blender Studio open movie, 2020",
-   "notes": "~3 min, no dialogue, fast and funny",
-   "genre": "comedy",
-   "tags": [
-    "comedy",
-    "no-dialogue",
-    "action"
-   ],
-   "added": "2026-11-28 by trending-score thread, license not yet confirmed"
-  },
-  {
    "series": "Glass Half",
    "download": "find direct file on studio.blender.org/films/ or archive.org",
    "license": "CC BY (confirm version on studio.blender.org and end card)",
@@ -1405,7 +1575,8 @@
     "action",
     "no-dialogue"
    ],
-   "added": "2026-11-28 by trending-score thread, license not yet confirmed"
+   "added": "2026-11-28 by trending-score thread, license not yet confirmed",
+   "blocked": "2026-11-29: studio.blender.org/projects/charge/pages/licensing/ shows no licence text and archive item charge_202601 says CC BY-ND 4.0. Do not use until CC BY is confirmed."
   },
   {
    "series": "How a Mosquito Operates (1912)",
@@ -1529,6 +1700,15 @@
    ],
    "accent": "6EC6FF",
    "added": "2026-11-28"
+  },
+  "Coffee Run": {
+   "tags": [
+    "comedy",
+    "no-dialogue",
+    "emotional"
+   ],
+   "accent": "8B5CF6",
+   "added": "2026-11-29"
   }
  },
  "tag_priors": {
@@ -1549,11 +1729,11 @@
   "weird": 50
  },
  "trending": {
-  "computed_at": "2026-11-28T02:44+00:00",
+  "computed_at": "2026-11-29T00:54+00:00",
   "formula": "0.65*pct(views_per_hour) + 0.25*pct(like_rate) + 0.10*pct(share_rate), percentiles within platform, snapshot nearest 48 h after posting",
   "platforms": {
    "tiktok": {
-    "posts": 8,
+    "posts": 11,
     "enough_data": true
    },
    "youtube": {
@@ -1562,47 +1742,62 @@
    }
   },
   "series": {
+   "Big Buck Bunny": {
+    "score": 62.5,
+    "posts": 2,
+    "views_per_hour": 13.05
+   },
    "Sintel": {
-    "score": 50.1,
+    "score": 49.1,
     "posts": 5,
     "views_per_hour": 7.21
    },
    "Sprite Fright": {
-    "score": 49.8,
-    "posts": 3,
-    "views_per_hour": 8.1
+    "score": 44.9,
+    "posts": 4,
+    "views_per_hour": 5.77
    }
   },
   "tags": {
+   "funny-animal": {
+    "score": 62.5,
+    "posts": 2,
+    "views_per_hour": 13.05
+   },
+   "no-dialogue": {
+    "score": 62.5,
+    "posts": 2,
+    "views_per_hour": 13.05
+   },
+   "comedy": {
+    "score": 50.8,
+    "posts": 6,
+    "views_per_hour": 8.2
+   },
    "fantasy": {
-    "score": 50.1,
+    "score": 49.1,
     "posts": 5,
     "views_per_hour": 7.21
    },
    "emotional": {
-    "score": 50.1,
+    "score": 49.1,
     "posts": 5,
     "views_per_hour": 7.21
    },
    "creature": {
-    "score": 50.0,
-    "posts": 8,
-    "views_per_hour": 7.54
+    "score": 47.2,
+    "posts": 9,
+    "views_per_hour": 6.57
    },
    "dialogue": {
-    "score": 50.0,
-    "posts": 8,
-    "views_per_hour": 7.54
+    "score": 47.2,
+    "posts": 9,
+    "views_per_hour": 6.57
    },
    "spooky": {
-    "score": 49.8,
-    "posts": 3,
-    "views_per_hour": 8.1
-   },
-   "comedy": {
-    "score": 49.8,
-    "posts": 3,
-    "views_per_hour": 8.1
+    "score": 44.9,
+    "posts": 4,
+    "views_per_hour": 5.77
    }
   },
   "posts": [
@@ -1620,25 +1815,42 @@
     "hook": "Wait for|the twist...",
     "pct_views_per_hour": 100.0,
     "pct_like_rate": 100.0,
-    "pct_share_rate": 100.0,
-    "trending_score": 100.0
+    "pct_share_rate": 90.0,
+    "trending_score": 99.0
    },
    {
-    "id": "sprite-fright-3",
-    "series": "Sprite Fright",
-    "part": 3,
+    "id": "big-buck-bunny-2",
+    "series": "Big Buck Bunny",
+    "part": 2,
     "platform": "tiktok",
-    "hours": 16.9,
-    "views": 274,
-    "views_per_hour": 16.1811,
-    "like_rate": 0.0474,
+    "hours": 16.0,
+    "views": 327,
+    "views_per_hour": 20.4866,
+    "like_rate": 0.0489,
+    "share_rate": 0.0031,
+    "avg_watch_s": 39.28,
+    "hook": "They hurt|his butterfly.",
+    "pct_views_per_hour": 90.0,
+    "pct_like_rate": 60.0,
+    "pct_share_rate": 100.0,
+    "trending_score": 83.5
+   },
+   {
+    "id": "sprite-fright-4",
+    "series": "Sprite Fright",
+    "part": 4,
+    "platform": "tiktok",
+    "hours": 23.0,
+    "views": 241,
+    "views_per_hour": 10.4958,
+    "like_rate": 0.0664,
     "share_rate": 0.0,
-    "avg_watch_s": 31.5,
-    "hook": "Run!!!",
-    "pct_views_per_hour": 85.7,
-    "pct_like_rate": 57.1,
-    "pct_share_rate": 42.9,
-    "trending_score": 74.3
+    "avg_watch_s": 50.08,
+    "hook": "Only one way|out of this forest.",
+    "pct_views_per_hour": 80.0,
+    "pct_like_rate": 90.0,
+    "pct_share_rate": 40.0,
+    "trending_score": 78.5
    },
    {
     "id": "sintel-1",
@@ -1652,27 +1864,27 @@
     "share_rate": 0.0,
     "avg_watch_s": 10.75,
     "hook": "Alone. Wounded.|Hunting a dragon.",
-    "pct_views_per_hour": 71.4,
-    "pct_like_rate": 71.4,
-    "pct_share_rate": 42.9,
-    "trending_score": 68.6
+    "pct_views_per_hour": 60.0,
+    "pct_like_rate": 70.0,
+    "pct_share_rate": 40.0,
+    "trending_score": 60.5
    },
    {
-    "id": "sprite-fright-2",
+    "id": "sprite-fright-3",
     "series": "Sprite Fright",
-    "part": 2,
+    "part": 3,
     "platform": "tiktok",
-    "hours": 20.9,
-    "views": 123,
-    "views_per_hour": 5.8758,
-    "like_rate": 0.0407,
+    "hours": 40.0,
+    "views": 329,
+    "views_per_hour": 8.2329,
+    "like_rate": 0.0395,
     "share_rate": 0.0,
-    "avg_watch_s": 23.74,
-    "hook": "The cute forest|creatures...|aren't so cute.",
-    "pct_views_per_hour": 57.1,
-    "pct_like_rate": 42.9,
-    "pct_share_rate": 42.9,
-    "trending_score": 52.1
+    "avg_watch_s": 32.53,
+    "hook": "Run!!!",
+    "pct_views_per_hour": 70.0,
+    "pct_like_rate": 40.0,
+    "pct_share_rate": 40.0,
+    "trending_score": 59.5
    },
    {
     "id": "sintel-4",
@@ -1686,10 +1898,44 @@
     "share_rate": 0.0,
     "avg_watch_s": 10.98,
     "hook": "The dragon's lair.|No turning back.",
-    "pct_views_per_hour": 42.9,
-    "pct_like_rate": 28.6,
-    "pct_share_rate": 42.9,
-    "trending_score": 39.3
+    "pct_views_per_hour": 40.0,
+    "pct_like_rate": 50.0,
+    "pct_share_rate": 40.0,
+    "trending_score": 42.5
+   },
+   {
+    "id": "big-buck-bunny-1",
+    "series": "Big Buck Bunny",
+    "part": 1,
+    "platform": "tiktok",
+    "hours": 20.0,
+    "views": 112,
+    "views_per_hour": 5.6108,
+    "like_rate": 0.0179,
+    "share_rate": 0.0,
+    "avg_watch_s": 12.84,
+    "hook": "Never bully|the gentle bunny.",
+    "pct_views_per_hour": 50.0,
+    "pct_like_rate": 20.0,
+    "pct_share_rate": 40.0,
+    "trending_score": 41.5
+   },
+   {
+    "id": "sprite-fright-2",
+    "series": "Sprite Fright",
+    "part": 2,
+    "platform": "tiktok",
+    "hours": 44.0,
+    "views": 137,
+    "views_per_hour": 3.1164,
+    "like_rate": 0.0365,
+    "share_rate": 0.0,
+    "avg_watch_s": 24.04,
+    "hook": "The cute forest|creatures...|aren't so cute.",
+    "pct_views_per_hour": 30.0,
+    "pct_like_rate": 30.0,
+    "pct_share_rate": 40.0,
+    "trending_score": 31.0
    },
    {
     "id": "sintel-2",
@@ -1704,26 +1950,9 @@
     "avg_watch_s": 22.81,
     "hook": "Her only friend|was a baby dragon.",
     "pct_views_per_hour": 0.0,
-    "pct_like_rate": 85.7,
-    "pct_share_rate": 42.9,
-    "trending_score": 25.7
-   },
-   {
-    "id": "sprite-fright-1",
-    "series": "Sprite Fright",
-    "part": 1,
-    "platform": "tiktok",
-    "hours": 23.9,
-    "views": 54,
-    "views_per_hour": 2.2563,
-    "like_rate": 0.0,
-    "share_rate": 0.0,
-    "avg_watch_s": 33.6,
-    "hook": "Camping trip.|What could go wrong?",
-    "pct_views_per_hour": 28.6,
-    "pct_like_rate": 0.0,
-    "pct_share_rate": 42.9,
-    "trending_score": 22.9
+    "pct_like_rate": 80.0,
+    "pct_share_rate": 40.0,
+    "trending_score": 24.0
    },
    {
     "id": "sintel-3",
@@ -1737,10 +1966,27 @@
     "share_rate": 0.0,
     "avg_watch_s": 11.88,
     "hook": "Years of searching.|Then, a clue.",
-    "pct_views_per_hour": 14.3,
-    "pct_like_rate": 14.3,
-    "pct_share_rate": 42.9,
-    "trending_score": 17.1
+    "pct_views_per_hour": 20.0,
+    "pct_like_rate": 10.0,
+    "pct_share_rate": 40.0,
+    "trending_score": 19.5
+   },
+   {
+    "id": "sprite-fright-1",
+    "series": "Sprite Fright",
+    "part": 1,
+    "platform": "tiktok",
+    "hours": 47.0,
+    "views": 58,
+    "views_per_hour": 1.235,
+    "like_rate": 0.0,
+    "share_rate": 0.0,
+    "avg_watch_s": 35.01,
+    "hook": "Camping trip.|What could go wrong?",
+    "pct_views_per_hour": 10.0,
+    "pct_like_rate": 0.0,
+    "pct_share_rate": 40.0,
+    "trending_score": 10.5
    },
    {
     "id": "sintel-1",
@@ -1813,16 +2059,6 @@
   ],
   "queue_ranking": [
    {
-    "series": "Coffee Run",
-    "predicted_score": 58.1,
-    "blocked": false,
-    "tags": [
-     "comedy",
-     "no-dialogue",
-     "action"
-    ]
-   },
-   {
     "series": "Agent 327: Operation Barbershop",
     "predicted_score": 58.1,
     "blocked": false,
@@ -1833,56 +2069,48 @@
     ]
    },
    {
-    "series": "Charge",
-    "predicted_score": 57.5,
+    "series": "Glass Half",
+    "predicted_score": 57.2,
     "blocked": false,
+    "tags": [
+     "comedy",
+     "no-dialogue"
+    ]
+   },
+   {
+    "series": "Charge",
+    "predicted_score": 58.6,
+    "blocked": true,
     "tags": [
      "action",
      "no-dialogue"
     ]
    },
    {
-    "series": "Glass Half",
-    "predicted_score": 57.1,
-    "blocked": false,
+    "series": "How a Mosquito Operates (1912)",
+    "predicted_score": 54.0,
+    "blocked": true,
     "tags": [
+     "creature",
      "comedy",
+     "weird",
      "no-dialogue"
     ]
    },
    {
-    "series": "Caminandes: Llama Drama",
-    "predicted_score": 61.4,
+    "series": "The Cameraman's Revenge (1912)",
+    "predicted_score": 54.0,
     "blocked": true,
     "tags": [
-     "funny-animal",
-     "comedy",
-     "no-dialogue"
-    ]
-   },
-   {
-    "series": "Caminandes: Llamigos",
-    "predicted_score": 61.4,
-    "blocked": true,
-    "tags": [
-     "funny-animal",
-     "comedy",
-     "no-dialogue"
-    ]
-   },
-   {
-    "series": "Wing It!",
-    "predicted_score": 61.4,
-    "blocked": true,
-    "tags": [
-     "funny-animal",
+     "weird",
+     "creature",
      "comedy",
      "no-dialogue"
     ]
    },
    {
     "series": "Cosmos Laundromat: First Cycle",
-    "predicted_score": 51.7,
+    "predicted_score": 50.4,
     "blocked": true,
     "tags": [
      "surreal",
@@ -1892,7 +2120,7 @@
    },
    {
     "series": "Gulliver's Travels (1939)",
-    "predicted_score": 50.0,
+    "predicted_score": 49.4,
     "blocked": true,
     "tags": [
      "classic-cartoon",
@@ -1901,5 +2129,6 @@
     ]
    }
   ]
- }
+ },
+ "inventory_notes_2026_11_29": "YouTube channel is LOCKED in Buffer since a 3rd channel (TikTok think_twice1234, used by another project) was added on 2026-11-28; plan allows 2 channels. YouTube posts cannot be read, confirmed or scheduled until Hunter unlocks it. TikTok extra slots (7 AM, 10:30 AM, 2 PM, 9 PM) were added by a non-ToonSprout session on 2026-11-28; daily run only fills the approved 9/12/4/7 grid until Hunter confirms 8/day."
 }
