@@ -17,10 +17,10 @@ def rev_in(lt):
 
 
 # ---------------- color vision test ----------------
-def v_colortest(name="mg13_color_test", seed=21):
+def v_colortest(name="mg13_color_test", seed=21, levels=None):
     rng = random.Random(seed)
     # (grid size, base colour, shade difference)
-    levels = [(4, (40, 150, 230), 34), (6, (230, 70, 120), 20), (8, (60, 200, 110), 12)]
+    levels = levels or [(4, (40, 150, 230), 34), (6, (230, 70, 120), 20), (8, (60, 200, 110), 12)]
     G0, S = 120, 840
     boards = []
     for n, base, diff in levels:
