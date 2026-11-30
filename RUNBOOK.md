@@ -21,7 +21,7 @@ This branch (`pipeline`) holds the tooling and the content inventory. Finished v
 ## Slots (America/New_York, use the correct -05:00 / -04:00 offset)
 
 - TikTok: 9:00 AM, 12:00 PM, 4:00 PM, 7:00 PM (4 a day; 7 PM evening slot added 2026-11-28 as a test, Hunter approved).
-  - From 2026-11-29 the owner's daily routine targets 8 TikTok posts/day. Extra slots added on top of the four: 7:00 AM, 10:30 AM, 2:00 PM, 9:00 PM. Two series can run in parallel (one in the 9/12/4/7 slots, one in the extra slots); the paid plan lifted the 10-scheduled-post cap. At 8/day the channel uses about 8 rendered episodes a day, so render a new story every run. Compare 7 PM posts' views/follows against the other slots in the daily summary after a week.
+  - Do NOT add extra TikTok slots. On 2026-11-29 another session added 7:00 AM, 10:30 AM, 2:00 PM and 9:00 PM slots (8 posts/day, two series interleaved) without Hunter's approval, and that day's per-post views fell from ~250 (Nov 26-28) to ~30, with several posts at 0-1 views after 7-11 h. Max 4 TikTok posts/day in the 9/12/4/7 grid, one series at a time, unless Hunter approves a change in a project thread. The account is on Buffer's FREE plan (10 scheduled posts per channel); nothing has been upgraded.
 - YouTube: 9:00 AM and 12:00 PM only. Buffer refused a 3rd YouTube post in one day ("maximum YouTube allows in a day (2)"). If that limit lifts, add 4:00 PM.
   - The YouTube limit is a ROLLING 24 h window and Buffer sends a few minutes late, so a plain 9 AM + 12 PM every day fails (failed 11-25 and 11-26). Rule: each YouTube post must be more than 24 h after the YouTube post two before it. With the 9 AM / 12 PM slots that is the repeating pattern "9+12, 12, 9" (4 posts per 3 days). See `youtube_spacing_rule` in inventory.json.
 - Buffer free plan: at most 10 scheduled posts per channel. TikTok at 4/day: fill up to 10 scheduled (about 2.5 days ahead), never more. YouTube: keep 3 days ahead.
@@ -62,6 +62,9 @@ How to use it:
 - First 3 s decide retention: no intros; hook text on screen in the first second; something changes on screen every 3-5 s.
 - Keep burned-in captions (most viewers watch muted).
 - Keep the gap between parts of a series at 1-3 days (current schedule already does this).
+- One series on the feed at a time. Interleaving two series (e.g. Headless Horseman and Sunshine Makers on the same day) splits the audience and makes every Part look like it is missing context.
+- Watch retention, not just views: in the daily summary report each new post's average watch time as a % of its length. Posts under 10% (e.g. Caminandes: Gran Dillama 4.9 s of 142 s, Llama Drama 7.8 s of 75 s) mean the opening isn't working; re-cut the next parts so the first 3 s is the strongest moment.
+- Finales get ~2.7x the views of Part 1s (avg 556 vs 203 on TikTok, Nov 24-29). For new series, open Part 1 on the most dramatic moment of the film (a 3-5 s flash-forward) before the story starts.
 - Things Hunter can do by hand (the API can't): pin Part 1 of the current series on the TikTok profile, and reply to comments.
 
 ## Follow prompts and covers (every episode, from 2026-11-28)
