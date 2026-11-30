@@ -10,3 +10,5 @@ Files:
 - huss_llamigos_1.mp4: "Caminandes: Llamigos" (c) Blender Foundation, caminandes.com, CC BY 3.0.
 - huss_cosmos_1.mp4: "Cosmos Laundromat: First Cycle" (c) Blender Institute, cosmoslaundromat.org, CC BY 4.0.
 - inthistown_bbb_party.mp4 (storytime episode, 75 s): full audio of @larpniverse's "In This Town Everybody Goes Out Partying Except Me" (with permission, as above) re-cut over "Big Buck Bunny" (c) Blender Foundation, CC BY 3.0.
+
+Animation permission (2026-11-30, 12:22 PM ET): Hunter Kass reported that @larpniverse also gave permission for ToonSprout to use their "huss huss" character animation. Files in huss/larpniverse/ are @larpniverse's own "In this town" videos (named by TikTok video id), upscaled to 1080x1920 with a credit line ("animation and voice: @larpniverse (used with permission)") and a ToonSprout follow end card. Credit @larpniverse in every post.
