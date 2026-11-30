@@ -120,8 +120,9 @@ Hunter's references are ~75-90 s "In this town…" storytimes: one narrator, wor
 ### @larpniverse animation episodes (default from 2026-11-30 12:22 PM ET)
 Hunter reported that @larpniverse also gave permission to use their "huss huss" character animation, and asked that huss episodes use it from now on, with the sound matching the animation. So episodes are now @larpniverse's own "In this town" videos (picture and sound stay in sync as published), with ToonSprout additions:
 1. `yt-dlp -o ID.mp4 https://www.tiktok.com/@larpniverse/video/ID` (no-watermark 720p file).
-2. `python3 -I scripts/huss/repost.py ID.mp4 OUT.mp4` upscales to 1080x1920, adds the credit line and a 1.6 s follow end card.
-3. Push to `media/huss/larpniverse/ID.mp4`. Post text credits `🎬🔊 animation & voice: @larpniverse (used with permission)`.
+2. `python3 -I scripts/huss/repost.py ID.mp4 OUT.mp4` upscales to 1080x1920 and adds a 1.6 s follow end card. No credit line in the video: on 2026-11-30 Hunter said the permission doesn't require one.
+3. Push to `media/huss/larpniverse/ID.mp4`. Post text keeps a short `🎬🔊 animation & voice: @larpniverse` mention unless Hunter says to drop it.
+4. Other creators: Hunter says other creators with the same animation style have also given permission. Only use an account after Hunter names it and it's recorded in `media/huss/LICENSE.md`.
 - Skip videos built on other people's IP or music (e.g. Tung Tung Tung, Fortnite pirate token, the "Golden Tree" song video, edgy ones such as "Chicago ahh town" and "hypergamy"). Don't repost the 91M-view party original (7707635922652630285); it's too widely seen.
 - Ready on media (not yet posted unless inventory says so): 7711816396260064525 (people disappeared), 7710222607064288542 (haunted farmhouse), 7709956179715230989 (Checkmate), 7710334846748429599 (Promises), 7707058457534369037 (Showers cost millions).
 - Watch reach: TikTok can limit reposted content as "unoriginal". If views stay low, add more ToonSprout value (hook card, commentary) or go back to the licensed-film recuts.
