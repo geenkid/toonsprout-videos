@@ -1981,9 +1981,10 @@
    "credit": "animation & voice: @larpniverse (used with permission)",
    "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/huss/larpniverse/7711316653946047757.mp4",
    "tiktok": {
-    "status": "sending",
+    "status": "published",
     "buffer_post_id": "6b0db2dd935a1cc47ee0110b",
-    "due": "2026-11-30T12:31:09-05:00"
+    "sent": "2026-11-30T12:32:37-05:00",
+    "url": "https://tiktok.com/@toonsprout0/video/7714018470756715790"
    },
    "youtube": {
     "status": "skip (Buffer YouTube locked)"
