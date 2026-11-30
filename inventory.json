@@ -1970,6 +1970,104 @@
    "youtube": {
     "status": "skip (Buffer YouTube locked)"
    }
+  },
+  {
+   "series": "In This Town (@larpniverse animation)",
+   "id": "larpniverse-7711316653946047757",
+   "title": "In this town everything was different",
+   "source": "https://www.tiktok.com/@larpniverse/video/7711316653946047757",
+   "license": "Animation and voice by @larpniverse, used with the creator's permission (reported by Hunter 2026-11-30)",
+   "evidence": "media/huss/LICENSE.md",
+   "credit": "animation & voice: @larpniverse (used with permission)",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/huss/larpniverse/7711316653946047757.mp4",
+   "tiktok": {
+    "status": "sending",
+    "buffer_post_id": "6b0db2dd935a1cc47ee0110b",
+    "due": "2026-11-30T12:31:09-05:00"
+   },
+   "youtube": {
+    "status": "skip (Buffer YouTube locked)"
+   }
+  },
+  {
+   "series": "In This Town (@larpniverse animation)",
+   "id": "larpniverse-7711817396260064525",
+   "title": "In this town people disappeared",
+   "source": "https://www.tiktok.com/@larpniverse/video/7711817396260064525",
+   "license": "Animation and voice by @larpniverse, used with the creator's permission (reported by Hunter 2026-11-30)",
+   "evidence": "media/huss/LICENSE.md",
+   "credit": "animation & voice: @larpniverse (used with permission)",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/huss/larpniverse/7711817396260064525.mp4",
+   "tiktok": {
+    "status": "rendered"
+   },
+   "youtube": {
+    "status": "skip (Buffer YouTube locked)"
+   }
+  },
+  {
+   "series": "In This Town (@larpniverse animation)",
+   "id": "larpniverse-7710222607064288542",
+   "title": "This farmhouse is haunted",
+   "source": "https://www.tiktok.com/@larpniverse/video/7710222607064288542",
+   "license": "Animation and voice by @larpniverse, used with the creator's permission (reported by Hunter 2026-11-30)",
+   "evidence": "media/huss/LICENSE.md",
+   "credit": "animation & voice: @larpniverse (used with permission)",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/huss/larpniverse/7710222607064288542.mp4",
+   "tiktok": {
+    "status": "rendered"
+   },
+   "youtube": {
+    "status": "skip (Buffer YouTube locked)"
+   }
+  },
+  {
+   "series": "In This Town (@larpniverse animation)",
+   "id": "larpniverse-7709956179715230989",
+   "title": "Checkmate",
+   "source": "https://www.tiktok.com/@larpniverse/video/7709956179715230989",
+   "license": "Animation and voice by @larpniverse, used with the creator's permission (reported by Hunter 2026-11-30)",
+   "evidence": "media/huss/LICENSE.md",
+   "credit": "animation & voice: @larpniverse (used with permission)",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/huss/larpniverse/7709956179715230989.mp4",
+   "tiktok": {
+    "status": "rendered"
+   },
+   "youtube": {
+    "status": "skip (Buffer YouTube locked)"
+   }
+  },
+  {
+   "series": "In This Town (@larpniverse animation)",
+   "id": "larpniverse-7710334846748429599",
+   "title": "Promises need to be kept",
+   "source": "https://www.tiktok.com/@larpniverse/video/7710334846748429599",
+   "license": "Animation and voice by @larpniverse, used with the creator's permission (reported by Hunter 2026-11-30)",
+   "evidence": "media/huss/LICENSE.md",
+   "credit": "animation & voice: @larpniverse (used with permission)",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/huss/larpniverse/7710334846748429599.mp4",
+   "tiktok": {
+    "status": "rendered"
+   },
+   "youtube": {
+    "status": "skip (Buffer YouTube locked)"
+   }
+  },
+  {
+   "series": "In This Town (@larpniverse animation)",
+   "id": "larpniverse-7707058457534369037",
+   "title": "Showers cost millions",
+   "source": "https://www.tiktok.com/@larpniverse/video/7707058457534369037",
+   "license": "Animation and voice by @larpniverse, used with the creator's permission (reported by Hunter 2026-11-30)",
+   "evidence": "media/huss/LICENSE.md",
+   "credit": "animation & voice: @larpniverse (used with permission)",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/huss/larpniverse/7707058457534369037.mp4",
+   "tiktok": {
+    "status": "rendered"
+   },
+   "youtube": {
+    "status": "skip (Buffer YouTube locked)"
+   }
   }
  ],
  "test_posts": [
@@ -2694,8 +2792,12 @@
   "status": "pending Hunter's slot choice (2026-11-30)",
   "recommended": "one huss edit per day in the 7 PM ET TikTok slot, keeping 4 posts/day",
   "next_up": [
-   "huss-llamigos-1",
-   "huss-cosmos-1"
-  ]
+   "larpniverse-7711817396260064525",
+   "larpniverse-7710222607064288542",
+   "larpniverse-7709956179715230989",
+   "larpniverse-7710334846748429599",
+   "larpniverse-7707058457534369037"
+  ],
+  "note": "From 2026-11-30 Hunter wants @larpniverse animation episodes (not film recuts)."
  }
 }

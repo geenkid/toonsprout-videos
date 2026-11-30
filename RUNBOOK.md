@@ -116,3 +116,12 @@ Hunter's references are ~75-90 s "In this town…" storytimes: one narrator, wor
 3. Shot list: `[audio_time, source_seconds, crop_x]` per beat, one cut per "huss" (see `scripts/huss/stories/bbb_party.json`). Keep each character on one animal (e.g. Kevin = the bird). Check a contact sheet of every shot's first frame for empty or blocked frames.
 4. Render: `python3 -I scripts/huss/storytime.py SPEC SOURCE story.mp4 words.json OUT.mp4` (adds the follow end card and credit line).
 5. Post text credits `🔊 story & voice: @larpniverse (used with permission)` + film credit.
+
+### @larpniverse animation episodes (default from 2026-11-30 12:22 PM ET)
+Hunter reported that @larpniverse also gave permission to use their "huss huss" character animation, and asked that huss episodes use it from now on, with the sound matching the animation. So episodes are now @larpniverse's own "In this town" videos (picture and sound stay in sync as published), with ToonSprout additions:
+1. `yt-dlp -o ID.mp4 https://www.tiktok.com/@larpniverse/video/ID` (no-watermark 720p file).
+2. `python3 -I scripts/huss/repost.py ID.mp4 OUT.mp4` upscales to 1080x1920, adds the credit line and a 1.6 s follow end card.
+3. Push to `media/huss/larpniverse/ID.mp4`. Post text credits `🎬🔊 animation & voice: @larpniverse (used with permission)`.
+- Skip videos built on other people's IP or music (e.g. Tung Tung Tung, Fortnite pirate token, the "Golden Tree" song video, edgy ones such as "Chicago ahh town" and "hypergamy"). Don't repost the 91M-view party original (7707635922652630285); it's too widely seen.
+- Ready on media (not yet posted unless inventory says so): 7711816396260064525 (people disappeared), 7710222607064288542 (haunted farmhouse), 7709956179715230989 (Checkmate), 7710334846748429599 (Promises), 7707058457534369037 (Showers cost millions).
+- Watch reach: TikTok can limit reposted content as "unoriginal". If views stay low, add more ToonSprout value (hook card, commentary) or go back to the licensed-film recuts.
