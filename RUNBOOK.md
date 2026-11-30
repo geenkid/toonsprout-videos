@@ -98,3 +98,13 @@ python3 -I scripts/render.py SRC SRT START END "TITLE" "PART n of N" "Hook|line 
 ```
 
 1080x1920, blurred background, burned subtitles, hook text for the first 3.5 s, progress bar, halfway follow nudge, 2.5 s end card, cover as the first frames, H.264 capped at 3.5 Mbps so files stay under 100 MB (an ~85 s part is ~40 MB). Use an empty SRT file for films with no dialogue. Final video length = END - START + 2.6 s. Look at a few frames (cover, 1 s, halfway, end card) before pushing.
+
+## Huss huss huss trend edits (since 2026-11-30)
+
+Hunter asked ToonSprout to join the TikTok "huss huss huss" / "In this town everybody goes out partying except me" trend. The edits are ~6 s meme cuts of our licensed films timed to the original hook audio.
+
+- **Audio rights:** the hook is @larpniverse's original sound. On 2026-11-30 Hunter reported that @larpniverse texted permission for ToonSprout to use their sounds (record in `media/huss/LICENSE.md`). Use only the stored hook (`media/huss/hook_larpniverse.m4a`, first 4.5 s). Never use other creators' audio or AI voice clones. Every post text credits `🔊 sound: @larpniverse (used with permission)` plus the film credit.
+- **Footage:** CC BY / public-domain films only, 1080p sources (low-res public-domain prints look bad at 9:16 crops). Arc: a crowd/party shot ("in this town everybody goes out partying"), a lonely hero ("except me"), then one cut per "huss" (5 quick close-ups, the last one longest), and a 1.3 s "follow @toonsprout0 for more" end card.
+- **Render:** write a spec (see `scripts/huss/specs/*.json`) and run `python3 -I scripts/huss/huss_edit.py SPEC SOURCE_VIDEO hook_larpniverse.m4a OUT.mp4`. Shot durations must stay 1.40 / 0.93 / 0.30 / 0.40 / 0.23 / 0.27 / 0.90 / 1.30 s so cuts land on the beats. Check a contact sheet (`ffmpeg -vf fps=3,scale=150:-1,tile=9x2`) for scene cuts inside a shot and captions covering faces before pushing to `media/huss/`.
+- **Post text:** `in this town everybody goes out partying except me <emoji> huss huss huss #hussHussHuss #inthistown #<film> #cartoon #animation #fyp` + newline + credits. TikTok only (YouTube is locked in Buffer). Video asset `thumbnailOffset: 500`.
+- **Schedule:** see `huss_schedule` in inventory.json (slot choice pending with Hunter as of 2026-11-30). Huss edits count toward the 4-a-day TikTok total.

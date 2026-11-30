@@ -1892,6 +1892,63 @@
     "due": "2026-12-01T14:00:00-05:00",
     "scheduling": "notification (owner adds the trending Huss Huss Huss sound in the TikTok app)"
    }
+  },
+  {
+   "series": "Huss Huss Huss (trend)",
+   "id": "huss-bbb-1",
+   "film": "Big Buck Bunny",
+   "license": "CC BY 3.0",
+   "audio_license": "Sound: hook of @larpniverse's 'In This Town Everybody Goes Out Partying Except Me', used with the creator's permission (texted to Hunter 2026-11-30).",
+   "evidence": "media/huss/LICENSE.md",
+   "credit": "\"Big Buck Bunny\" (c) Blender Foundation, CC BY 3.0",
+   "spec": "scripts/huss/specs/bbb_1.json",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/huss/huss_bbb_1.mp4",
+   "duration_s": 5.7,
+   "tiktok": {
+    "status": "published",
+    "buffer_post_id": "6b0d85c2859bea0553175ec3",
+    "sent": "2026-11-30T09:19:23-05:00",
+    "url": "https://tiktok.com/@toonsprout0/video/7713968794665749774"
+   },
+   "youtube": {
+    "status": "skip (Buffer YouTube locked)"
+   }
+  },
+  {
+   "series": "Huss Huss Huss (trend)",
+   "id": "huss-llamigos-1",
+   "film": "Caminandes: Llamigos",
+   "license": "CC BY 3.0",
+   "audio_license": "Sound: hook of @larpniverse's 'In This Town Everybody Goes Out Partying Except Me', used with the creator's permission (texted to Hunter 2026-11-30).",
+   "evidence": "media/huss/LICENSE.md",
+   "credit": "\"Caminandes: Llamigos\" (c) Blender Foundation, caminandes.com, CC BY 3.0",
+   "spec": "scripts/huss/specs/llamigos_1.json",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/huss/huss_llamigos_1.mp4",
+   "duration_s": 5.7,
+   "tiktok": {
+    "status": "rendered"
+   },
+   "youtube": {
+    "status": "skip (Buffer YouTube locked)"
+   }
+  },
+  {
+   "series": "Huss Huss Huss (trend)",
+   "id": "huss-cosmos-1",
+   "film": "Cosmos Laundromat",
+   "license": "CC BY 4.0",
+   "audio_license": "Sound: hook of @larpniverse's 'In This Town Everybody Goes Out Partying Except Me', used with the creator's permission (texted to Hunter 2026-11-30).",
+   "evidence": "media/huss/LICENSE.md",
+   "credit": "\"Cosmos Laundromat: First Cycle\" (c) Blender Institute, cosmoslaundromat.org, CC BY 4.0",
+   "spec": "scripts/huss/specs/cosmos_1.json",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/huss/huss_cosmos_1.mp4",
+   "duration_s": 5.7,
+   "tiktok": {
+    "status": "rendered"
+   },
+   "youtube": {
+    "status": "skip (Buffer YouTube locked)"
+   }
   }
  ],
  "test_posts": [
@@ -2611,5 +2668,13 @@
    }
   ]
  },
- "inventory_notes_2026_11_30": "YouTube channel still LOCKED in Buffer (3 channels on a 2-channel plan; think_twice1234 belongs to another project). TikTok: 2026-11-29 posted 8 times because the extra 7 AM / 10:30 AM / 2 PM / 9 PM posts added by another session on 11-28 are still queued; the daily run only adds posts in the approved 9/12/4/7 grid until Hunter confirms 8/day. Source queue is nearly empty: only Gulliver's Travels (needs Whisper subtitles, ~25 parts) is unblocked; next run should find new CC BY / PD funny-animal or comedy films."
+ "inventory_notes_2026_11_30": "YouTube channel still LOCKED in Buffer (3 channels on a 2-channel plan; think_twice1234 belongs to another project). TikTok: 2026-11-29 posted 8 times because the extra 7 AM / 10:30 AM / 2 PM / 9 PM posts added by another session on 11-28 are still queued; the daily run only adds posts in the approved 9/12/4/7 grid until Hunter confirms 8/day. Source queue is nearly empty: only Gulliver's Travels (needs Whisper subtitles, ~25 parts) is unblocked; next run should find new CC BY / PD funny-animal or comedy films.",
+ "huss_schedule": {
+  "status": "pending Hunter's slot choice (2026-11-30)",
+  "recommended": "one huss edit per day in the 7 PM ET TikTok slot, keeping 4 posts/day",
+  "next_up": [
+   "huss-llamigos-1",
+   "huss-cosmos-1"
+  ]
+ }
 }
