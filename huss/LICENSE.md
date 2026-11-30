@@ -9,3 +9,4 @@ Files:
 - huss_bbb_1.mp4: "Big Buck Bunny" (c) Blender Foundation, CC BY 3.0.
 - huss_llamigos_1.mp4: "Caminandes: Llamigos" (c) Blender Foundation, caminandes.com, CC BY 3.0.
 - huss_cosmos_1.mp4: "Cosmos Laundromat: First Cycle" (c) Blender Institute, cosmoslaundromat.org, CC BY 4.0.
+- inthistown_bbb_party.mp4 (storytime episode, 75 s): full audio of @larpniverse's "In This Town Everybody Goes Out Partying Except Me" (with permission, as above) re-cut over "Big Buck Bunny" (c) Blender Foundation, CC BY 3.0.
