@@ -1259,7 +1259,7 @@
    "tiktok": {
     "status": "scheduled",
     "buffer_post_id": "6b0b29076deb644351d16a82",
-    "due": "2026-11-30T14:00:00-05:00"
+    "due": "2026-12-02T12:00:00-05:00"
    },
    "youtube": {
     "status": "rendered",
@@ -1291,7 +1291,7 @@
    "tiktok": {
     "status": "scheduled",
     "buffer_post_id": "6b0b778d1a50ad40507f3844",
-    "due": "2026-12-01T12:00:00-05:00"
+    "due": "2026-12-02T16:00:00-05:00"
    },
    "youtube": {
     "status": "rendered",
@@ -1485,7 +1485,7 @@
    "tiktok": {
     "status": "scheduled",
     "buffer_post_id": "6b0b778ec2c05b6cf4b63ec0",
-    "due": "2026-12-01T16:00:00-05:00"
+    "due": "2026-12-02T09:00:00-05:00"
    },
    "youtube": {
     "status": "rendered",
@@ -1618,7 +1618,7 @@
    "tiktok": {
     "status": "scheduled",
     "buffer_post_id": "6b0b778f6deb644351f1d388",
-    "due": "2026-12-01T19:00:00-05:00"
+    "due": "2026-12-03T09:00:00-05:00"
    },
    "youtube": {
     "status": "rendered"
@@ -1649,7 +1649,7 @@
    "tiktok": {
     "status": "scheduled",
     "buffer_post_id": "6b0b77905d4376bde3f04a59",
-    "due": "2026-12-02T09:00:00-05:00"
+    "due": "2026-12-03T12:00:00-05:00"
    },
    "youtube": {
     "status": "rendered"
@@ -1679,7 +1679,7 @@
    "tiktok": {
     "status": "scheduled",
     "buffer_post_id": "6b0ccbbaf3fb62025683b331",
-    "due": "2026-12-02T12:00:00-05:00"
+    "due": "2026-12-03T16:00:00-05:00"
    },
    "youtube": {
     "status": "rendered"
@@ -1709,7 +1709,7 @@
    "tiktok": {
     "status": "scheduled",
     "buffer_post_id": "6b0ccbc7ccd8867028486940",
-    "due": "2026-12-02T16:00:00-05:00"
+    "due": "2026-12-04T09:00:00-05:00"
    },
    "youtube": {
     "status": "rendered"
@@ -1739,7 +1739,7 @@
    "tiktok": {
     "status": "scheduled",
     "buffer_post_id": "6b0ccbcb29c771e720f47361",
-    "due": "2026-12-02T19:00:00-05:00"
+    "due": "2026-12-04T12:00:00-05:00"
    },
    "youtube": {
     "status": "rendered"
@@ -2000,7 +2000,9 @@
    "credit": "animation & voice: @larpniverse (used with permission)",
    "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/huss/larpniverse/7711817396260064525.mp4",
    "tiktok": {
-    "status": "rendered"
+    "status": "scheduled",
+    "buffer_post_id": "6b0dba801905b1dabbc8ec2b",
+    "due": "2026-12-01T19:00:00-05:00"
    },
    "youtube": {
     "status": "skip (Buffer YouTube locked)"
@@ -2016,7 +2018,9 @@
    "credit": "animation & voice: @larpniverse (used with permission)",
    "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/huss/larpniverse/7710222607064288542.mp4",
    "tiktok": {
-    "status": "rendered"
+    "status": "scheduled",
+    "buffer_post_id": "6b0dba811905b1dabbc8eccd",
+    "due": "2026-12-02T19:00:00-05:00"
    },
    "youtube": {
     "status": "skip (Buffer YouTube locked)"
@@ -2032,7 +2036,9 @@
    "credit": "animation & voice: @larpniverse (used with permission)",
    "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/huss/larpniverse/7709956179715230989.mp4",
    "tiktok": {
-    "status": "rendered"
+    "status": "scheduled",
+    "buffer_post_id": "6b0dba8204731574e0cf66bc",
+    "due": "2026-12-03T19:00:00-05:00"
    },
    "youtube": {
     "status": "skip (Buffer YouTube locked)"
@@ -2048,7 +2054,9 @@
    "credit": "animation & voice: @larpniverse (used with permission)",
    "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/huss/larpniverse/7710334846748429599.mp4",
    "tiktok": {
-    "status": "rendered"
+    "status": "scheduled",
+    "buffer_post_id": "6b0dba84ab3d991795e51be9",
+    "due": "2026-12-04T19:00:00-05:00"
    },
    "youtube": {
     "status": "skip (Buffer YouTube locked)"
@@ -2064,7 +2072,9 @@
    "credit": "animation & voice: @larpniverse (used with permission)",
    "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/huss/larpniverse/7707058457534369037.mp4",
    "tiktok": {
-    "status": "rendered"
+    "status": "scheduled",
+    "buffer_post_id": "6b0dba853f8bfc141ebce325",
+    "due": "2026-12-05T19:00:00-05:00"
    },
    "youtube": {
     "status": "skip (Buffer YouTube locked)"
@@ -2790,15 +2800,10 @@
  },
  "inventory_notes_2026_11_30": "YouTube channel still LOCKED in Buffer (3 channels on a 2-channel plan; think_twice1234 belongs to another project). TikTok: 2026-11-29 posted 8 times because the extra 7 AM / 10:30 AM / 2 PM / 9 PM posts added by another session on 11-28 are still queued; the daily run only adds posts in the approved 9/12/4/7 grid until Hunter confirms 8/day. Source queue is nearly empty: only Gulliver's Travels (needs Whisper subtitles, ~25 parts) is unblocked; next run should find new CC BY / PD funny-animal or comedy films.",
  "huss_schedule": {
-  "status": "pending Hunter's slot choice (2026-11-30)",
-  "recommended": "one huss edit per day in the 7 PM ET TikTok slot, keeping 4 posts/day",
-  "next_up": [
-   "larpniverse-7711817396260064525",
-   "larpniverse-7710222607064288542",
-   "larpniverse-7709956179715230989",
-   "larpniverse-7710334846748429599",
-   "larpniverse-7707058457534369037"
-  ],
-  "note": "From 2026-11-30 Hunter wants @larpniverse animation episodes (not film recuts)."
+  "status": "active (default applied 2026-11-30 1 PM ET; Hunter didn't pick)",
+  "rule": "one @larpniverse huss episode per day in the 7 PM ET TikTok slot; story episodes take 9 AM/12 PM/4 PM; 4 posts/day total (plus the separate 2 PM In This Town reminder posts on Nov 30/Dec 1)",
+  "scheduled_through": "2026-12-05",
+  "next_up": [],
+  "note": "Queue is empty after Dec 5: download more @larpniverse 'In this town' videos with scripts/huss/repost.py (skip ones with others' IP/music)."
  }
 }
