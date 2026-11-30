@@ -3,3 +3,9 @@
 Video: "Big Buck Bunny" (c) Blender Foundation, peach.blender.org, Creative Commons Attribution 3.0. Changes: clips cut, reframed to 9:16, captions added.
 
 Audio: opening lines of the TikTok "In This Town Everybody Goes Out Partying Except Me" by @larpniverse (posted 2026-11-13). Used with the creator's permission: on 2026-11-30 Hunter Kass reported that @larpniverse replied by text saying ToonSprout can use their sounds. Credit @larpniverse in every post.
+
+Files:
+- hook_larpniverse.m4a: first 4.5 s of @larpniverse's original sound (the hook). Permission as above. Used only in ToonSprout huss edits.
+- huss_bbb_1.mp4: "Big Buck Bunny" (c) Blender Foundation, CC BY 3.0.
+- huss_llamigos_1.mp4: "Caminandes: Llamigos" (c) Blender Foundation, caminandes.com, CC BY 3.0.
+- huss_cosmos_1.mp4: "Cosmos Laundromat: First Cycle" (c) Blender Institute, cosmoslaundromat.org, CC BY 4.0.
