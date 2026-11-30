@@ -108,3 +108,11 @@ Hunter asked ToonSprout to join the TikTok "huss huss huss" / "In this town ever
 - **Render:** write a spec (see `scripts/huss/specs/*.json`) and run `python3 -I scripts/huss/huss_edit.py SPEC SOURCE_VIDEO hook_larpniverse.m4a OUT.mp4`. Shot durations must stay 1.40 / 0.93 / 0.30 / 0.40 / 0.23 / 0.27 / 0.90 / 1.30 s so cuts land on the beats. Check a contact sheet (`ffmpeg -vf fps=3,scale=150:-1,tile=9x2`) for scene cuts inside a shot and captions covering faces before pushing to `media/huss/`.
 - **Post text:** `in this town everybody goes out partying except me <emoji> huss huss huss #hussHussHuss #inthistown #<film> #cartoon #animation #fyp` + newline + credits. TikTok only (YouTube is locked in Buffer). Video asset `thumbnailOffset: 500`.
 - **Schedule:** see `huss_schedule` in inventory.json (slot choice pending with Hunter as of 2026-11-30). Huss edits count toward the 4-a-day TikTok total.
+
+### Storytime episodes (Hunter's reference style, 2026-11-30)
+Hunter's references are ~75-90 s "In this town…" storytimes: one narrator, word-by-word captions with a yellow keyword, "HUSS!" pops, twist ending. ToonSprout version: a full @larpniverse story audio (with permission) re-cut over one licensed film.
+1. Download the story: `yt-dlp -o story.mp4 https://www.tiktok.com/@larpniverse/video/<id>` (install yt-dlp in a venv). Only @larpniverse stories are covered by the permission.
+2. Word timings: `python -I scripts/huss/words.py story.wav words.json` (16 kHz mono wav; faster-whisper small.en).
+3. Shot list: `[audio_time, source_seconds, crop_x]` per beat, one cut per "huss" (see `scripts/huss/stories/bbb_party.json`). Keep each character on one animal (e.g. Kevin = the bird). Check a contact sheet of every shot's first frame for empty or blocked frames.
+4. Render: `python3 -I scripts/huss/storytime.py SPEC SOURCE story.mp4 words.json OUT.mp4` (adds the follow end card and credit line).
+5. Post text credits `🔊 story & voice: @larpniverse (used with permission)` + film credit.
