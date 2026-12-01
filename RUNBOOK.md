@@ -3,6 +3,25 @@
 This branch (`pipeline`) holds the tooling and the content inventory. Finished videos live on the `media` branch and are served from
 `https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/<series>/<file>.mp4`.
 
+## HUSS-ONLY MODE (since 2026-12-01, overrides everything below)
+
+Hunter: "Only post huss huss huss videos." Story episodes (Blender films, public-domain cartoons) had dropped to 0-2 views since Nov 29 while huss posts kept getting views. Until Hunter says otherwise:
+
+- ToonSprout (TikTok `toonsprout0`, YouTube `ToonSprout`) posts **only** huss / "In this town" episodes made from @larpniverse's own videos (animation + voice, permission in `media/huss/LICENSE.md`), via `scripts/huss/repost.py` (see "@larpniverse animation episodes"). Other creators only after Hunter names them and they're recorded in LICENSE.md.
+- **Do not** render, schedule or pick new story episodes. The "Story selection", "Genres and sources" and render.py sections are paused. Already-rendered story episodes are marked `parked` in inventory.json; leave them.
+- **Never touch** the `think_twice1234` TikTok channel in the same Buffer org (separate project).
+- **Slots:** TikTok 12:00 PM and 7:00 PM ET while there is a backlog of usable episodes; 1 a day at 7 PM when there isn't. Use 9 AM / 4 PM too (max 4/day) only if more than 6 days of unscheduled episodes are ready. **Never repost** an episode already posted, and don't fill slots by reposting. Fewer posts is fine.
+- **YouTube:** same episodes, max 2/day with the rolling-24 h rule ("Slots" below). The Buffer YouTube channel is locked (3 channels on a 2-channel plan) as of 2026-12-01, so skip YouTube until it unlocks.
+- **Supply:** @larpniverse posts about one video a day and roughly 60% are usable, so expect about 1 new huss episode a day. `huss_schedule.larpniverse_reviewed` in inventory.json lists every video already used or skipped (with reason).
+
+### Each day (huss-only)
+1. `git pull`; read `inventory.json`.
+2. Check yesterday's posts in Buffer (`get_post`), mark `published` + link, handle errors. Pull stats as before.
+3. List @larpniverse's videos: `yt-dlp --flat-playlist --print "%(id)s|%(view_count)s|%(duration)s|%(title)s" https://www.tiktok.com/@larpniverse` (yt-dlp in a venv). New = not in `larpniverse_reviewed.used` or `.skipped`.
+4. For each new one: download, make a contact sheet, skip if it uses others' IP (named characters/brands/games), someone else's music, crypto/memecoin promos, edgy topics, or is a music/dance clip with no story; record the skip reason. Otherwise `python3 -I scripts/huss/repost.py ID.mp4 ID_nc.mp4` and push both to `media/huss/larpniverse/`.
+5. Schedule usable episodes into the next free 12 PM / 7 PM TikTok slots (up to 3 days ahead), caption style: `In this town, <tease>... huss huss huss. <question> 👇 Follow for more In This Town stories #inthistown #huss #husshusshuss #roblox #animation #fyp` + newline + `🎬🔊 animation & voice: @larpniverse (used with permission)`, video `thumbnailOffset: 1000`. Check `list_posts` first (no duplicates).
+6. Commit inventory and post the summary (what was scheduled, how many days of huss posts are queued, any skips).
+
 ## Accounts
 
 - Buffer organization "My organization" (id `6b05bed28cc521b0525e124d`), free plan.
