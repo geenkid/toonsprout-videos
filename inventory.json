@@ -2212,11 +2212,11 @@
    "hook": "Everybody parties. Except him.",
    "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/inthistown/inthistown_part1.mp4",
    "tiktok": {
-    "status": "error",
-    "buffer_post_id": "6b0d83d0e1314b546fba1e0e",
-    "due": "2026-11-30T14:00:00-05:00",
-    "scheduling": "notification (owner adds the trending Huss Huss Huss sound in the TikTok app)",
-    "error": "2026-11-30 2 PM ET: Buffer 'trouble sending notifications to your mobile device' (reminder post needs the Buffer mobile app linked). Not retried: a retry fails the same way until Hunter links the app or the post is switched to automatic."
+    "status": "scheduled",
+    "buffer_post_id": "6b0f1e247b49d4706189a1b3",
+    "due": "2026-12-03T09:00:00-05:00",
+    "scheduling": "automatic",
+    "note": "2026-12-01 MindGlitch+ToonSprout routine: rescheduled as automatic post (earlier reminder post failed or was removed)"
    }
   },
   {
@@ -2232,9 +2232,10 @@
    "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/inthistown/inthistown_part2.mp4",
    "tiktok": {
     "status": "scheduled",
-    "buffer_post_id": "6b0d83d16611c43af8069aa7",
-    "due": "2026-12-01T14:00:00-05:00",
-    "scheduling": "notification (owner adds the trending Huss Huss Huss sound in the TikTok app)"
+    "buffer_post_id": "6b0f1e26b1ec587c3681ac9b",
+    "due": "2026-12-04T09:00:00-05:00",
+    "scheduling": "automatic",
+    "note": "2026-12-01 MindGlitch+ToonSprout routine: rescheduled as automatic post (earlier reminder post failed or was removed)"
    }
   },
   {
@@ -2285,7 +2286,11 @@
    "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/huss/huss_llamigos_1.mp4",
    "duration_s": 5.7,
    "tiktok": {
-    "status": "rendered"
+    "status": "scheduled",
+    "buffer_post_id": "6b0f1e259167db00b23b15c5",
+    "due": "2026-12-03T16:00:00-05:00",
+    "scheduling": "automatic",
+    "note": "2026-12-01 MindGlitch+ToonSprout routine"
    },
    "youtube": {
     "status": "skip (Buffer YouTube locked)"
@@ -2303,7 +2308,11 @@
    "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/huss/huss_cosmos_1.mp4",
    "duration_s": 5.7,
    "tiktok": {
-    "status": "rendered"
+    "status": "scheduled",
+    "buffer_post_id": "6b0f1e257b49d4706189a25c",
+    "due": "2026-12-03T21:00:00-05:00",
+    "scheduling": "automatic",
+    "note": "2026-12-01 MindGlitch+ToonSprout routine"
    },
    "youtube": {
     "status": "skip (Buffer YouTube locked)"
@@ -3368,5 +3377,6 @@
   "scheduled_through": "2026-12-05",
   "next_up": [],
   "note": "Queue is empty after Dec 5: download more @larpniverse 'In this town' videos with scripts/huss/repost.py (skip ones with others' IP/music)."
- }
+ },
+ "inventory_notes_2026_12_01": "Daily routine 2026-12-01 2:15 PM ET: story-film episodes still 0-3 views; huss/trend posts 54-166. Dec 3 TikTok filled to 5: 9 AM In This Town 1 (original), 12 PM + 7 PM larpniverse (already there), 4 PM huss_llamigos_1, 9 PM huss_cosmos_1; In This Town 2 on Dec 4 9 AM. Network to archive.org/blender.org still blocked."
 }
