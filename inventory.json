@@ -2732,6 +2732,48 @@
    "youtube": {
     "status": "skip (Buffer YouTube locked)"
    }
+  },
+  {
+   "series": "Huss Huss Huss (trend)",
+   "id": "huss-spritefright-1",
+   "film": "Sprite Fright",
+   "license": "CC BY 4.0",
+   "audio_license": "Sound: hook of @larpniverse's 'In This Town Everybody Goes Out Partying Except Me', used with the creator's permission (texted to Hunter 2026-11-30).",
+   "evidence": "media/huss/LICENSE.md",
+   "credit": "\"Sprite Fright\" (c) Blender Studio, studio.blender.org, CC BY 4.0",
+   "spec": "scripts/huss/specs/spritefright_1.json",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/huss/huss_spritefright_1.mp4",
+   "duration_s": 5.73,
+   "tiktok": {
+    "status": "scheduled",
+    "buffer_post_id": "6b107137ab56a3562a2edffa",
+    "due": "2026-12-04T16:00:00-05:00",
+    "scheduling": "automatic"
+   },
+   "youtube": {
+    "status": "skip (Buffer YouTube locked)"
+   }
+  },
+  {
+   "series": "Huss Huss Huss (trend)",
+   "id": "huss-llamadrama-1",
+   "film": "Caminandes: Llama Drama",
+   "license": "CC BY 3.0",
+   "audio_license": "Sound: hook of @larpniverse's 'In This Town Everybody Goes Out Partying Except Me', used with the creator's permission (texted to Hunter 2026-11-30).",
+   "evidence": "media/huss/LICENSE.md",
+   "credit": "\"Caminandes: Llama Drama\" (c) Blender Foundation, caminandes.com, CC BY 3.0",
+   "spec": "scripts/huss/specs/llamadrama_1.json",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/huss/huss_llamadrama_1.mp4",
+   "duration_s": 5.73,
+   "tiktok": {
+    "status": "scheduled",
+    "buffer_post_id": "6b1071395ead1a8ff7394b28",
+    "due": "2026-12-04T21:00:00-05:00",
+    "scheduling": "automatic"
+   },
+   "youtube": {
+    "status": "skip (Buffer YouTube locked)"
+   }
   }
  ],
  "test_posts": [
@@ -3759,5 +3801,6 @@
   "sustainable_rate": "@larpniverse posted ~22 videos Nov 13-Dec 1, ~13 usable: about 0.7 usable/day. After the backlog (Dec 5) expect ~1 huss post/day unless Hunter names more creators."
  },
  "inventory_notes_2026_12_01": "Daily routine 2026-12-01 2:15 PM ET: story-film episodes still 0-3 views; huss/trend posts 54-166. Dec 3 TikTok filled to 5: 9 AM In This Town 1 (original), 12 PM + 7 PM larpniverse (already there), 4 PM huss_llamigos_1, 9 PM huss_cosmos_1; In This Town 2 on Dec 4 9 AM. Network to archive.org/blender.org still blocked.",
- "inventory_notes_2026_12_01_run": "Daily run 2026-12-01 7:44 PM ET (huss-only mode per Hunter 12-01). TikTok sent today: Sunshine Makers 3 (9 AM, pre-huss-only queue), larpniverse vampire (12 PM, 104 views), people disappeared (7 PM, 114 views in 40 min). Sunshine Makers 2-3 are missing from TikTok's video list in Windsor. Added the 4 larpniverse episodes scheduled at 12 PM Dec 1-4 (were only on PR #6 branch) and huss_schedule from PR #6. One new @larpniverse upload (7714357865871379726) skipped: sponsored ad. Queue full through Dec 5 7 PM; nothing new scheduled or rendered. YouTube still locked in Buffer."
+ "inventory_notes_2026_12_01_run": "Daily run 2026-12-01 7:44 PM ET (huss-only mode per Hunter 12-01). TikTok sent today: Sunshine Makers 3 (9 AM, pre-huss-only queue), larpniverse vampire (12 PM, 104 views), people disappeared (7 PM, 114 views in 40 min). Sunshine Makers 2-3 are missing from TikTok's video list in Windsor. Added the 4 larpniverse episodes scheduled at 12 PM Dec 1-4 (were only on PR #6 branch) and huss_schedule from PR #6. One new @larpniverse upload (7714357865871379726) skipped: sponsored ad. Queue full through Dec 5 7 PM; nothing new scheduled or rendered. YouTube still locked in Buffer.",
+ "inventory_notes_2026_12_02_run": "MindGlitch+ToonSprout routine: film episodes still 0-3 views, huss/larpniverse posts 67-180. Filled ToonSprout Dec 4 4 PM + 9 PM with two new 5.7 s huss edits cut from already-rendered vertical episodes (scripts/huss/huss_band.py, since film sources stay blocked). Dec 4 ToonSprout now 5 posts."
 }
