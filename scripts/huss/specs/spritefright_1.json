@@ -1,0 +1,11 @@
+{"credit": "\"Sprite Fright\" (c) Blender Studio, CC BY 4.0",
+ "shots": [
+  {"ss": 17.0, "dur": 1.40, "cx": 260, "text": "in this town everybody", "text2": "goes out partying", "size": 76, "y": 150},
+  {"ss": 27.0, "dur": 0.93, "cx": 275, "text": "except me", "size": 110, "y": 170},
+  {"ss": 44.0, "dur": 0.30, "cx": 260, "text": "HUSS", "size": 170, "y": 1600},
+  {"ss": 48.5, "dur": 0.40, "cx": 260, "text": "HUSS HUSS", "size": 150, "y": 1610},
+  {"ss": 76.0, "dur": 0.23, "cx": 260, "text": "HUSS HUSS", "size": 150, "y": 1610},
+  {"ss": 80.0, "dur": 0.27, "cx": 260, "text": "HUSS HUSS HUSS", "size": 104, "y": 1630},
+  {"ss": 112.0, "dur": 0.90, "cx": 260, "text": "HUSS HUSS HUSS", "size": 104, "y": 1630},
+  {"ss": 92.0, "dur": 1.30, "cx": 260, "text": "follow @toonsprout0", "text2": "for more", "size": 76, "y": 150}
+ ]}
