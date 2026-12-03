@@ -10,8 +10,8 @@ EMOJI_FONT = "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf"
 
 
 # ---------------- count the squares on an R x C grid ----------------
-def v_squares_rect(R=3, C=4, name="mg21_count_squares_3x4", trap=None):
-    c = 200; S_w, S_h = C * c, R * c
+def v_squares_rect(R=3, C=4, name="mg21_count_squares_3x4", trap=None, c=200):
+    S_w, S_h = C * c, R * c
     G0 = ((W - S_w) // 2, 520 + (840 - S_h) // 2)
     plan = []
     for k in range(1, min(R, C) + 1):
