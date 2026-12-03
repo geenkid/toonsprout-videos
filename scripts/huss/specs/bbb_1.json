@@ -1,0 +1,11 @@
+{"credit": "\"Big Buck Bunny\" (c) Blender Foundation, CC BY 3.0",
+ "shots": [
+  {"ss": 194.0, "dur": 1.40, "cw": 607, "cx": 657, "text": "in this town everybody", "text2": "goes out partying", "size": 82, "y": 330},
+  {"ss": 191.5, "dur": 0.93, "cw": 607, "cx": 177, "text": "except me", "size": 110, "y": 380},
+  {"ss": 249.6, "dur": 0.30, "cw": 560, "cx": 860, "text": "HUSS", "size": 170, "y": 820},
+  {"ss": 319.2, "dur": 0.40, "cw": 500, "cx": 600, "text": "HUSS HUSS", "size": 150, "y": 820},
+  {"ss": 249.9, "dur": 0.23, "cw": 470, "cx": 900, "text": "HUSS HUSS", "size": 150, "y": 820},
+  {"ss": 319.6, "dur": 0.27, "cw": 430, "cx": 640, "text": "HUSS HUSS HUSS", "size": 104, "y": 830},
+  {"ss": 475.6, "dur": 0.90, "cw": 560, "cx": 680, "text": "HUSS HUSS HUSS", "size": 104, "y": 830},
+  {"ss": 478.2, "dur": 1.30, "cw": 607, "cx": 220, "text": "follow @toonsprout0", "text2": "for more", "size": 76, "y": 360}
+ ]}

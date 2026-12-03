@@ -3,6 +3,25 @@
 This branch (`pipeline`) holds the tooling and the content inventory. Finished videos live on the `media` branch and are served from
 `https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/<series>/<file>.mp4`.
 
+## HUSS-ONLY MODE (since 2026-12-01, overrides everything below)
+
+Hunter: "Only post huss huss huss videos." Story episodes (Blender films, public-domain cartoons) had dropped to 0-2 views since Nov 29 while huss posts kept getting views. Until Hunter says otherwise:
+
+- ToonSprout (TikTok `toonsprout0`, YouTube `ToonSprout`) posts **only** huss / "In this town" episodes made from @larpniverse's own videos (animation + voice, permission in `media/huss/LICENSE.md`), via `scripts/huss/repost.py` (see "@larpniverse animation episodes"). Other creators only after Hunter names them and they're recorded in LICENSE.md.
+- **Do not** render, schedule or pick new story episodes. The "Story selection", "Genres and sources" and render.py sections are paused. Already-rendered story episodes are marked `parked` in inventory.json; leave them.
+- **Never touch** the `think_twice1234` TikTok channel in the same Buffer org (separate project).
+- **Slots:** TikTok 12:00 PM and 7:00 PM ET while there is a backlog of usable episodes; 1 a day at 7 PM when there isn't. Use 9 AM / 4 PM too (max 4/day) only if more than 6 days of unscheduled episodes are ready. **Never repost** an episode already posted, and don't fill slots by reposting. Fewer posts is fine.
+- **YouTube:** same episodes, max 2/day with the rolling-24 h rule ("Slots" below). The Buffer YouTube channel is locked (3 channels on a 2-channel plan) as of 2026-12-01, so skip YouTube until it unlocks.
+- **Supply:** @larpniverse posts about one video a day and roughly 60% are usable, so expect about 1 new huss episode a day. `huss_schedule.larpniverse_reviewed` in inventory.json lists every video already used or skipped (with reason).
+
+### Each day (huss-only)
+1. `git pull`; read `inventory.json`.
+2. Check yesterday's posts in Buffer (`get_post`), mark `published` + link, handle errors. Pull stats as before.
+3. List @larpniverse's videos: `yt-dlp --flat-playlist --print "%(id)s|%(view_count)s|%(duration)s|%(title)s" https://www.tiktok.com/@larpniverse` (yt-dlp in a venv). New = not in `larpniverse_reviewed.used` or `.skipped`.
+4. For each new one: download, make a contact sheet, skip if it uses others' IP (named characters/brands/games), someone else's music, crypto/memecoin promos, edgy topics, or is a music/dance clip with no story; record the skip reason. Otherwise `python3 -I scripts/huss/repost.py ID.mp4 ID_nc.mp4` and push both to `media/huss/larpniverse/`.
+5. Schedule usable episodes into the next free 12 PM / 7 PM TikTok slots (up to 3 days ahead), caption style: `In this town, <tease>... huss huss huss. <question> 👇 Follow for more In This Town stories #inthistown #huss #husshusshuss #roblox #animation #fyp` + newline + `🎬🔊 animation & voice: @larpniverse (used with permission)`, video `thumbnailOffset: 1000`. Check `list_posts` first (no duplicates).
+6. Commit inventory and post the summary (what was scheduled, how many days of huss posts are queued, any skips).
+
 ## Accounts
 
 - Buffer organization "My organization" (id `6b05bed28cc521b0525e124d`), free plan.
@@ -98,3 +117,31 @@ python3 -I scripts/render.py SRC SRT START END "TITLE" "PART n of N" "Hook|line 
 ```
 
 1080x1920, blurred background, burned subtitles, hook text for the first 3.5 s, progress bar, halfway follow nudge, 2.5 s end card, cover as the first frames, H.264 capped at 3.5 Mbps so files stay under 100 MB (an ~85 s part is ~40 MB). Use an empty SRT file for films with no dialogue. Final video length = END - START + 2.6 s. Look at a few frames (cover, 1 s, halfway, end card) before pushing.
+
+## Huss huss huss trend edits (since 2026-11-30)
+
+Hunter asked ToonSprout to join the TikTok "huss huss huss" / "In this town everybody goes out partying except me" trend. The edits are ~6 s meme cuts of our licensed films timed to the original hook audio.
+
+- **Audio rights:** the hook is @larpniverse's original sound. On 2026-11-30 Hunter reported that @larpniverse texted permission for ToonSprout to use their sounds (record in `media/huss/LICENSE.md`). Use only the stored hook (`media/huss/hook_larpniverse.m4a`, first 4.5 s). Never use other creators' audio or AI voice clones. Every post text credits `🔊 sound: @larpniverse (used with permission)` plus the film credit.
+- **Footage:** CC BY / public-domain films only, 1080p sources (low-res public-domain prints look bad at 9:16 crops). Arc: a crowd/party shot ("in this town everybody goes out partying"), a lonely hero ("except me"), then one cut per "huss" (5 quick close-ups, the last one longest), and a 1.3 s "follow @toonsprout0 for more" end card.
+- **Render:** write a spec (see `scripts/huss/specs/*.json`) and run `python3 -I scripts/huss/huss_edit.py SPEC SOURCE_VIDEO hook_larpniverse.m4a OUT.mp4`. Shot durations must stay 1.40 / 0.93 / 0.30 / 0.40 / 0.23 / 0.27 / 0.90 / 1.30 s so cuts land on the beats. Check a contact sheet (`ffmpeg -vf fps=3,scale=150:-1,tile=9x2`) for scene cuts inside a shot and captions covering faces before pushing to `media/huss/`.
+- **Post text:** `in this town everybody goes out partying except me <emoji> huss huss huss #hussHussHuss #inthistown #<film> #cartoon #animation #fyp` + newline + credits. TikTok only (YouTube is locked in Buffer). Video asset `thumbnailOffset: 500`.
+- **Schedule:** see `huss_schedule` in inventory.json (slot choice pending with Hunter as of 2026-11-30). Huss edits count toward the 4-a-day TikTok total.
+
+### Storytime episodes (Hunter's reference style, 2026-11-30)
+Hunter's references are ~75-90 s "In this town…" storytimes: one narrator, word-by-word captions with a yellow keyword, "HUSS!" pops, twist ending. ToonSprout version: a full @larpniverse story audio (with permission) re-cut over one licensed film.
+1. Download the story: `yt-dlp -o story.mp4 https://www.tiktok.com/@larpniverse/video/<id>` (install yt-dlp in a venv). Only @larpniverse stories are covered by the permission.
+2. Word timings: `python -I scripts/huss/words.py story.wav words.json` (16 kHz mono wav; faster-whisper small.en).
+3. Shot list: `[audio_time, source_seconds, crop_x]` per beat, one cut per "huss" (see `scripts/huss/stories/bbb_party.json`). Keep each character on one animal (e.g. Kevin = the bird). Check a contact sheet of every shot's first frame for empty or blocked frames.
+4. Render: `python3 -I scripts/huss/storytime.py SPEC SOURCE story.mp4 words.json OUT.mp4` (adds the follow end card and credit line).
+5. Post text credits `🔊 story & voice: @larpniverse (used with permission)` + film credit.
+
+### @larpniverse animation episodes (default from 2026-11-30 12:22 PM ET)
+Hunter reported that @larpniverse also gave permission to use their "huss huss" character animation, and asked that huss episodes use it from now on, with the sound matching the animation. So episodes are now @larpniverse's own "In this town" videos (picture and sound stay in sync as published), with ToonSprout additions:
+1. `yt-dlp -o ID.mp4 https://www.tiktok.com/@larpniverse/video/ID` (no-watermark 720p file).
+2. `python3 -I scripts/huss/repost.py ID.mp4 OUT.mp4` upscales to 1080x1920 and adds a 1.6 s follow end card. No credit line in the video: on 2026-11-30 Hunter said the permission doesn't require one.
+3. Push to `media/huss/larpniverse/ID.mp4`. Post text keeps a short `🎬🔊 animation & voice: @larpniverse` mention unless Hunter says to drop it.
+4. Other creators: Hunter says other creators with the same animation style have also given permission. Only use an account after Hunter names it and it's recorded in `media/huss/LICENSE.md`.
+- Skip videos built on other people's IP or music (e.g. Tung Tung Tung, Fortnite pirate token, the "Golden Tree" song video, edgy ones such as "Chicago ahh town" and "hypergamy"). Don't repost the 91M-view party original (7707635922652630285); it's too widely seen.
+- Ready on media (not yet posted unless inventory says so): 7711816396260064525 (people disappeared), 7710222607064288542 (haunted farmhouse), 7709956179715230989 (Checkmate), 7710334846748429599 (Promises), 7707058457534369037 (Showers cost millions).
+- Watch reach: TikTok can limit reposted content as "unoriginal". If views stay low, add more ToonSprout value (hook card, commentary) or go back to the licensed-film recuts.
