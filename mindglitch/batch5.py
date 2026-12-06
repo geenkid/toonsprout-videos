@@ -9,8 +9,8 @@ from batch4 import _w
 
 
 # ---------------- NEW: count the rectangles on an R x C grid ----------------
-def v_rectangles(R=2, C=3, trap=6, name="mg30_count_rectangles"):
-    c = 260; S_w, S_h = C * c, R * c
+def v_rectangles(R=2, C=3, trap=6, name="mg30_count_rectangles", c=260):
+    S_w, S_h = C * c, R * c
     G0 = ((W - S_w) // 2, 560 + (760 - S_h) // 2)
     rects = []  # (h, w, r, q), ordered by size so the reveal builds up
     for h in range(1, R + 1):
