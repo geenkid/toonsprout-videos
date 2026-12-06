@@ -2878,9 +2878,15 @@
    "credit": "animation & voice: @larpniverse (used with permission)",
    "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/huss/larpniverse/7707058457534369037_nc.mp4",
    "tiktok": {
-    "status": "scheduled",
+    "status": "published",
     "buffer_post_id": "6b0dba853f8bfc141ebce325",
-    "due": "2026-12-05T19:00:00-05:00"
+    "due": "2026-12-05T19:00:00-05:00",
+    "link": "https://www.tiktok.com/@toonsprout0/video/7715974827642768654",
+    "stats_2026_12_05": {
+     "views": 117,
+     "likes": 0,
+     "note": "same-day snapshot (Windsor)"
+    }
    },
    "youtube": {
     "status": "skip (Buffer YouTube locked)"
@@ -3131,10 +3137,16 @@
    "source": "https://www.tiktok.com/@larpniverse/video/7714854493464104206",
    "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/huss/larpniverse/7714854493464104206_nc.mp4",
    "tiktok": {
-    "status": "scheduled",
+    "status": "published",
     "buffer_post_id": "6b10bd15f45a8107a97173b3",
     "due": "2026-12-05T12:00:00-05:00",
-    "scheduling": "automatic"
+    "scheduling": "automatic",
+    "link": "https://www.tiktok.com/@toonsprout0/video/7715866783676206349",
+    "stats_2026_12_05": {
+     "views": 35,
+     "likes": 0,
+     "note": "same-day snapshot (Windsor)"
+    }
    },
    "youtube": {
     "status": "skip (Buffer YouTube locked)"
@@ -3181,6 +3193,50 @@
    },
    "youtube": {
     "status": "skip (Buffer YouTube locked)"
+   }
+  },
+  {
+   "series": "In This Town (@larpniverse animation)",
+   "license": "Animation and voice by @larpniverse, used with the creator's permission (reported by Hunter 2026-11-30)",
+   "evidence": "media/huss/LICENSE.md",
+   "credit": "animation & voice: @larpniverse (used with permission)",
+   "review": "original story + voice, no others' IP or music (transcript + contact sheet checked 2026-12-05)",
+   "youtube": {
+    "status": "skip (Buffer YouTube locked)"
+   },
+   "id": "larpniverse-7715622366595812621",
+   "title": "The longer you sleep, the stronger you become",
+   "source": "https://www.tiktok.com/@larpniverse/video/7715622366595812621",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/huss/larpniverse/7715622366595812621_nc.mp4",
+   "duration_s": 94.31,
+   "tiktok": {
+    "status": "scheduled",
+    "buffer_post_id": "6b14b1141c202fc1dc3c56ea",
+    "due": "2026-12-07T12:00:00-05:00",
+    "scheduling": "automatic",
+    "thumbnail_offset_ms": 1000
+   }
+  },
+  {
+   "series": "In This Town (@larpniverse animation)",
+   "license": "Animation and voice by @larpniverse, used with the creator's permission (reported by Hunter 2026-11-30)",
+   "evidence": "media/huss/LICENSE.md",
+   "credit": "animation & voice: @larpniverse (used with permission)",
+   "review": "original story + voice, no others' IP or music (transcript + contact sheet checked 2026-12-05)",
+   "youtube": {
+    "status": "skip (Buffer YouTube locked)"
+   },
+   "id": "larpniverse-7715930175963221261",
+   "title": "Elements (born with an element, except one boy)",
+   "source": "https://www.tiktok.com/@larpniverse/video/7715930175963221261",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/huss/larpniverse/7715930175963221261_nc.mp4",
+   "duration_s": 94.78,
+   "tiktok": {
+    "status": "scheduled",
+    "buffer_post_id": "6b14b1158f3fff7d72a50a3c",
+    "due": "2026-12-07T19:00:00-05:00",
+    "scheduling": "automatic",
+    "thumbnail_offset_ms": 1000
    }
   }
  ],
@@ -4174,7 +4230,7 @@
  "huss_schedule": {
   "status": "HUSS-ONLY since 2026-12-01 (Hunter: \"Only post huss huss huss videos\")",
   "rule": "ToonSprout posts only @larpniverse (and creators Hunter names) huss / In This Town episodes. No story episodes. TikTok slots 12 PM + 7 PM ET while backlog lasts, then 1/day (7 PM) as new uploads appear; never repost. Max 4/day (9 AM, 12 PM, 4 PM, 7 PM) only if supply allows. YouTube: same episodes, 2/day cap + rolling-24h rule, once Buffer unlocks the channel.",
-  "scheduled_through": "2026-12-06",
+  "scheduled_through": "2026-12-07",
   "larpniverse_reviewed": {
    "used": [
     "7711316653946047757",
@@ -4189,7 +4245,9 @@
     "7707331694285638943",
     "7714854493464104206",
     "7714792197949803806",
-    "7715171214876003598"
+    "7715171214876003598",
+    "7715622366595812621",
+    "7715930175963221261"
    ],
    "skipped": {
     "7714045397865450765": "Slender Man (others IP)",
@@ -4206,11 +4264,11 @@
     "7707385194667461901": "Tung Tung IP",
     "7714357865871379726": "sponsored Eldorado.gg item-marketplace ad + Steal a Brainrot / Grow a Garden IP"
    },
-   "checked_at": "2026-12-04T19:50:00-05:00"
+   "checked_at": "2026-12-05T19:50:00-05:00"
   },
   "next_up": [
    "1347 Part 2 when @larpniverse posts it",
-   "any new usable @larpniverse upload"
+   "any new usable @larpniverse upload (Dec 8 12 PM / 7 PM open)"
   ],
   "sustainable_rate": "@larpniverse posted ~22 videos Nov 13-Dec 1, ~13 usable: about 0.7 usable/day. After the backlog (Dec 5) expect ~1 huss post/day unless Hunter names more creators."
  },
@@ -4219,5 +4277,6 @@
  "inventory_notes_2026_12_02_run": "MindGlitch+ToonSprout routine: film episodes still 0-3 views, huss/larpniverse posts 67-180. Filled ToonSprout Dec 4 4 PM + 9 PM with two new 5.7 s huss edits cut from already-rendered vertical episodes (scripts/huss/huss_band.py, since film sources stay blocked). Dec 4 ToonSprout now 5 posts.",
  "inventory_notes_2026_12_02_evening_run": "Daily run 2026-12-02 7:45 PM ET. Sent today: billion dollars (12 PM, 65 views, 34.5 s avg watch) and haunted farmhouse (7 PM, 113 views in ~45 min). Two new @larpniverse uploads (Lighthouse, 1347 Part 1) both original sound/no others' IP: rendered with repost.py, pushed to media. Lighthouse scheduled Dec 5 12 PM; 1347 Part 1 held for Dec 6. Parked story entries still marked scheduled (removed from Buffer 12-01): wing-it-1, wing-it-2, the-sunshine-makers-4, the-sunshine-makers-5, the-sunshine-makers-6, coffee-run-1, coffee-run-2, cosmos-laundromat-1, cosmos-laundromat-2, cosmos-laundromat-3, cosmos-laundromat-4, cosmos-laundromat-5, cosmos-laundromat-6, cosmos-laundromat-7. YouTube still locked.",
  "inventory_notes_2026_12_03_run": "Daily run 2026-12-03 7:45 PM ET (no earlier Dec 3 run commit). All 4 Dec 3 TikTok posts sent: In This Town Part 1 original (9 AM, 123 views), Le Pain (12 PM, 73), huss Llamigos edit (4 PM, 146), Checkmate (7 PM, 117 in ~50 min). One new @larpniverse upload (7715171214876003598, younger = stronger) reviewed OK, rendered, pushed to media, scheduled Dec 6 12 PM. 1347 Part 1 scheduled Dec 6 7 PM (Part 2 not posted yet). TikTok queue full through Dec 6 7 PM; Dec 4-5 still carry the other session's extra huss band edits (4 PM / 9 PM, plus 9 AM Dec 5). YouTube still locked.",
- "inventory_notes_2026_12_04_run": "Daily run 2026-12-04 7:45 PM ET. All 4 Dec 4 TikTok posts sent (In This Town Part 2 original 9 AM, Never get an F 12 PM, huss Sprite Fright edit 4 PM, Promises 7 PM). Stats from Windsor: Checkmate best ever huss post (610 views, 24 likes in 24 h). No new @larpniverse upload since 7715171214876003598, so nothing new to schedule; TikTok queue already full through Dec 6 7 PM (larpniverse) with the other session's band edits at 9 AM/4 PM/9 PM. Dec 7 has no larpniverse episode yet (1347 Part 2 pending). YouTube still locked."
+ "inventory_notes_2026_12_04_run": "Daily run 2026-12-04 7:45 PM ET. All 4 Dec 4 TikTok posts sent (In This Town Part 2 original 9 AM, Never get an F 12 PM, huss Sprite Fright edit 4 PM, Promises 7 PM). Stats from Windsor: Checkmate best ever huss post (610 views, 24 likes in 24 h). No new @larpniverse upload since 7715171214876003598, so nothing new to schedule; TikTok queue already full through Dec 6 7 PM (larpniverse) with the other session's band edits at 9 AM/4 PM/9 PM. Dec 7 has no larpniverse episode yet (1347 Part 2 pending). YouTube still locked.",
+ "inventory_notes_2026_12_05_run": "Daily run 2026-12-05 7:45 PM ET. All 4 Dec 5 TikTok posts sent (Wing It band edit 9 AM, Lighthouse 12 PM, Coffee Run band edit 4 PM, Showers 7 PM); 9 PM Sintel band edit still scheduled. Two new usable @larpniverse uploads (7715622366595812621 sleep/100 years, 7715930175963221261 Elements) rendered with repost.py, pushed to media/huss/larpniverse/, scheduled Dec 7 12 PM and 7 PM. Best performers (Windsor): Sprite Fright band edit 762 views/20 likes, Checkmate 667/24, Cosmos band edit 256. Dec 5 daytime posts weak so far (31-46 views). YouTube still locked. 1347 Part 2 not posted yet."
 }
