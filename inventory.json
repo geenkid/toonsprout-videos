@@ -1365,7 +1365,15 @@
     "due": "2026-11-29T19:00:00-05:00",
     "thumbnail_offset_ms": 0,
     "link": "https://tiktok.com/@toonsprout0/video/7713747808158747918",
-    "sent_at": "2026-11-30T00:03:19.382Z"
+    "sent_at": "2026-11-30T00:03:19.382Z",
+    "stats_2026_12_06": {
+     "views": 5,
+     "likes": 1,
+     "shares": 0,
+     "avg_watch_s": 2.77,
+     "fetched_at": "2026-12-07T00:45:00Z",
+     "source": "Buffer"
+    }
    },
    "youtube": {
     "status": "rendered",
@@ -1433,7 +1441,15 @@
     "due": "2026-11-30T09:00:00-05:00",
     "thumbnail_offset_ms": 0,
     "sent_at": "2026-11-30T14:05:06.271Z",
-    "link": "https://tiktok.com/@toonsprout0/video/7713965067905092877"
+    "link": "https://tiktok.com/@toonsprout0/video/7713965067905092877",
+    "stats_2026_12_06": {
+     "views": 10,
+     "likes": 0,
+     "shares": 0,
+     "avg_watch_s": 6.51,
+     "fetched_at": "2026-12-07T00:45:00Z",
+     "source": "Buffer"
+    }
    },
    "youtube": {
     "status": "rendered",
@@ -1501,7 +1517,15 @@
     "due": "2026-11-30T12:00:00-05:00",
     "thumbnail_offset_ms": 0,
     "sent_at": "2026-11-30T17:06:47.433Z",
-    "link": "https://tiktok.com/@toonsprout0/video/7714011682460208414"
+    "link": "https://tiktok.com/@toonsprout0/video/7714011682460208414",
+    "stats_2026_12_06": {
+     "views": 7,
+     "likes": 1,
+     "shares": 0,
+     "avg_watch_s": 1.9,
+     "fetched_at": "2026-12-07T00:45:00Z",
+     "source": "Buffer"
+    }
    },
    "youtube": {
     "status": "rendered",
@@ -1569,7 +1593,15 @@
     "due": "2026-11-30T16:00:00-05:00",
     "thumbnail_offset_ms": 0,
     "sent_at": "2026-11-30T21:03:24.088Z",
-    "link": "https://tiktok.com/@toonsprout0/video/7714072817741876493"
+    "link": "https://tiktok.com/@toonsprout0/video/7714072817741876493",
+    "stats_2026_12_06": {
+     "views": 4,
+     "likes": 0,
+     "shares": 0,
+     "avg_watch_s": 0.55,
+     "fetched_at": "2026-12-07T00:45:00Z",
+     "source": "Buffer"
+    }
    },
    "youtube": {
     "status": "rendered",
@@ -1637,7 +1669,15 @@
     "due": "2026-11-30T19:00:00-05:00",
     "thumbnail_offset_ms": 0,
     "sent_at": "2026-12-01T00:05:08.669Z",
-    "link": "https://tiktok.com/@toonsprout0/video/7714119370661776653"
+    "link": "https://tiktok.com/@toonsprout0/video/7714119370661776653",
+    "stats_2026_12_06": {
+     "views": 12,
+     "likes": 0,
+     "shares": 0,
+     "avg_watch_s": 1.6,
+     "fetched_at": "2026-12-07T00:45:00Z",
+     "source": "Buffer"
+    }
    },
    "youtube": {
     "status": "rendered",
@@ -2096,7 +2136,15 @@
     "buffer_post_id": "6b0b29046deb644351d169e1",
     "due": "2026-11-30T07:00:00-05:00",
     "sent_at": "2026-11-30T12:04:44.263Z",
-    "link": "https://tiktok.com/@toonsprout0/video/7713933972841008397"
+    "link": "https://tiktok.com/@toonsprout0/video/7713933972841008397",
+    "stats_2026_12_06": {
+     "views": 2,
+     "likes": 0,
+     "shares": 0,
+     "avg_watch_s": 1.78,
+     "fetched_at": "2026-12-07T00:45:00Z",
+     "source": "Buffer"
+    }
    },
    "youtube": {
     "status": "rendered",
@@ -2431,7 +2479,15 @@
     "scheduling": "automatic",
     "note": "2026-12-01 MindGlitch+ToonSprout routine: rescheduled as automatic post (earlier reminder post failed or was removed)",
     "link": "https://tiktok.com/@toonsprout0/video/7715078839445114126",
-    "sent_at": "2026-12-03T14:12:21.131Z"
+    "sent_at": "2026-12-03T14:12:21.131Z",
+    "stats_2026_12_06": {
+     "views": 139,
+     "likes": 1,
+     "shares": 0,
+     "avg_watch_s": 2.86,
+     "fetched_at": "2026-12-07T00:45:00Z",
+     "source": "Buffer"
+    }
    },
    "stats": {
     "tiktok": {
@@ -2472,7 +2528,15 @@
     "scheduling": "automatic",
     "note": "2026-12-01 MindGlitch+ToonSprout routine: rescheduled as automatic post (earlier reminder post failed or was removed)",
     "link": "https://tiktok.com/@toonsprout0/video/7715449322816539934",
-    "sent_at": "2026-12-04T14:04:51.899Z"
+    "sent_at": "2026-12-04T14:04:51.899Z",
+    "stats_2026_12_06": {
+     "views": 139,
+     "likes": 1,
+     "shares": 0,
+     "avg_watch_s": 3.32,
+     "fetched_at": "2026-12-07T00:45:00Z",
+     "source": "Buffer"
+    }
    },
    "stats": {
     "tiktok": {
@@ -2500,7 +2564,15 @@
     "status": "published",
     "buffer_post_id": "6b0d85c2859bea0553175ec3",
     "sent": "2026-11-30T09:19:23-05:00",
-    "url": "https://tiktok.com/@toonsprout0/video/7713968794665749774"
+    "url": "https://tiktok.com/@toonsprout0/video/7713968794665749774",
+    "stats_2026_12_06": {
+     "views": 230,
+     "likes": 1,
+     "shares": 0,
+     "avg_watch_s": 3.33,
+     "fetched_at": "2026-12-07T00:45:00Z",
+     "source": "Buffer"
+    }
    },
    "youtube": {
     "status": "skip (Buffer YouTube locked)"
@@ -2549,7 +2621,15 @@
     "scheduling": "automatic",
     "note": "2026-12-01 MindGlitch+ToonSprout routine",
     "link": "https://tiktok.com/@toonsprout0/video/7715186235874053390",
-    "sent_at": "2026-12-03T21:05:14.660Z"
+    "sent_at": "2026-12-03T21:05:14.660Z",
+    "stats_2026_12_06": {
+     "views": 210,
+     "likes": 4,
+     "shares": 0,
+     "avg_watch_s": 3.92,
+     "fetched_at": "2026-12-07T00:45:00Z",
+     "source": "Buffer"
+    }
    },
    "youtube": {
     "status": "skip (Buffer YouTube locked)"
@@ -2591,7 +2671,15 @@
     "buffer_post_id": "6b0f1e257b49d4706189a25c",
     "due": "2026-12-03T21:00:00-05:00",
     "scheduling": "automatic",
-    "note": "2026-12-01 MindGlitch+ToonSprout routine"
+    "note": "2026-12-01 MindGlitch+ToonSprout routine",
+    "stats_2026_12_06": {
+     "views": 256,
+     "likes": 7,
+     "shares": 0,
+     "avg_watch_s": 4.04,
+     "fetched_at": "2026-12-07T00:45:00Z",
+     "source": "Buffer"
+    }
    },
    "youtube": {
     "status": "skip (Buffer YouTube locked)"
@@ -2612,7 +2700,15 @@
     "status": "published",
     "buffer_post_id": "6b0d8e16b4dc369814f4edaa",
     "sent": "2026-11-30T09:55:57-05:00",
-    "url": "https://tiktok.com/@toonsprout0/video/7713977951120821518"
+    "url": "https://tiktok.com/@toonsprout0/video/7713977951120821518",
+    "stats_2026_12_06": {
+     "views": 77,
+     "likes": 2,
+     "shares": 0,
+     "avg_watch_s": 4.24,
+     "fetched_at": "2026-12-07T00:45:00Z",
+     "source": "Buffer"
+    }
    },
    "youtube": {
     "status": "skip (Buffer YouTube locked)"
@@ -2656,7 +2752,15 @@
     "status": "published",
     "buffer_post_id": "6b0db2dd935a1cc47ee0110b",
     "sent": "2026-11-30T12:32:37-05:00",
-    "url": "https://tiktok.com/@toonsprout0/video/7714018470756715790"
+    "url": "https://tiktok.com/@toonsprout0/video/7714018470756715790",
+    "stats_2026_12_06": {
+     "views": 86,
+     "likes": 2,
+     "shares": 0,
+     "avg_watch_s": 26.47,
+     "fetched_at": "2026-12-07T00:45:00Z",
+     "source": "Buffer"
+    }
    },
    "youtube": {
     "status": "skip (Buffer YouTube locked)"
@@ -2701,7 +2805,15 @@
     "buffer_post_id": "6b0dba801905b1dabbc8ec2b",
     "due": "2026-12-01T19:00:00-05:00",
     "link": "https://tiktok.com/@toonsprout0/video/7714490413284871437",
-    "sent_at": "2026-12-02T00:04:11.179Z"
+    "sent_at": "2026-12-02T00:04:11.179Z",
+    "stats_2026_12_06": {
+     "views": 217,
+     "likes": 6,
+     "shares": 0,
+     "avg_watch_s": 20.41,
+     "fetched_at": "2026-12-07T00:45:00Z",
+     "source": "Buffer"
+    }
    },
    "youtube": {
     "status": "skip (Buffer YouTube locked)"
@@ -2761,7 +2873,15 @@
     "buffer_post_id": "6b0dba811905b1dabbc8eccd",
     "due": "2026-12-02T19:00:00-05:00",
     "link": "https://tiktok.com/@toonsprout0/video/7714861652822265101",
-    "sent_at": "2026-12-03T00:06:26.961Z"
+    "sent_at": "2026-12-03T00:06:26.961Z",
+    "stats_2026_12_06": {
+     "views": 148,
+     "likes": 6,
+     "shares": 1,
+     "avg_watch_s": 18.91,
+     "fetched_at": "2026-12-07T00:45:00Z",
+     "source": "Buffer"
+    }
    },
    "youtube": {
     "status": "skip (Buffer YouTube locked)"
@@ -2812,7 +2932,15 @@
     "buffer_post_id": "6b0dba8204731574e0cf66bc",
     "due": "2026-12-03T19:00:00-05:00",
     "link": "https://tiktok.com/@toonsprout0/video/7715232764588543245",
-    "sent_at": "2026-12-04T00:05:24.788Z"
+    "sent_at": "2026-12-04T00:05:24.788Z",
+    "stats_2026_12_06": {
+     "views": 667,
+     "likes": 24,
+     "shares": 0,
+     "avg_watch_s": 23.18,
+     "fetched_at": "2026-12-07T00:45:00Z",
+     "source": "Buffer"
+    }
    },
    "youtube": {
     "status": "skip (Buffer YouTube locked)"
@@ -2852,7 +2980,15 @@
     "buffer_post_id": "6b0dba84ab3d991795e51be9",
     "due": "2026-12-04T19:00:00-05:00",
     "link": "https://tiktok.com/@toonsprout0/video/7715604169826127117",
-    "sent_at": "2026-12-05T00:06:17.447Z"
+    "sent_at": "2026-12-05T00:06:17.447Z",
+    "stats_2026_12_06": {
+     "views": 182,
+     "likes": 16,
+     "shares": 0,
+     "avg_watch_s": 23.92,
+     "fetched_at": "2026-12-07T00:45:00Z",
+     "source": "Buffer"
+    }
    },
    "youtube": {
     "status": "skip (Buffer YouTube locked)"
@@ -2886,6 +3022,14 @@
      "views": 117,
      "likes": 0,
      "note": "same-day snapshot (Windsor)"
+    },
+    "stats_2026_12_06": {
+     "views": 232,
+     "likes": 16,
+     "shares": 0,
+     "avg_watch_s": 35.05,
+     "fetched_at": "2026-12-07T00:45:00Z",
+     "source": "Buffer"
     }
    },
    "youtube": {
@@ -2906,7 +3050,15 @@
     "buffer_post_id": "6b0ee3d392546ad156a47155",
     "due": "2026-12-01T12:00:00-05:00",
     "link": "https://www.tiktok.com/@toonsprout0/video/7714381810058153229",
-    "sent_at": "2026-12-01T17:03:11.998Z"
+    "sent_at": "2026-12-01T17:03:11.998Z",
+    "stats_2026_12_06": {
+     "views": 220,
+     "likes": 4,
+     "shares": 0,
+     "avg_watch_s": 18.14,
+     "fetched_at": "2026-12-07T00:45:00Z",
+     "source": "Buffer"
+    }
    },
    "youtube": {
     "status": "skip (Buffer YouTube locked)"
@@ -2966,7 +3118,15 @@
     "buffer_post_id": "6b0ee3d554043d0d00045b30",
     "due": "2026-12-02T12:00:00-05:00",
     "link": "https://tiktok.com/@toonsprout0/video/7714753707082108173",
-    "sent_at": "2026-12-02T17:06:34.027Z"
+    "sent_at": "2026-12-02T17:06:34.027Z",
+    "stats_2026_12_06": {
+     "views": 81,
+     "likes": 1,
+     "shares": 0,
+     "avg_watch_s": 30.26,
+     "fetched_at": "2026-12-07T00:45:00Z",
+     "source": "Buffer"
+    }
    },
    "youtube": {
     "status": "skip (Buffer YouTube locked)"
@@ -3017,7 +3177,15 @@
     "buffer_post_id": "6b0ee3d6f3c1cbe2b743a7f3",
     "due": "2026-12-03T12:00:00-05:00",
     "link": "https://tiktok.com/@toonsprout0/video/7715125020317519117",
-    "sent_at": "2026-12-03T17:07:24.700Z"
+    "sent_at": "2026-12-03T17:07:24.700Z",
+    "stats_2026_12_06": {
+     "views": 77,
+     "likes": 2,
+     "shares": 0,
+     "avg_watch_s": 15.45,
+     "fetched_at": "2026-12-07T00:45:00Z",
+     "source": "Buffer"
+    }
    },
    "youtube": {
     "status": "skip (Buffer YouTube locked)"
@@ -3057,7 +3225,15 @@
     "buffer_post_id": "6b0ee3d792546ad156a47282",
     "due": "2026-12-04T12:00:00-05:00",
     "link": "https://tiktok.com/@toonsprout0/video/7715496426528197919",
-    "sent_at": "2026-12-04T17:07:38.818Z"
+    "sent_at": "2026-12-04T17:07:38.818Z",
+    "stats_2026_12_06": {
+     "views": 155,
+     "likes": 7,
+     "shares": 0,
+     "avg_watch_s": 14.07,
+     "fetched_at": "2026-12-07T00:45:00Z",
+     "source": "Buffer"
+    }
    },
    "youtube": {
     "status": "skip (Buffer YouTube locked)"
@@ -3090,7 +3266,15 @@
     "due": "2026-12-04T16:00:00-05:00",
     "scheduling": "automatic",
     "link": "https://tiktok.com/@toonsprout0/video/7715557148045888782",
-    "sent_at": "2026-12-04T21:03:54.231Z"
+    "sent_at": "2026-12-04T21:03:54.231Z",
+    "stats_2026_12_06": {
+     "views": 762,
+     "likes": 20,
+     "shares": 0,
+     "avg_watch_s": 4.6,
+     "fetched_at": "2026-12-07T00:45:00Z",
+     "source": "Buffer"
+    }
    },
    "youtube": {
     "status": "skip (Buffer YouTube locked)"
@@ -3118,10 +3302,18 @@
    "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/huss/huss_llamadrama_1.mp4",
    "duration_s": 5.73,
    "tiktok": {
-    "status": "scheduled",
+    "status": "published",
     "buffer_post_id": "6b1071395ead1a8ff7394b28",
     "due": "2026-12-04T21:00:00-05:00",
-    "scheduling": "automatic"
+    "scheduling": "automatic",
+    "stats_2026_12_06": {
+     "views": 206,
+     "likes": 2,
+     "shares": 0,
+     "avg_watch_s": 4.64,
+     "fetched_at": "2026-12-07T00:45:00Z",
+     "source": "Buffer"
+    }
    },
    "youtube": {
     "status": "skip (Buffer YouTube locked)"
@@ -3146,6 +3338,14 @@
      "views": 35,
      "likes": 0,
      "note": "same-day snapshot (Windsor)"
+    },
+    "stats_2026_12_06": {
+     "views": 40,
+     "likes": 0,
+     "shares": 0,
+     "avg_watch_s": 12.13,
+     "fetched_at": "2026-12-07T00:45:00Z",
+     "source": "Buffer"
     }
    },
    "youtube": {
@@ -3162,12 +3362,14 @@
    "source": "https://www.tiktok.com/@larpniverse/video/7714792197949803806",
    "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/huss/larpniverse/7714792197949803806_nc.mp4",
    "tiktok": {
-    "status": "scheduled",
+    "status": "published",
     "buffer_post_id": "6b120e7c2171fcbd6bf638fe",
     "due": "2026-12-06T19:00:00-05:00",
     "scheduling": "automatic",
     "thumbnail_offset_ms": 1000,
-    "note": "Part 2 not uploaded by @larpniverse as of 2026-12-03; schedule it next when it appears"
+    "note": "Part 2 not uploaded by @larpniverse as of 2026-12-03; schedule it next when it appears",
+    "link": "https://tiktok.com/@toonsprout0/video/7716345703898926349",
+    "sent_at": "2026-12-07T00:04:00.135Z"
    },
    "youtube": {
     "status": "skip (Buffer YouTube locked)"
@@ -3185,11 +3387,13 @@
    "duration_s": 99.17,
    "review": "original story + voice, no others' IP or music (transcript + contact sheet checked 2026-12-03)",
    "tiktok": {
-    "status": "scheduled",
+    "status": "published",
     "buffer_post_id": "6b120e7ba1170022f5a71285",
     "due": "2026-12-06T12:00:00-05:00",
     "scheduling": "automatic",
-    "thumbnail_offset_ms": 1000
+    "thumbnail_offset_ms": 1000,
+    "link": "https://tiktok.com/@toonsprout0/video/7716238021787421965",
+    "sent_at": "2026-12-06T17:06:28.545Z"
    },
    "youtube": {
     "status": "skip (Buffer YouTube locked)"
@@ -4268,7 +4472,7 @@
   },
   "next_up": [
    "1347 Part 2 when @larpniverse posts it",
-   "any new usable @larpniverse upload (Dec 8 12 PM / 7 PM open)"
+   "any new usable @larpniverse upload (Dec 8 12 PM / 7 PM ET open; no new upload as of Dec 6 7:45 PM ET)"
   ],
   "sustainable_rate": "@larpniverse posted ~22 videos Nov 13-Dec 1, ~13 usable: about 0.7 usable/day. After the backlog (Dec 5) expect ~1 huss post/day unless Hunter names more creators."
  },
@@ -4278,5 +4482,6 @@
  "inventory_notes_2026_12_02_evening_run": "Daily run 2026-12-02 7:45 PM ET. Sent today: billion dollars (12 PM, 65 views, 34.5 s avg watch) and haunted farmhouse (7 PM, 113 views in ~45 min). Two new @larpniverse uploads (Lighthouse, 1347 Part 1) both original sound/no others' IP: rendered with repost.py, pushed to media. Lighthouse scheduled Dec 5 12 PM; 1347 Part 1 held for Dec 6. Parked story entries still marked scheduled (removed from Buffer 12-01): wing-it-1, wing-it-2, the-sunshine-makers-4, the-sunshine-makers-5, the-sunshine-makers-6, coffee-run-1, coffee-run-2, cosmos-laundromat-1, cosmos-laundromat-2, cosmos-laundromat-3, cosmos-laundromat-4, cosmos-laundromat-5, cosmos-laundromat-6, cosmos-laundromat-7. YouTube still locked.",
  "inventory_notes_2026_12_03_run": "Daily run 2026-12-03 7:45 PM ET (no earlier Dec 3 run commit). All 4 Dec 3 TikTok posts sent: In This Town Part 1 original (9 AM, 123 views), Le Pain (12 PM, 73), huss Llamigos edit (4 PM, 146), Checkmate (7 PM, 117 in ~50 min). One new @larpniverse upload (7715171214876003598, younger = stronger) reviewed OK, rendered, pushed to media, scheduled Dec 6 12 PM. 1347 Part 1 scheduled Dec 6 7 PM (Part 2 not posted yet). TikTok queue full through Dec 6 7 PM; Dec 4-5 still carry the other session's extra huss band edits (4 PM / 9 PM, plus 9 AM Dec 5). YouTube still locked.",
  "inventory_notes_2026_12_04_run": "Daily run 2026-12-04 7:45 PM ET. All 4 Dec 4 TikTok posts sent (In This Town Part 2 original 9 AM, Never get an F 12 PM, huss Sprite Fright edit 4 PM, Promises 7 PM). Stats from Windsor: Checkmate best ever huss post (610 views, 24 likes in 24 h). No new @larpniverse upload since 7715171214876003598, so nothing new to schedule; TikTok queue already full through Dec 6 7 PM (larpniverse) with the other session's band edits at 9 AM/4 PM/9 PM. Dec 7 has no larpniverse episode yet (1347 Part 2 pending). YouTube still locked.",
- "inventory_notes_2026_12_05_run": "Daily run 2026-12-05 7:45 PM ET. All 4 Dec 5 TikTok posts sent (Wing It band edit 9 AM, Lighthouse 12 PM, Coffee Run band edit 4 PM, Showers 7 PM); 9 PM Sintel band edit still scheduled. Two new usable @larpniverse uploads (7715622366595812621 sleep/100 years, 7715930175963221261 Elements) rendered with repost.py, pushed to media/huss/larpniverse/, scheduled Dec 7 12 PM and 7 PM. Best performers (Windsor): Sprite Fright band edit 762 views/20 likes, Checkmate 667/24, Cosmos band edit 256. Dec 5 daytime posts weak so far (31-46 views). YouTube still locked. 1347 Part 2 not posted yet."
+ "inventory_notes_2026_12_05_run": "Daily run 2026-12-05 7:45 PM ET. All 4 Dec 5 TikTok posts sent (Wing It band edit 9 AM, Lighthouse 12 PM, Coffee Run band edit 4 PM, Showers 7 PM); 9 PM Sintel band edit still scheduled. Two new usable @larpniverse uploads (7715622366595812621 sleep/100 years, 7715930175963221261 Elements) rendered with repost.py, pushed to media/huss/larpniverse/, scheduled Dec 7 12 PM and 7 PM. Best performers (Windsor): Sprite Fright band edit 762 views/20 likes, Checkmate 667/24, Cosmos band edit 256. Dec 5 daytime posts weak so far (31-46 views). YouTube still locked. 1347 Part 2 not posted yet.",
+ "inventory_notes_2026_12_06_run": "7:45 PM ET run: all Dec 6 TikTok posts sent (incl. larpniverse 'younger = stronger' 12 PM -> 7716238021787421965, 1347 Part 1 7 PM -> 7716345703898926349). No new @larpniverse upload since Elements (7715930175963221261), so nothing new scheduled; Dec 8 12 PM / 7 PM open. Buffer metrics snapshot stats_2026_12_06 added. Top: Sprite Fright band edit 762 views, Checkmate 667, Cosmos band edit 256, Showers 232 (35 s avg watch, best retention). YouTube still locked."
 }
