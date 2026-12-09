@@ -1,0 +1,84 @@
+{
+ "credit": "\"The Headless Horseman\" (1934), Ub Iwerks, public domain",
+ "band": [
+  440,
+  840,
+  760
+ ],
+ "shots": [
+  {
+   "ss": 85.0,
+   "dur": 1.4,
+   "cw": 760,
+   "cx": 160,
+   "text": "in this town everybody",
+   "size": 76,
+   "y": 150,
+   "text2": "goes out partying"
+  },
+  {
+   "ss": 93.0,
+   "dur": 0.93,
+   "cw": 760,
+   "cx": 160,
+   "text": "except me",
+   "size": 110,
+   "y": 170
+  },
+  {
+   "ss": 75.0,
+   "dur": 0.3,
+   "cw": 760,
+   "cx": 160,
+   "text": "HUSS",
+   "size": 170,
+   "y": 1600
+  },
+  {
+   "ss": 77.5,
+   "dur": 0.4,
+   "cw": 760,
+   "cx": 160,
+   "text": "HUSS HUSS",
+   "size": 150,
+   "y": 1610
+  },
+  {
+   "ss": 70.5,
+   "dur": 0.23,
+   "cw": 760,
+   "cx": 160,
+   "text": "HUSS HUSS",
+   "size": 150,
+   "y": 1610
+  },
+  {
+   "ss": 72.5,
+   "dur": 0.27,
+   "cw": 760,
+   "cx": 160,
+   "text": "HUSS HUSS HUSS",
+   "size": 104,
+   "y": 1630
+  },
+  {
+   "ss": 88.0,
+   "dur": 0.9,
+   "cw": 760,
+   "cx": 160,
+   "text": "HUSS HUSS HUSS",
+   "size": 104,
+   "y": 1630
+  },
+  {
+   "ss": 95.5,
+   "dur": 1.3,
+   "cw": 760,
+   "cx": 160,
+   "text": "follow @toonsprout0",
+   "size": 76,
+   "y": 150,
+   "text2": "for more"
+  }
+ ]
+}
