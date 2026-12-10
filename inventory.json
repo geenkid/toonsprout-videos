@@ -3687,9 +3687,30 @@
    "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/huss/larpniverse/7716956018760043789_nc.mp4",
    "duration_s": 93.5,
    "tiktok": {
-    "status": "rendered",
-    "planned_due": "2026-12-09T19:00:00-05:00",
-    "blocked": "2026-12-08 run: Buffer upload_asset refused ('connector requires additional permissions'); create_post now needs an uploaded asset id. Schedule once Hunter reconnects Buffer."
+    "status": "published",
+    "buffer_post_id": "6b19a9e55b79a3765264ef78",
+    "due": "2026-12-09T19:00:00-05:00",
+    "link": "https://tiktok.com/@toonsprout0/video/7717458627237317918"
+   }
+  },
+  {
+   "series": "In This Town (@larpniverse animation)",
+   "license": "Animation and voice by @larpniverse, used with the creator's permission (reported by Hunter 2026-11-30)",
+   "evidence": "media/huss/LICENSE.md",
+   "credit": "animation & voice: @larpniverse (used with permission)",
+   "review": "original sleep/moon story + voice, no others' IP or music seen (contact sheet checked 2026-12-09)",
+   "youtube": {
+    "status": "skip (Buffer YouTube locked)"
+   },
+   "id": "larpniverse-7717464955179502861",
+   "title": "Sleep makes you stronger part 3",
+   "source": "https://www.tiktok.com/@larpniverse/video/7717464955179502861",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/huss/larpniverse/7717464955179502861_nc.mp4",
+   "duration_s": 93.87,
+   "tiktok": {
+    "status": "scheduled",
+    "buffer_post_id": "6b19f718ffb6fd582ec8461e",
+    "due": "2026-12-10T19:00:00-05:00"
    }
   }
  ],
@@ -4683,7 +4704,7 @@
  "huss_schedule": {
   "status": "HUSS-ONLY since 2026-12-01 (Hunter: \"Only post huss huss huss videos\")",
   "rule": "ToonSprout posts only @larpniverse (and creators Hunter names) huss / In This Town episodes. No story episodes. TikTok slots 12 PM + 7 PM ET while backlog lasts, then 1/day (7 PM) as new uploads appear; never repost. Max 4/day (9 AM, 12 PM, 4 PM, 7 PM) only if supply allows. YouTube: same episodes, 2/day cap + rolling-24h rule, once Buffer unlocks the channel.",
-  "scheduled_through": "2026-12-07",
+  "scheduled_through": "2026-12-10",
   "larpniverse_reviewed": {
    "used": [
     "7711316653946047757",
@@ -4701,7 +4722,8 @@
     "7715171214876003598",
     "7715622366595812621",
     "7715930175963221261",
-    "7716956018760043789"
+    "7716956018760043789",
+    "7717464955179502861"
    ],
    "skipped": {
     "7714045397865450765": "Slender Man (others IP)",
@@ -4721,7 +4743,7 @@
    "checked_at": "2026-12-08T19:45:00-05:00"
   },
   "next_up": [
-   "1347 Part 2 when @larpniverse posts it"
+   "Sleep part 4 / 1347 Part 2 when @larpniverse posts them"
   ],
   "sustainable_rate": "@larpniverse posted ~22 videos Nov 13-Dec 1, ~13 usable: about 0.7 usable/day. After the backlog (Dec 5) expect ~1 huss post/day unless Hunter names more creators."
  },
@@ -4735,5 +4757,215 @@
  "inventory_notes_2026_12_06_run": "7:45 PM ET run: all Dec 6 TikTok posts sent (incl. larpniverse 'younger = stronger' 12 PM -> 7716238021787421965, 1347 Part 1 7 PM -> 7716345703898926349). No new @larpniverse upload since Elements (7715930175963221261), so nothing new scheduled; Dec 8 12 PM / 7 PM open. Buffer metrics snapshot stats_2026_12_06 added. Top: Sprite Fright band edit 762 views, Checkmate 667, Cosmos band edit 256, Showers 232 (35 s avg watch, best retention). YouTube still locked.",
  "inventory_notes_2026_12_07_run": "7:45 PM ET run: all Dec 7 TikTok posts sent (larpniverse 'sleep' 12 PM -> 7716609303829941517, Elements 7 PM -> 7716716905674919182). No new @larpniverse upload since Elements, so nothing new scheduled; Dec 8 12 PM / 7 PM still open (other session's band edits fill 9 AM/2 PM/4 PM/9 PM through Dec 9). Buffer snapshot stats_2026_12_07 added. Top (Dec 3-6): Sprite Fright band edit 767, Checkmate 668, haunted farmhouse 359, Sintel band edit 358, younger=stronger 354. YouTube still locked.",
  "inventory_notes_2026_12_08_run": "7:45 PM ET run: Dec 8 posts sent (other session's band edits: sintel_3 9 AM -> 7716933420017782029, bbb_2 2 PM -> 7717010928088190222, spritefright_3 4 PM -> 7717041568401640718; elephantsdream_3 due 9 PM). New @larpniverse upload 7716956018760043789 'Sleep makes you stronger part 2' rendered + pushed to media, but NOT scheduled: Buffer create_post now requires an asset id from upload_asset, and upload_asset fails with 'connector requires additional permissions' -> Hunter must reconnect Buffer. Stats_2026_12_08 added. Top (Dec 4-7): Sprite Fright band edit 769, larpniverse 7715171214876003598 445 (33 likes), Showers 360, Sintel band edit 358. YouTube still locked.",
- "inventory_notes_2026_12_09_mg_run": "2:20 PM ET (MindGlitch/ToonSprout daily routine): Buffer create_post still accepts a raw.githubusercontent.com video URL (assets [{video:{url, metadata:{thumbnailOffset}}}]), no upload_asset needed. Scheduled larpniverse 7716956018760043789 (Sleep part 2) for Dec 9 7 PM ET (Buffer 6b19a9e55b79a3765264ef78). Band edits for Dec 11: hh5 9 AM, ed4 2 PM, sm4 4 PM, hh6 9 PM. Film band-edit pool now: hh/sm/ed mostly used; wingit, sm5-6, ed2, cosmos left."
+ "inventory_notes_2026_12_09_mg_run": "2:20 PM ET (MindGlitch/ToonSprout daily routine): Buffer create_post still accepts a raw.githubusercontent.com video URL (assets [{video:{url, metadata:{thumbnailOffset}}}]), no upload_asset needed. Scheduled larpniverse 7716956018760043789 (Sleep part 2) for Dec 9 7 PM ET (Buffer 6b19a9e55b79a3765264ef78). Band edits for Dec 11: hh5 9 AM, ed4 2 PM, sm4 4 PM, hh6 9 PM. Film band-edit pool now: hh/sm/ed mostly used; wingit, sm5-6, ed2, cosmos left.",
+ "stats_2026_12_09": {
+  "fetched_at": "2026-12-09T19:50:00-05:00",
+  "source": "Buffer list_posts includeMetrics (TikTok); same-day posts read 0",
+  "posts": [
+   {
+    "due_utc": "2026-12-10T00:00",
+    "file": "larpniverse/7716956018760043789_nc",
+    "views": 0,
+    "likes": 0,
+    "buffer_post_id": "6b19a9e55b79a3765264ef78"
+   },
+   {
+    "due_utc": "2026-12-09T21:00",
+    "file": "huss_spritefright_4",
+    "views": 0,
+    "likes": 0,
+    "buffer_post_id": "6b170882cc9a540686ef8510"
+   },
+   {
+    "due_utc": "2026-12-09T19:00",
+    "file": "huss_bbb_3",
+    "views": 0,
+    "likes": 0,
+    "buffer_post_id": "6b170882bfc51c0582ed0f87"
+   },
+   {
+    "due_utc": "2026-12-09T14:00",
+    "file": "huss_wingit_2",
+    "views": 0,
+    "likes": 0,
+    "buffer_post_id": "6b170881b26bdf8b62eab977"
+   },
+   {
+    "due_utc": "2026-12-08T21:00",
+    "file": "huss_spritefright_3",
+    "views": 123,
+    "likes": 4,
+    "buffer_post_id": "6b15b674d2f760b7339ac646"
+   },
+   {
+    "due_utc": "2026-12-09T02:00",
+    "file": "huss_elephantsdream_3",
+    "views": 78,
+    "likes": 0,
+    "buffer_post_id": "6b15b67453f3e69d92e40f86"
+   },
+   {
+    "due_utc": "2026-12-08T19:00",
+    "file": "huss_bbb_2",
+    "views": 91,
+    "likes": 0,
+    "buffer_post_id": "6b15b673d2f760b7339ac61d"
+   },
+   {
+    "due_utc": "2026-12-08T14:00",
+    "file": "huss_sintel_3",
+    "views": 98,
+    "likes": 2,
+    "buffer_post_id": "6b15b672584d9bf481f06146"
+   },
+   {
+    "due_utc": "2026-12-08T00:00",
+    "file": "larpniverse/7715930175963221261_nc",
+    "views": 341,
+    "likes": 38,
+    "buffer_post_id": "6b14b1158f3fff7d72a50a3c"
+   },
+   {
+    "due_utc": "2026-12-07T17:00",
+    "file": "larpniverse/7715622366595812621_nc",
+    "views": 43,
+    "likes": 1,
+    "buffer_post_id": "6b14b1141c202fc1dc3c56ea"
+   },
+   {
+    "due_utc": "2026-12-08T02:00",
+    "file": "huss_sunshinemakers_3",
+    "views": 117,
+    "likes": 0,
+    "buffer_post_id": "6b1464cc1835e1e9e9db0bac"
+   },
+   {
+    "due_utc": "2026-12-07T19:00",
+    "file": "huss_headlesshorseman_3",
+    "views": 148,
+    "likes": 5,
+    "buffer_post_id": "6b1464cbb4760ec00e0aeca3"
+   },
+   {
+    "due_utc": "2026-12-07T21:00",
+    "file": "huss_spritefright_2",
+    "views": 285,
+    "likes": 7,
+    "buffer_post_id": "6b1464cb1c202fc1dc1736a5"
+   },
+   {
+    "due_utc": "2026-12-07T14:00",
+    "file": "huss_sintel_2",
+    "views": 101,
+    "likes": 4,
+    "buffer_post_id": "6b1464ca6f7991d6c5d5ea19"
+   },
+   {
+    "due_utc": "2026-12-07T02:00",
+    "file": "huss_elephantsdream_1",
+    "views": 119,
+    "likes": 2,
+    "buffer_post_id": "6b131336eeb274c85cffa11f"
+   },
+   {
+    "due_utc": "2026-12-06T21:00",
+    "file": "huss_sunshinemakers_1",
+    "views": 109,
+    "likes": 3,
+    "buffer_post_id": "6b1313368375ebce2d77032f"
+   },
+   {
+    "due_utc": "2026-12-06T14:00",
+    "file": "huss_headlesshorseman_1",
+    "views": 112,
+    "likes": 1,
+    "buffer_post_id": "6b131335d295acd33831a9e9"
+   },
+   {
+    "due_utc": "2026-12-07T00:00",
+    "file": "larpniverse/7714792197949803806_nc",
+    "views": 163,
+    "likes": 4,
+    "buffer_post_id": "6b120e7c2171fcbd6bf638fe"
+   },
+   {
+    "due_utc": "2026-12-06T17:00",
+    "file": "larpniverse/7715171214876003598_nc",
+    "views": 451,
+    "likes": 33,
+    "buffer_post_id": "6b120e7ba1170022f5a71285"
+   },
+   {
+    "due_utc": "2026-12-06T02:00",
+    "file": "huss_sintel_1",
+    "views": 358,
+    "likes": 14,
+    "buffer_post_id": "6b11c22e6a0df8c962b28d7c"
+   },
+   {
+    "due_utc": "2026-12-05T21:00",
+    "file": "huss_coffeerun_1",
+    "views": 159,
+    "likes": 1,
+    "buffer_post_id": "6b11c22d6a0df8c962b28d2a"
+   },
+   {
+    "due_utc": "2026-12-05T14:00",
+    "file": "huss_wingit_1",
+    "views": 188,
+    "likes": 7,
+    "buffer_post_id": "6b11c22d0f6dbd3205ac18ac"
+   },
+   {
+    "due_utc": "2026-12-05T17:00",
+    "file": "larpniverse/7714854493464104206_nc",
+    "views": 65,
+    "likes": 1,
+    "buffer_post_id": "6b10bd15f45a8107a97173b3"
+   },
+   {
+    "due_utc": "2026-12-05T02:00",
+    "file": "huss_llamadrama_1",
+    "views": 211,
+    "likes": 2,
+    "buffer_post_id": "6b1071395ead1a8ff7394b28"
+   },
+   {
+    "due_utc": "2026-12-04T21:00",
+    "file": "huss_spritefright_1",
+    "views": 773,
+    "likes": 21,
+    "buffer_post_id": "6b107137ab56a3562a2edffa"
+   },
+   {
+    "due_utc": "2026-12-04T14:00",
+    "file": "?",
+    "views": 157,
+    "likes": 1,
+    "buffer_post_id": "6b0f1e26b1ec587c3681ac9b"
+   },
+   {
+    "due_utc": "2026-12-04T17:00",
+    "file": "larpniverse/7707331694285638943_nc",
+    "views": 158,
+    "likes": 7,
+    "buffer_post_id": "6b0ee3d792546ad156a47282"
+   },
+   {
+    "due_utc": "2026-12-06T00:00",
+    "file": "larpniverse/7707058457534369037_nc",
+    "views": 361,
+    "likes": 30,
+    "buffer_post_id": "6b0dba853f8bfc141ebce325"
+   },
+   {
+    "due_utc": "2026-12-05T00:00",
+    "file": "larpniverse/7710334846748429599_nc",
+    "views": 188,
+    "likes": 16,
+    "buffer_post_id": "6b0dba84ab3d991795e51be9"
+   }
+  ]
+ },
+ "inventory_notes_2026_12_09_run": "7:45 PM ET run: all Dec 9 posts sent (wingit_2 -> 7717304821535018254, bbb_3 -> 7717382172977483038, spritefright_4 -> 7717412542569532686, larpniverse Sleep part 2 -> 7717458627237317918). New @larpniverse upload 7717464955179502861 (Sleep part 3) reviewed, rendered with repost.py, pushed to media, scheduled Dec 10 7 PM ET (Buffer 6b19f718ffb6fd582ec8461e) via raw URL. Top Dec 4-8: Sprite Fright band 773, larpniverse 7715171214876003598 451, 7707058457534369037 361, Sintel band 358, Elements 341. YouTube still locked."
 }
