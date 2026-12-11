@@ -3708,9 +3708,30 @@
    "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/huss/larpniverse/7717464955179502861_nc.mp4",
    "duration_s": 93.87,
    "tiktok": {
-    "status": "scheduled",
+    "status": "published",
     "buffer_post_id": "6b19f718ffb6fd582ec8461e",
-    "due": "2026-12-10T19:00:00-05:00"
+    "due": "2026-12-10T19:00:00-05:00",
+    "link": "https://tiktok.com/@toonsprout0/video/7717829874731273486"
+   }
+  },
+  {
+   "series": "In This Town (@larpniverse animation)",
+   "license": "Animation and voice by @larpniverse, used with the creator's permission (reported by Hunter 2026-11-30)",
+   "evidence": "media/huss/LICENSE.md",
+   "credit": "animation & voice: @larpniverse (used with permission)",
+   "review": "original angel/devil love story + voice, no others' IP or music seen (contact sheet checked 2026-12-10)",
+   "youtube": {
+    "status": "skip (Buffer YouTube locked)"
+   },
+   "id": "larpniverse-7717797662828891406",
+   "title": "Forbidden love",
+   "source": "https://www.tiktok.com/@larpniverse/video/7717797662828891406",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/huss/larpniverse/7717797662828891406_nc.mp4",
+   "duration_s": 101.01,
+   "tiktok": {
+    "status": "scheduled",
+    "buffer_post_id": "6b1b4854898034b45227f792",
+    "due": "2026-12-11T19:00:00-05:00"
    }
   }
  ],
@@ -4704,7 +4725,7 @@
  "huss_schedule": {
   "status": "HUSS-ONLY since 2026-12-01 (Hunter: \"Only post huss huss huss videos\")",
   "rule": "ToonSprout posts only @larpniverse (and creators Hunter names) huss / In This Town episodes. No story episodes. TikTok slots 12 PM + 7 PM ET while backlog lasts, then 1/day (7 PM) as new uploads appear; never repost. Max 4/day (9 AM, 12 PM, 4 PM, 7 PM) only if supply allows. YouTube: same episodes, 2/day cap + rolling-24h rule, once Buffer unlocks the channel.",
-  "scheduled_through": "2026-12-10",
+  "scheduled_through": "2026-12-12",
   "larpniverse_reviewed": {
    "used": [
     "7711316653946047757",
@@ -4723,7 +4744,8 @@
     "7715622366595812621",
     "7715930175963221261",
     "7716956018760043789",
-    "7717464955179502861"
+    "7717464955179502861",
+    "7717797662828891406"
    ],
    "skipped": {
     "7714045397865450765": "Slender Man (others IP)",
@@ -4968,5 +4990,212 @@
   ]
  },
  "inventory_notes_2026_12_09_run": "7:45 PM ET run: all Dec 9 posts sent (wingit_2 -> 7717304821535018254, bbb_3 -> 7717382172977483038, spritefright_4 -> 7717412542569532686, larpniverse Sleep part 2 -> 7717458627237317918). New @larpniverse upload 7717464955179502861 (Sleep part 3) reviewed, rendered with repost.py, pushed to media, scheduled Dec 10 7 PM ET (Buffer 6b19f718ffb6fd582ec8461e) via raw URL. Top Dec 4-8: Sprite Fright band 773, larpniverse 7715171214876003598 451, 7707058457534369037 361, Sintel band 358, Elements 341. YouTube still locked.",
- "inventory_notes_2026_12_10_mg_run": "2:20 PM ET daily run: Dec 12 TS filler scheduled via raw URLs: 9 AM huss_sunshinemakers_5 (6b1afbdaaffe20aa213a0af7), 2 PM huss_elephantsdream_2 (6b1afbdbaffe20aa213a0b0f), 4 PM huss_cosmos_2 (6b1afbdc3c070797c738319b), 9 PM huss_sunshinemakers_6 (6b1afbdc4095f34b45923bd6). 12 PM / 7 PM left for the larpniverse routine. Remaining uncut film pool: cosmos parts 3-7 (talky, weak), llamadrama 1 only, caminandes gran_dillama 1. Sunshine Makers, Headless Horseman, Sintel, Sprite Fright, BBB, Coffee Run, Wing It, Elephants Dream now fully used. Need new licensed films for Dec 14+."
+ "inventory_notes_2026_12_10_mg_run": "2:20 PM ET daily run: Dec 12 TS filler scheduled via raw URLs: 9 AM huss_sunshinemakers_5 (6b1afbdaaffe20aa213a0af7), 2 PM huss_elephantsdream_2 (6b1afbdbaffe20aa213a0b0f), 4 PM huss_cosmos_2 (6b1afbdc3c070797c738319b), 9 PM huss_sunshinemakers_6 (6b1afbdc4095f34b45923bd6). 12 PM / 7 PM left for the larpniverse routine. Remaining uncut film pool: cosmos parts 3-7 (talky, weak), llamadrama 1 only, caminandes gran_dillama 1. Sunshine Makers, Headless Horseman, Sintel, Sprite Fright, BBB, Coffee Run, Wing It, Elephants Dream now fully used. Need new licensed films for Dec 14+.",
+ "stats_2026_12_10": {
+  "fetched_at": "2026-12-10T19:45:00-05:00",
+  "source": "Buffer list_posts includeMetrics (TikTok), posts due Dec 5-9 ET",
+  "posts": [
+   {
+    "due_utc": "2026-12-10T00:00",
+    "file": "larpniverse/7716956018760043789_nc",
+    "views": 2232,
+    "likes": 13,
+    "avg_watch": null,
+    "buffer_post_id": "6b19a9e55b79a3765264ef78"
+   },
+   {
+    "due_utc": "2026-12-10T02:00",
+    "file": "huss_sintel_4",
+    "views": 168,
+    "likes": 4,
+    "avg_watch": null,
+    "buffer_post_id": "6b170883ecfdc19052e90072"
+   },
+   {
+    "due_utc": "2026-12-09T21:00",
+    "file": "huss_spritefright_4",
+    "views": 6,
+    "likes": 0,
+    "avg_watch": null,
+    "buffer_post_id": "6b170882cc9a540686ef8510"
+   },
+   {
+    "due_utc": "2026-12-09T19:00",
+    "file": "huss_bbb_3",
+    "views": 240,
+    "likes": 6,
+    "avg_watch": null,
+    "buffer_post_id": "6b170882bfc51c0582ed0f87"
+   },
+   {
+    "due_utc": "2026-12-09T14:00",
+    "file": "huss_wingit_2",
+    "views": 170,
+    "likes": 4,
+    "avg_watch": null,
+    "buffer_post_id": "6b170881b26bdf8b62eab977"
+   },
+   {
+    "due_utc": "2026-12-08T21:00",
+    "file": "huss_spritefright_3",
+    "views": 535,
+    "likes": 21,
+    "avg_watch": null,
+    "buffer_post_id": "6b15b674d2f760b7339ac646"
+   },
+   {
+    "due_utc": "2026-12-09T02:00",
+    "file": "huss_elephantsdream_3",
+    "views": 122,
+    "likes": 2,
+    "avg_watch": null,
+    "buffer_post_id": "6b15b67453f3e69d92e40f86"
+   },
+   {
+    "due_utc": "2026-12-08T19:00",
+    "file": "huss_bbb_2",
+    "views": 233,
+    "likes": 5,
+    "avg_watch": null,
+    "buffer_post_id": "6b15b673d2f760b7339ac61d"
+   },
+   {
+    "due_utc": "2026-12-08T14:00",
+    "file": "huss_sintel_3",
+    "views": 121,
+    "likes": 3,
+    "avg_watch": null,
+    "buffer_post_id": "6b15b672584d9bf481f06146"
+   },
+   {
+    "due_utc": "2026-12-08T00:00",
+    "file": "larpniverse/7715930175963221261_nc",
+    "views": 345,
+    "likes": 38,
+    "avg_watch": null,
+    "buffer_post_id": "6b14b1158f3fff7d72a50a3c"
+   },
+   {
+    "due_utc": "2026-12-07T17:00",
+    "file": "larpniverse/7715622366595812621_nc",
+    "views": 47,
+    "likes": 1,
+    "avg_watch": null,
+    "buffer_post_id": "6b14b1141c202fc1dc3c56ea"
+   },
+   {
+    "due_utc": "2026-12-08T02:00",
+    "file": "huss_sunshinemakers_3",
+    "views": 119,
+    "likes": 0,
+    "avg_watch": null,
+    "buffer_post_id": "6b1464cc1835e1e9e9db0bac"
+   },
+   {
+    "due_utc": "2026-12-07T19:00",
+    "file": "huss_headlesshorseman_3",
+    "views": 155,
+    "likes": 5,
+    "avg_watch": null,
+    "buffer_post_id": "6b1464cbb4760ec00e0aeca3"
+   },
+   {
+    "due_utc": "2026-12-07T21:00",
+    "file": "huss_spritefright_2",
+    "views": 287,
+    "likes": 7,
+    "avg_watch": null,
+    "buffer_post_id": "6b1464cb1c202fc1dc1736a5"
+   },
+   {
+    "due_utc": "2026-12-07T14:00",
+    "file": "huss_sintel_2",
+    "views": 102,
+    "likes": 4,
+    "avg_watch": null,
+    "buffer_post_id": "6b1464ca6f7991d6c5d5ea19"
+   },
+   {
+    "due_utc": "2026-12-07T02:00",
+    "file": "huss_elephantsdream_1",
+    "views": 119,
+    "likes": 2,
+    "avg_watch": null,
+    "buffer_post_id": "6b131336eeb274c85cffa11f"
+   },
+   {
+    "due_utc": "2026-12-06T21:00",
+    "file": "huss_sunshinemakers_1",
+    "views": 114,
+    "likes": 3,
+    "avg_watch": null,
+    "buffer_post_id": "6b1313368375ebce2d77032f"
+   },
+   {
+    "due_utc": "2026-12-06T14:00",
+    "file": "huss_headlesshorseman_1",
+    "views": 115,
+    "likes": 1,
+    "avg_watch": null,
+    "buffer_post_id": "6b131335d295acd33831a9e9"
+   },
+   {
+    "due_utc": "2026-12-07T00:00",
+    "file": "larpniverse/7714792197949803806_nc",
+    "views": 166,
+    "likes": 4,
+    "avg_watch": null,
+    "buffer_post_id": "6b120e7c2171fcbd6bf638fe"
+   },
+   {
+    "due_utc": "2026-12-06T17:00",
+    "file": "larpniverse/7715171214876003598_nc",
+    "views": 453,
+    "likes": 33,
+    "avg_watch": null,
+    "buffer_post_id": "6b120e7ba1170022f5a71285"
+   },
+   {
+    "due_utc": "2026-12-06T02:00",
+    "file": "huss_sintel_1",
+    "views": 358,
+    "likes": 14,
+    "avg_watch": null,
+    "buffer_post_id": "6b11c22e6a0df8c962b28d7c"
+   },
+   {
+    "due_utc": "2026-12-05T21:00",
+    "file": "huss_coffeerun_1",
+    "views": 159,
+    "likes": 1,
+    "avg_watch": null,
+    "buffer_post_id": "6b11c22d6a0df8c962b28d2a"
+   },
+   {
+    "due_utc": "2026-12-05T14:00",
+    "file": "huss_wingit_1",
+    "views": 188,
+    "likes": 7,
+    "avg_watch": null,
+    "buffer_post_id": "6b11c22d0f6dbd3205ac18ac"
+   },
+   {
+    "due_utc": "2026-12-05T17:00",
+    "file": "larpniverse/7714854493464104206_nc",
+    "views": 66,
+    "likes": 1,
+    "avg_watch": null,
+    "buffer_post_id": "6b10bd15f45a8107a97173b3"
+   },
+   {
+    "due_utc": "2026-12-06T00:00",
+    "file": "larpniverse/7707058457534369037_nc",
+    "views": 393,
+    "likes": 32,
+    "avg_watch": null,
+    "buffer_post_id": "6b0dba853f8bfc141ebce325"
+   }
+  ]
+ },
+ "inventory_notes_2026_12_10_run": "7:45 PM ET run: all Dec 10 posts sent (sintel_4 -> 7717489669822483726, llamigos_2 -> 7717675735275834637, headlesshorseman_4 -> 7717753068984536334, coffeerun_2 -> 7717783840638373134, larpniverse Sleep part 3 -> 7717829874731273486). New @larpniverse upload 7717797662828891406 (Forbidden love) reviewed, rendered with repost.py, pushed to media, scheduled Dec 11 7 PM ET (Buffer 6b1b4854898034b45227f792). Dec 11 12 PM and Dec 12 12 PM / 7 PM open (no more larpniverse supply). Top: Sleep part 2 2232 views (best ever), Sprite Fright band 3 535, 7715171214876003598 453. YouTube still locked."
 }
