@@ -3757,6 +3757,27 @@
     "sent_at": "2026-12-14T00:02:42Z",
     "url": "https://www.tiktok.com/@toonsprout0/video/7718943054161399053"
    }
+  },
+  {
+   "series": "In This Town (@larpniverse animation)",
+   "license": "Animation and voice by @larpniverse, used with the creator's permission (reported by Hunter 2026-11-30)",
+   "evidence": "media/huss/LICENSE.md",
+   "credit": "animation & voice: @larpniverse (used with permission)",
+   "review": "original 'sneeze explosions' story + voice, no others' IP, music or promo (contact sheet + transcript checked 2026-12-14)",
+   "youtube": {
+    "status": "skip (Buffer YouTube locked)"
+   },
+   "id": "larpniverse-7718970893925371149",
+   "title": "Every sneeze causes an explosion",
+   "source": "https://www.tiktok.com/@larpniverse/video/7718970893925371149",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/huss/larpniverse/7718970893925371149_nc.mp4",
+   "duration_s": 96.3,
+   "render": "repost.py with early FOLLOW banner (7-10.5 s), 2026-12-14",
+   "tiktok": {
+    "status": "scheduled",
+    "buffer_post_id": "6b1fe7088c536570682f5985",
+    "due": "2026-12-14T19:00:00-05:00"
+   }
   }
  ],
  "test_posts": [
@@ -4748,8 +4769,8 @@
  "inventory_notes_2026_11_30": "Daily run 2026-11-30 (7:44 PM ET): YouTube still LOCKED in Buffer. TikTok 11-30: HH3-6, Llamigos 2 (7 AM extra slot) and 3 huss posts sent; In This Town Part 1 (2 PM reminder post, scheduled by another session) FAILED: no mobile device linked for Buffer reminders; Part 2 (Dec 1 2 PM) will fail the same way. WARNING: since 11-29 afternoon, story episodes get 0-2 views each (ED4, Llamigos 1-2, HH1-5) while huss posts get 28-111; Sunshine Makers 1-2 are missing from TikTok's video list in Windsor. TikTok queue (4/day 9/12/4/7, huss at 7 PM) is full through 2026-12-05 7 PM, so nothing new was scheduled or rendered.",
  "huss_schedule": {
   "status": "HUSS-ONLY since 2026-12-01 (Hunter: \"Only post huss huss huss videos\")",
-  "rule": "ToonSprout posts only @larpniverse (and creators Hunter names) huss / In This Town episodes. No story episodes. TikTok slots 12 PM + 7 PM ET while backlog lasts, then 1/day (7 PM) as new uploads appear; never repost. Max 4/day (9 AM, 12 PM, 4 PM, 7 PM) only if supply allows. YouTube: same episodes, 2/day cap + rolling-24h rule, once Buffer unlocks the channel.",
-  "scheduled_through": "2026-12-13 (larpniverse, 7 PM, sent); band edits by other session through 2026-12-15. No larpniverse episode ready for Dec 14.",
+  "rule": "ToonSprout posts only @larpniverse (and creators Hunter names) huss / In This Town episodes. No story episodes. TikTok slots 12 PM + 7 PM ET while backlog lasts, then 1/day (7 PM) as new uploads appear; never repost. Max 4/day (9 AM, 12 PM, 4 PM, 7 PM) only if supply allows. YouTube: same episodes, 2/day cap + rolling-24h rule, once Buffer unlocks the channel. Band edits (6 s film clips with the hook): at most 1/day, 4 PM ET only (2026-12-14 growth fix).",
+  "scheduled_through": "2026-12-14 7 PM (larpniverse 'sneeze', scheduled in growth-fix thread). Band edits 1/day at 4 PM through 2026-12-21.",
   "larpniverse_reviewed": {
    "used": [
     "7711316653946047757",
@@ -4770,7 +4791,8 @@
     "7716956018760043789",
     "7717464955179502861",
     "7717797662828891406",
-    "7718474403515780365"
+    "7718474403515780365",
+    "7718970893925371149"
    ],
    "skipped": {
     "7714045397865450765": "Slender Man (others IP)",
@@ -4788,7 +4810,7 @@
     "7714357865871379726": "sponsored Eldorado.gg item-marketplace ad + Steal a Brainrot / Grow a Garden IP",
     "7718636819331435790": "pump.fun memecoin contract address burned into opening frames ('@Larpniverse on X' promo)"
    },
-   "checked_at": "2026-12-13T19:50:00-05:00"
+   "checked_at": "2026-12-14T07:55:00-05:00"
   },
   "next_up": [
    "Sleep part 4 / 1347 Part 2 when @larpniverse posts them"
@@ -5619,5 +5641,14 @@
    }
   ]
  },
- "inventory_notes_2026_12_13_run": "7:45 PM ET run: all Dec 13 TikTok posts sent (band edits spritefright_5 9 AM, bbb_4 2 PM, spritefright_6 4 PM by other session; larpniverse 7718474403515780365 'time currency' 7 PM, Buffer 6b1deb6e57640054284a2647). One new @larpniverse upload 7718636819331435790 skipped: memecoin contract address in the video. No usable new episode, so Dec 14 12 PM / 7 PM larpniverse slots stay open (no reposts). Top: Sleep part 2 2853 views, Sprite Fright band 1 781, Sprite Fright band 3 541, Sleep part 3 531. YouTube still locked."
+ "inventory_notes_2026_12_13_run": "7:45 PM ET run: all Dec 13 TikTok posts sent (band edits spritefright_5 9 AM, bbb_4 2 PM, spritefright_6 4 PM by other session; larpniverse 7718474403515780365 'time currency' 7 PM, Buffer 6b1deb6e57640054284a2647). One new @larpniverse upload 7718636819331435790 skipped: memecoin contract address in the video. No usable new episode, so Dec 14 12 PM / 7 PM larpniverse slots stay open (no reposts). Top: Sleep part 2 2853 views, Sprite Fright band 1 781, Sprite Fright band 3 541, Sleep part 3 531. YouTube still locked.",
+ "growth_fix_2026_12_14": {
+  "finding": "Dec 3-13 TikTok: 38 six-second band edits (4/day, same hook audio, captions all starting 'in this town everybody goes out partying except me') = 7,992 views, 188 likes, 2 follows (0.25 per 1k views, ~4 s watch). 17 @larpniverse story reposts = 6,912 views, 219 likes, 9 follows (1.3 per 1k, ~19 s watch). Reposts at 7 PM ET avg 575 views vs 165 at 12 PM. Followers 3 -> 14 (Dec 3 -> Dec 11), flat after as larpniverse supply dried up and band edits filled the grid.",
+  "changes": [
+   "band edits thinned to 1/day at 4 PM ET (6 queued posts moved to Dec 16-21 4 PM)",
+   "repost.py adds a FOLLOW banner at 7-10.5 s (end card reached by only 2-18% of viewers)",
+   "new larpniverse 7718970893925371149 scheduled Dec 14 7 PM ET",
+   "RUNBOOK: daily run enforces the band-edit cap and prefers 7 PM for reposts"
+  ]
+ }
 }
