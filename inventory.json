@@ -3797,9 +3797,11 @@
    "duration_s": 103.2,
    "render": "repost.py with early FOLLOW banner (7-10.5 s), 2026-12-14",
    "tiktok": {
-    "status": "scheduled",
+    "status": "published",
     "buffer_post_id": "6b208e1aac21d036a8caf208",
-    "due": "2026-12-15T19:00:00-05:00"
+    "due": "2026-12-15T19:00:00-05:00",
+    "sent_at": "2026-12-16T00:03:30Z",
+    "url": "https://www.tiktok.com/@toonsprout0/video/7719685318366022925"
    }
   }
  ],
@@ -4793,7 +4795,7 @@
  "huss_schedule": {
   "status": "HUSS-ONLY since 2026-12-01 (Hunter: \"Only post huss huss huss videos\")",
   "rule": "ToonSprout posts only @larpniverse (and creators Hunter names) huss / In This Town episodes. No story episodes. TikTok slots 12 PM + 7 PM ET while backlog lasts, then 1/day (7 PM) as new uploads appear; never repost. Max 4/day (9 AM, 12 PM, 4 PM, 7 PM) only if supply allows. YouTube: same episodes, 2/day cap + rolling-24h rule, once Buffer unlocks the channel. Band edits (6 s film clips with the hook): at most 1/day, 4 PM ET only (2026-12-14 growth fix).",
-  "scheduled_through": "2026-12-15 7 PM (larpniverse 'sky is an ocean'). Band edits 1/day at 4 PM through 2026-12-21.",
+  "scheduled_through": "2026-12-15 7 PM (larpniverse 'sky is an ocean', published). No larpniverse episode queued: Dec 16 7 PM open until @larpniverse posts. Band edits 1/day at 4 PM through 2026-12-21.",
   "larpniverse_reviewed": {
    "used": [
     "7711316653946047757",
@@ -4834,7 +4836,7 @@
     "7714357865871379726": "sponsored Eldorado.gg item-marketplace ad + Steal a Brainrot / Grow a Garden IP",
     "7718636819331435790": "pump.fun memecoin contract address burned into opening frames ('@Larpniverse on X' promo)"
    },
-   "checked_at": "2026-12-14T19:45:00-05:00"
+   "checked_at": "2026-12-15T19:50:00-05:00"
   },
   "next_up": [
    "Sleep part 4 / 1347 Part 2 when @larpniverse posts them"
@@ -5689,5 +5691,22 @@
    "7719314054602345742 (sneeze, Dec 14 7 PM, ~1 h old)": 53
   }
  },
- "inventory_notes_2026_12_14_run": "7:45 PM ET run: Dec 14 posts sent (band spritefright_7 4 PM -> 7719268254493003021; larpniverse 'sneeze' 7 PM -> 7719314054602345742). Band-edit cap holds (1/day 4 PM through Dec 21). New @larpniverse upload 7719189588689947917 ('sky is an ocean', 101 s) reviewed (clean), rendered with repost.py, pushed to media, scheduled Dec 15 7 PM ET (Buffer 6b208e1aac21d036a8caf208). Followers 14 (flat since Dec 11). YouTube still locked."
+ "inventory_notes_2026_12_14_run": "7:45 PM ET run: Dec 14 posts sent (band spritefright_7 4 PM -> 7719268254493003021; larpniverse 'sneeze' 7 PM -> 7719314054602345742). Band-edit cap holds (1/day 4 PM through Dec 21). New @larpniverse upload 7719189588689947917 ('sky is an ocean', 101 s) reviewed (clean), rendered with repost.py, pushed to media, scheduled Dec 15 7 PM ET (Buffer 6b208e1aac21d036a8caf208). Followers 14 (flat since Dec 11). YouTube still locked.",
+ "stats_2026_12_15": {
+  "fetched_at": "2026-12-15T19:50:00-05:00",
+  "source": "yt-dlp @toonsprout0 view counts + profile page",
+  "followers": 14,
+  "likes_total": 724,
+  "posts": {
+   "7717458627237317918 (Sleep part 2)": 2966,
+   "7717829874731273486 (Sleep part 3)": 1232,
+   "7718943054161399053 (time currency)": 188,
+   "7718200911432092942 (Forbidden love)": 143,
+   "7719314054602345742 (sneeze, Dec 14 7 PM)": 93,
+   "7719268254493003021 (band spritefright_7, Dec 14 4 PM)": 377,
+   "7719639115922263310 (band llamigos_4, Dec 15 4 PM)": 136,
+   "7719685318366022925 (sky is an ocean, Dec 15 7 PM, ~45 min old)": 25
+  }
+ },
+ "inventory_notes_2026_12_15_run": "7:45 PM ET run: Dec 15 posts sent (band llamigos_4 4 PM -> 7719639115922263310; larpniverse 'sky is an ocean' 7 PM -> 7719685318366022925). Band-edit cap holds (1/day 4 PM Dec 16-21). No new @larpniverse upload since 7719189588689947917 (Dec 14), so nothing new scheduled; Dec 16 7 PM open. Followers 14 (flat since Dec 11), likes 694 -> 724. Sleep part 3 climbing (786 -> 1232). YouTube still locked."
 }
