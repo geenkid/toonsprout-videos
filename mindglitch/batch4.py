@@ -116,7 +116,7 @@ def v_triangles_rays(rays=4, bars=3, trap=6, name="mg22_count_triangles_2"):
         fig(img)
         text(img, " + ".join([str(per)] * bars), 260, 90)
         s = 1 + 0.15 * max(0, 1 - lt * 3)
-        text(img, f"= {total} TRIANGLES", 1400, int(108 * s), fill=YEL)
+        text(img, f"= {total} TRIANGLES", 1400, int((108 if total < 100 else 88) * s), fill=YEL)
         if lt > 1.5: text(img, f"Got {total}? Follow for a harder one", 1580, 50, weight="ExtraBold")
     Rv = 15; rt = total * STEP
     sc = [(0, 2.5, hook), (2.5, 12.5, think), (12.5, Rv, sus), (Rv, Rv + rt, rev), (Rv + rt, Rv + rt + 7, final)]
