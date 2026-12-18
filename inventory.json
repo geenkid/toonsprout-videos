@@ -4795,7 +4795,7 @@
  "huss_schedule": {
   "status": "HUSS-ONLY since 2026-12-01 (Hunter: \"Only post huss huss huss videos\")",
   "rule": "ToonSprout posts only @larpniverse (and creators Hunter names) huss / In This Town episodes. No story episodes. TikTok slots 12 PM + 7 PM ET while backlog lasts, then 1/day (7 PM) as new uploads appear; never repost. Max 4/day (9 AM, 12 PM, 4 PM, 7 PM) only if supply allows. YouTube: same episodes, 2/day cap + rolling-24h rule, once Buffer unlocks the channel. Band edits (6 s film clips with the hook): at most 1/day, 4 PM ET only (2026-12-14 growth fix).",
-  "scheduled_through": "2026-12-15 7 PM (larpniverse 'sky is an ocean', published). No new @larpniverse upload since Dec 14, so Dec 16 and Dec 17 7 PM open. Band edits 1/day at 4 PM through 2026-12-21.",
+  "scheduled_through": "2026-12-15 7 PM (larpniverse 'sky is an ocean', published). No usable @larpniverse upload since Dec 14 (Dec 17 upload was a $HUSS coin promo, skipped), so Dec 18 7 PM open. Band edits 1/day at 4 PM through 2026-12-21.",
   "larpniverse_reviewed": {
    "used": [
     "7711316653946047757",
@@ -4834,9 +4834,10 @@
     "7708024316100726047": "Fortnite IP",
     "7707385194667461901": "Tung Tung IP",
     "7714357865871379726": "sponsored Eldorado.gg item-marketplace ad + Steal a Brainrot / Grow a Garden IP",
-    "7718636819331435790": "pump.fun memecoin contract address burned into opening frames ('@Larpniverse on X' promo)"
+    "7718636819331435790": "pump.fun memecoin contract address burned into opening frames ('@Larpniverse on X' promo)",
+    "7720102343156583694": "'$HUSS the savior!' memecoin promo (14 s)"
    },
-   "checked_at": "2026-12-16T19:45:00-05:00"
+   "checked_at": "2026-12-17T19:50:00-05:00"
   },
   "next_up": [
    "Sleep part 4 / 1347 Part 2 when @larpniverse posts them"
@@ -5727,5 +5728,49 @@
    "7720010536607288589 (band bbb_5, Dec 16 4 PM, ~3 h old)": 122
   }
  },
- "inventory_notes_2026_12_16_run": "7:45 PM ET run: Dec 16 band bbb_5 (4 PM, Buffer 6b1d9f1e466ad54a07878856) sent -> https://www.tiktok.com/@toonsprout0/video/7720010536607288589. Sky is an ocean (Dec 15 7 PM) confirmed -> 7719685318366022925. No new @larpniverse upload since 7719189588689947917 (Dec 14), 2 days dry; nothing new scheduled, Dec 16/17 7 PM open. Band-edit cap holds (1/day 4 PM Dec 17-21). Followers 14 -> 15, likes 724 -> 743. Sleep part 2 3018, Sleep part 3 1447. YouTube still locked."
+ "inventory_notes_2026_12_16_run": "7:45 PM ET run: Dec 16 band bbb_5 (4 PM, Buffer 6b1d9f1e466ad54a07878856) sent -> https://www.tiktok.com/@toonsprout0/video/7720010536607288589. Sky is an ocean (Dec 15 7 PM) confirmed -> 7719685318366022925. No new @larpniverse upload since 7719189588689947917 (Dec 14), 2 days dry; nothing new scheduled, Dec 16/17 7 PM open. Band-edit cap holds (1/day 4 PM Dec 17-21). Followers 14 -> 15, likes 724 -> 743. Sleep part 2 3018, Sleep part 3 1447. YouTube still locked.",
+ "stats_2026_12_17": {
+  "fetched_at": "2026-12-17T19:50:00-05:00",
+  "source": "Buffer list_posts includeMetrics (views, avg watch s) + Windsor total_followers_count",
+  "followers": 15,
+  "posts": {
+   "7717458627237317918 (Sleep part 2)": [
+    3059,
+    11.4
+   ],
+   "7717829874731273486 (Sleep part 3)": [
+    2095,
+    44.4
+   ],
+   "7719685318366022925 (sky is an ocean, Dec 15 7 PM)": [
+    583,
+    6.7
+   ],
+   "7719268254493003021 (band spritefright_7)": [
+    380,
+    4.2
+   ],
+   "7719639115922263310 (band llamigos_4)": [
+    283,
+    4.0
+   ],
+   "7718943054161399053 (time currency)": [
+    202,
+    28.6
+   ],
+   "7720010536607288589 (band bbb_5)": [
+    168,
+    5.6
+   ],
+   "7719314054602345742 (sneeze)": [
+    140,
+    16.7
+   ],
+   "7720381725209251086 (band spritefright_8, Dec 17 4 PM, ~3 h old)": [
+    0,
+    0
+   ]
+  }
+ },
+ "inventory_notes_2026_12_17_run": "7:45 PM ET run: Dec 17 band spritefright_8 (4 PM, Buffer 6b1d9f1f6424bceeb2347df6) sent -> https://tiktok.com/@toonsprout0/video/7720381725209251086. Only new @larpniverse upload 7720102343156583694 is a 14 s '$HUSS the savior!' coin promo: skipped. Nothing new scheduled; 3 days without a usable upload. Band-edit cap holds (1/day 4 PM Dec 18-21). Followers 15 (flat). Sleep part 3 2095 (44 s avg watch), sky is an ocean 583. YouTube still locked."
 }
