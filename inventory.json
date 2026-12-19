@@ -4835,7 +4835,8 @@
     "7707385194667461901": "Tung Tung IP",
     "7714357865871379726": "sponsored Eldorado.gg item-marketplace ad + Steal a Brainrot / Grow a Garden IP",
     "7718636819331435790": "pump.fun memecoin contract address burned into opening frames ('@Larpniverse on X' promo)",
-    "7720102343156583694": "'$HUSS the savior!' memecoin promo (14 s)"
+    "7720102343156583694": "'$HUSS the savior!' memecoin promo (14 s)",
+    "7720590142230039821": "'Made it to the NBA' (91 s): LeBron James caricature in Lakers-style #23 jersey, 'L.A.' scoreboard = real person's likeness + NBA team branding (RUNBOOK skips others' IP/brands)"
    },
    "checked_at": "2026-12-17T19:50:00-05:00"
   },
@@ -5772,5 +5773,46 @@
    ]
   }
  },
- "inventory_notes_2026_12_17_run": "7:45 PM ET run: Dec 17 band spritefright_8 (4 PM, Buffer 6b1d9f1f6424bceeb2347df6) sent -> https://tiktok.com/@toonsprout0/video/7720381725209251086. Only new @larpniverse upload 7720102343156583694 is a 14 s '$HUSS the savior!' coin promo: skipped. Nothing new scheduled; 3 days without a usable upload. Band-edit cap holds (1/day 4 PM Dec 18-21). Followers 15 (flat). Sleep part 3 2095 (44 s avg watch), sky is an ocean 583. YouTube still locked."
+ "inventory_notes_2026_12_17_run": "7:45 PM ET run: Dec 17 band spritefright_8 (4 PM, Buffer 6b1d9f1f6424bceeb2347df6) sent -> https://tiktok.com/@toonsprout0/video/7720381725209251086. Only new @larpniverse upload 7720102343156583694 is a 14 s '$HUSS the savior!' coin promo: skipped. Nothing new scheduled; 3 days without a usable upload. Band-edit cap holds (1/day 4 PM Dec 18-21). Followers 15 (flat). Sleep part 3 2095 (44 s avg watch), sky is an ocean 583. YouTube still locked.",
+ "stats_2026_12_18": {
+  "fetched_at": "2026-12-18T19:50:00-05:00",
+  "source": "Buffer list_posts includeMetrics (views, likes) + Windsor total_followers_count",
+  "followers": 15,
+  "total_likes": 815,
+  "posts": {
+   "7717464955179502861 (Sleep part 3)": [
+    3361,
+    104
+   ],
+   "7716956018760043789 (Sleep part 2)": [
+    3118,
+    26
+   ],
+   "7719189588689947917 (sky is an ocean)": [
+    721,
+    4
+   ],
+   "band spritefright_7": [
+    411,
+    10
+   ],
+   "band spritefright_8 (Dec 17 4 PM)": [
+    278,
+    8
+   ],
+   "band bbb_5": [
+    187,
+    6
+   ],
+   "7718970893925371149 (sneeze)": [
+    168,
+    2
+   ],
+   "band grandillama_1 (Dec 18 4 PM, ~3 h old)": [
+    0,
+    0
+   ]
+  }
+ },
+ "inventory_notes_2026_12_18_run": "7:45 PM ET run: Dec 18 band grandillama_1 (4 PM, Buffer 6b1ef12d409ff957988bb64a) sent -> https://tiktok.com/@toonsprout0/video/7720752572407057678. Only new @larpniverse upload 7720590142230039821 ('Made it to the NBA') skipped: LeBron/Lakers likeness + branding. 4 days without a usable upload; nothing new scheduled. Queue: band edits 1/day 4 PM Dec 19-21 (bbb_6, llamigos_3, spritefright_9); 7 PM slots empty. Followers 15 (flat since Dec 16), likes 815. YouTube still locked."
 }
