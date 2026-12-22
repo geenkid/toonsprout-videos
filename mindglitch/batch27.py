@@ -1,6 +1,6 @@
-"""MindGlitch batch 27 (2026-12-22 run, for Dec 24). 7-day data: triangles still lead, and few lines with many
-bars beat many lines with few bars (5x8 486/7c and 313/4c, 4x7 292/3c vs 8x3 176, 7x5 124), so Dec 24 stays at
-4-5 lines. 11 AM missing number slid as the board grew (1-72 260, 1-78 176), so it goes back to a small 1-50
+"""MindGlitch batch 27 (2026-12-22 run, for Dec 24). 7-day data: triangles still lead (Dec 18 3 PM 7x4
+486/7c, Dec 20 3 PM 5x8 313/4c, Dec 21 9 AM 4x9 292/3c; 6x6 179, 8x3 176, 7x5 124). Shape shows no firm pattern
+yet; Dec 24 uses 4 and 5 lines, which have done well lately. 11 AM missing number slid as the board grew (1-72 260, 1-78 176), so it goes back to a small 1-50
 board. 7 PM rectangles slid too (2x9 210, 2x10 104, 3x8 88), so 7 PM gets an unused squares grid.
 NEW format for the 5 PM slot: count the triangles in a CHRISTMAS TREE (3 stacked fans, 36), checked by brute
 force over every triple of lines.
