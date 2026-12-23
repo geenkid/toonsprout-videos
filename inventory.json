@@ -3803,6 +3803,27 @@
     "sent_at": "2026-12-16T00:03:30Z",
     "url": "https://www.tiktok.com/@toonsprout0/video/7719685318366022925"
    }
+  },
+  {
+   "series": "In This Town (@larpniverse animation)",
+   "license": "Animation and voice by @larpniverse, used with the creator's permission (reported by Hunter 2026-11-30)",
+   "evidence": "media/huss/LICENSE.md",
+   "credit": "animation & voice: @larpniverse (used with permission)",
+   "review": "original 'anything you bury grows into a tree' story + voice, no others' IP or promo seen (contact sheet + transcript checked 2026-12-22)",
+   "youtube": {
+    "status": "skip (Buffer YouTube locked)"
+   },
+   "id": "larpniverse-7722140820840779022",
+   "title": "Anything you bury grows into a tree",
+   "source": "https://www.tiktok.com/@larpniverse/video/7722140820840779022",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/huss/larpniverse/7722140820840779022_nc.mp4",
+   "duration_s": 96.3,
+   "render": "repost.py with early FOLLOW banner (7-10.5 s), 2026-12-22",
+   "tiktok": {
+    "status": "scheduled",
+    "buffer_post_id": "6b2b1a3fa30292cd8336b9cd",
+    "due": "2026-12-23T19:00:00-05:00"
+   }
   }
  ],
  "test_posts": [
@@ -4795,7 +4816,7 @@
  "huss_schedule": {
   "status": "HUSS-ONLY since 2026-12-01 (Hunter: \"Only post huss huss huss videos\")",
   "rule": "ToonSprout posts only @larpniverse (and creators Hunter names) huss / In This Town episodes. No story episodes. TikTok slots 12 PM + 7 PM ET while backlog lasts, then 1/day (7 PM) as new uploads appear; never repost. Max 4/day (9 AM, 12 PM, 4 PM, 7 PM) only if supply allows. YouTube: same episodes, 2/day cap + rolling-24h rule, once Buffer unlocks the channel. Band edits (6 s film clips with the hook): at most 1/day, 4 PM ET only (2026-12-14 growth fix).",
-  "scheduled_through": "No usable @larpniverse upload since Dec 14 (Dec 17 $HUSS promo and Dec 18 NBA video skipped); 7 PM slots open. Band edits 1/day at 4 PM through 2026-12-23.",
+  "scheduled_through": "larpniverse 7722140820840779022 Dec 23 7 PM ET; band edits 1/day at 4 PM through 2026-12-24. 7 PM open from Dec 24.",
   "larpniverse_reviewed": {
    "used": [
     "7711316653946047757",
@@ -4818,7 +4839,8 @@
     "7717797662828891406",
     "7718474403515780365",
     "7718970893925371149",
-    "7719189588689947917"
+    "7719189588689947917",
+    "7722140820840779022"
    ],
    "skipped": {
     "7714045397865450765": "Slender Man (others IP)",
@@ -4838,7 +4860,7 @@
     "7720102343156583694": "'$HUSS the savior!' memecoin promo (14 s)",
     "7720590142230039821": "'Made it to the NBA' (91 s): LeBron James caricature in Lakers-style #23 jersey, 'L.A.' scoreboard = real person's likeness + NBA team branding (RUNBOOK skips others' IP/brands)"
    },
-   "checked_at": "2026-12-21T19:50:00-05:00"
+   "checked_at": "2026-12-22T19:45:00-05:00"
   },
   "next_up": [
    "Sleep part 4 / 1347 Part 2 when @larpniverse posts them"
@@ -5949,5 +5971,58 @@
    ]
   }
  },
- "inventory_notes_2026_12_21_run": "7:45 PM ET run: Dec 21 band spritefright_9 (4 PM, Buffer 6b1ef12f5f81751efe2631ba) sent -> https://tiktok.com/@toonsprout0/video/7721866362028608782. No new @larpniverse upload since 7720590142230039821 (7 days without a usable one; whole profile listed, all reviewed); nothing new scheduled, no reposts. Queue: band edits 4 PM Dec 22 (bbb_7) and Dec 23 (bbb_8), both from the MindGlitch task, within the 1/day cap; 7 PM slots empty. Followers 16 (+0), likes 898 (+18). YouTube still locked."
+ "inventory_notes_2026_12_21_run": "7:45 PM ET run: Dec 21 band spritefright_9 (4 PM, Buffer 6b1ef12f5f81751efe2631ba) sent -> https://tiktok.com/@toonsprout0/video/7721866362028608782. No new @larpniverse upload since 7720590142230039821 (7 days without a usable one; whole profile listed, all reviewed); nothing new scheduled, no reposts. Queue: band edits 4 PM Dec 22 (bbb_7) and Dec 23 (bbb_8), both from the MindGlitch task, within the 1/day cap; 7 PM slots empty. Followers 16 (+0), likes 898 (+18). YouTube still locked.",
+ "stats_2026_12_22": {
+  "fetched_at": "2026-12-22T19:47:00-05:00",
+  "source": "Windsor tiktok_organic video_views_count/video_likes + total_followers_count/total_likes",
+  "followers": 16,
+  "total_likes": 940,
+  "posts": {
+   "7717829874731273486 (Sleep part 3)": [
+    4505,
+    119
+   ],
+   "7717458627237317918 (Sleep part 2)": [
+    3235,
+    26
+   ],
+   "band bbb_6 (Dec 19 4 PM)": [
+    901,
+    55
+   ],
+   "band spritefright_9 (Dec 21 4 PM)": [
+    862,
+    37
+   ],
+   "7719685318366022925 (sky is an ocean)": [
+    759,
+    4
+   ],
+   "band bbb_7 (Dec 22 4 PM, ~4 h old)": [
+    335,
+    13
+   ],
+   "band spritefright_8": [
+    313,
+    10
+   ],
+   "7719314054602345742 (sneeze)": [
+    262,
+    4
+   ],
+   "band llamigos_3": [
+    217,
+    4
+   ],
+   "band bbb_5": [
+    198,
+    6
+   ],
+   "band grandillama_1": [
+    138,
+    2
+   ]
+  }
+ },
+ "inventory_notes_2026_12_22_run": "7:45 PM ET run: Dec 22 band bbb_7 (4 PM, Buffer 6b282a93f2c012c1b776b0c5) sent -> https://tiktok.com/@toonsprout0/video/7722236723090050317. New @larpniverse upload 7722140820840779022 (first usable in 8 days) rendered, pushed to media and scheduled Dec 23 7 PM ET (Buffer 6b2b1a3fa30292cd8336b9cd). Queue: band edits 4 PM Dec 23 (bbb_8) and Dec 24 (spritefright_10), within the 1/day cap; 7 PM open from Dec 24. Followers 16 (+0), likes 940 (+42). YouTube still locked."
 }
