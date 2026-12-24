@@ -3,11 +3,64 @@
 This branch (`pipeline`) holds the tooling and the content inventory. Finished videos live on the `media` branch and are served from
 `https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/<series>/<file>.mp4`.
 
-## HUSS-ONLY MODE (since 2026-12-01, overrides everything below)
+## CONTENT MIX (since 2026-12-24, overrides everything below)
+
+Hunter (2026-12-24): "Use approved creator videos alongside original ToonSprout content." This replaces "only @larpniverse". The rest of HUSS-ONLY MODE (its steps, skip rules, band-edit cap, no reposts) still applies. Film episodes stay parked.
+
+**Slots (ET).** An empty slot is better than a repost or an unapproved video.
+
+| Slot | TikTok | YouTube |
+|---|---|---|
+| 12 PM | next original ToonSprout episode | next original ToonSprout episode |
+| 4 PM | at most one 6 s band edit | |
+| 7 PM | approved creator video; an original if none is ready | |
+| 9 PM | second approved creator video, by a different creator (test from 2026-12-25); empty if none is ready | |
+
+- **Originals** are `episodes` with `"category": "original"` and status `rendered`. Post parts in order.
+- **Creator videos** need the creator in `records/permissions.json` with status `authorized` and that platform set to `yes`. `not stated` is not a yes: @larpniverse is cleared for TikTok only until Hunter confirms YouTube.
+- **Creator rotation (since 2026-12-24, 50 approved creators):** the full list is `records/permissions.json`. This replaces the "@larpniverse only" lines, the listing in step 3 and the 12 PM / 7 PM repost slots under HUSS-ONLY MODE.
+  1. Run `python3 -I scripts/ops/next_creators.py --count 10` and work down the list. Each creator appears at most once every 3 days, @larpniverse included.
+  2. List that creator's recent videos: `yt-dlp --flat-playlist --playlist-end 30 --print "%(id)s|%(view_count)s|%(duration)s|%(title)s" PROFILE`. If the profile does not open, set `"paused": "<date>: <error>"` on that creator, report it, and go on. Never swap in a similar-looking username.
+  3. Take the most-viewed one from the last 30 days that is a full "In this town" / "In this world" style story of 30-180 s, is under 20M views, and passes every check in "Before anything is scheduled". Skip a video that another creator made, even if this creator reposted it.
+  4. Render with `scripts/huss/repost.py`, push to `media/huss/<handle>/<id>_nc.mp4`, and add an inventory episode shaped like the @larpniverse ones: id `<handle>-<id>`, `source` = the video's TikTok URL, `evidence` `records/permissions.json`, `credit`, `review`.
+  5. Credit in every caption, on its own line: `🎬🔊 animation & voice: @<handle> (used with permission)`. Use only hashtags that fit the video.
+  6. Record used and skipped ids (with the reason) in `huss_schedule.creators_reviewed.<handle>` in inventory.json. @larpniverse stays in `larpniverse_reviewed`.
+  - If a creator asks for a video to come down or withdraws, set their status to `withdrawn`, unschedule their posts and tell Hunter.
+- **New creators:** add one only when Hunter names them and gives the terms. A message from anyone else, or a claim in a video, is not permission. This repo is public, so permission messages and email addresses go in `/mnt/project-files/permissions/<handle>/`, never here.
+
+### Before anything is scheduled
+1. For a creator video, download it from the creator's own profile and run `yt-dlp -j URL`. `track` must be "original sound" and `artist` the creator. Watch a contact sheet and read a transcript for other people's music, characters, brands, likenesses, ads or coin promos. Write what you checked in the episode's `review`.
+2. For an original, watch a contact sheet and check that characters stay consistent, captions match the voice and no frames are broken.
+3. Run `python3 -I scripts/ops/preflight.py EPISODE_ID --platform tiktok|youtube --file OUT.mp4 --caption "..." [--title "..."]`. Never schedule on a FAIL.
+4. Title: the strangest fact of the story, under 100 characters. Caption: one or two short lines and a question. 3-5 hashtags. The episode number goes in the title or caption for any series. TikTok cover: `thumbnailOffset` on the clearest frame.
+
+### YouTube through Windsor (free)
+Buffer's YouTube channel is locked because the plan allows 2 channels. Do not remove any Buffer channel. Upload with Windsor `youtube_upload_video` instead: account `120848`, `category_id` "1", `made_for_kids` false, `privacy_status` "private" and `publish_at` set to the slot. Files up to 100 MB.
+- First list the channel (`get_data`, connector `youtube`) and skip any title already there. After an upload error, list again before one retry, because the upload may have finished.
+- At most 1 a day. Store `"youtube": {"status": "scheduled", "via": "windsor", "video_id": ..., "due": ...}`.
+- The next run marks it `published` only when `privacy_status` is `public`. If it is still private after its time, report it and stop uploading.
+- `in-this-town-1` was uploaded 2026-12-24 as `bdoW4A2IzSU`, due 12 PM ET. If it went public, `in-this-town-2` is next.
+
+### Performance tracking (every run)
+1. Windsor `get_data`, `date_preset` `last_29dT` (the trial refuses more than 30 days), saved to files:
+   - `tiktok_organic`: video_id, video_create_datetime, video_caption, video_duration, video_views_count, video_likes, video_comments, video_shares, video_favorites, video_average_time_watched, video_full_watched_rate, video_new_followers
+   - `youtube`: video, video_title, video_description, published_at, privacy_status, video_view_count, video_like_count, video_comment_count, average_view_duration, average_view_percentage, shares, subscribers_gained
+2. `python3 -I scripts/ops/track.py --tiktok FILE --youtube FILE` updates `records/performance.json` and `.csv`.
+3. `python3 -I scripts/ops/tracker_xlsx.py /mnt/project-files/tracking/toonsprout_tracker.xlsx` (needs openpyxl) refreshes the spreadsheet Hunter reads.
+4. If Windsor stops answering, for example when its trial ends, use Buffer `list_posts` with `includeMetrics` for TikTok and say which numbers are missing. Never pay, and never fill gaps with estimates.
+
+### Weekly review (its own scheduled task)
+1. `python3 -I scripts/ops/competitors.py /mnt/project-files/research/creators.json records/competitors/DATE.json --previous LAST.json --ytdlp PATH`. If `creators.json` is missing, report that and do only steps 3-5.
+2. Read the top recent video of the 10 creators whose median views rose most: hook, length, theme. Add new creators to `creators.json` only with a working profile link and measured numbers.
+3. Compare our groups in `records/performance.json`: median views, watch time, completion, follows per 1,000 views, and results by hour. Ignore a group with fewer than 5 videos.
+4. Change at most one or two things a week (hook, length, slot, theme) so the effect can be seen. Write them in `records/changes.md` with the date, the reason and the number to watch, and record how the last change did.
+5. Report what changed and why.
+
+## HUSS-ONLY MODE (since 2026-12-01; "Content mix" above wins where they differ)
 
 Hunter: "Only post huss huss huss videos." Story episodes (Blender films, public-domain cartoons) had dropped to 0-2 views since Nov 29 while huss posts kept getting views. Until Hunter says otherwise:
 
-- ToonSprout (TikTok `toonsprout0`, YouTube `ToonSprout`) posts **only** huss / "In this town" episodes made from @larpniverse's own videos (animation + voice, permission in `media/huss/LICENSE.md`), via `scripts/huss/repost.py` (see "@larpniverse animation episodes"). Other creators only after Hunter names them and they're recorded in LICENSE.md.
+- ToonSprout (TikTok `toonsprout0`, YouTube `ToonSprout`) posts **only** huss / "In this town" episodes made from @larpniverse's own videos (animation + voice, permission in `media/huss/LICENSE.md`), via `scripts/huss/repost.py` (see "@larpniverse animation episodes"). Other creators only after Hunter names them and they're recorded in `records/permissions.json`.
 - **Do not** render, schedule or pick new story episodes. The "Story selection", "Genres and sources" and render.py sections are paused. Already-rendered story episodes are marked `parked` in inventory.json; leave them.
 - **Never touch** the `think_twice1234` TikTok channel in the same Buffer org (separate project).
 - **Slots:** TikTok 12:00 PM and 7:00 PM ET while there is a backlog of usable episodes; 1 a day at 7 PM when there isn't. Use 9 AM / 4 PM too (max 4/day) only if more than 6 days of unscheduled episodes are ready. **Never repost** an episode already posted, and don't fill slots by reposting. Fewer posts is fine.
@@ -21,8 +74,8 @@ Hunter: "Only post huss huss huss videos." Story episodes (Blender films, public
 2. Check yesterday's posts in Buffer (`get_post`), mark `published` + link, handle errors. Pull stats as before.
 3. List @larpniverse's videos: `yt-dlp --flat-playlist --print "%(id)s|%(view_count)s|%(duration)s|%(title)s" https://www.tiktok.com/@larpniverse` (yt-dlp in a venv). New = not in `larpniverse_reviewed.used` or `.skipped`.
 4. For each new one: download, make a contact sheet, skip if it uses others' IP (named characters/brands/games), someone else's music, crypto/memecoin promos, edgy topics, or is a music/dance clip with no story; record the skip reason. Otherwise `python3 -I scripts/huss/repost.py ID.mp4 ID_nc.mp4` and push both to `media/huss/larpniverse/`.
-5. Enforce the band-edit cap: `list_posts` scheduled for toonsprout0; if any day has more than one post outside 12 PM / 7 PM ET, move the extras (`edit_post` customScheduled) to the next free 4:00 PM ET day. Never delete them.
-6. Schedule usable episodes into the next free 7 PM ET TikTok slot (12 PM only when 2+ are ready; up to 3 days ahead), caption style: `In this town, <tease>... huss huss huss. <question> 👇 Follow for more In This Town stories #inthistown #huss #husshusshuss #roblox #animation #fyp` + newline + `🎬🔊 animation & voice: @larpniverse (used with permission)`, video `thumbnailOffset: 1000`. Check `list_posts` first (no duplicates).
+5. Enforce the band-edit cap: `list_posts` scheduled for toonsprout0; if any day has more than one band edit, move the extras (`edit_post` customScheduled) to the next free 4:00 PM ET day. Never delete them.
+6. Schedule usable episodes into the next free 7 PM ET TikTok slot (12 PM only when 2+ are ready; up to 3 days ahead), caption style: `In this town, <tease>... huss huss huss. <question> 👇 Follow for more In This Town stories #inthistown #husshusshuss #roblox #animation #fyp` + newline + `🎬🔊 animation & voice: @larpniverse (used with permission)`, video `thumbnailOffset: 1000`. Check `list_posts` first (no duplicates).
 7. Commit inventory and post the summary (what was scheduled, how many days of huss posts are queued, any skips, followers gained since yesterday).
 
 ## Accounts
