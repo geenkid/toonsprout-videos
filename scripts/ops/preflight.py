@@ -10,6 +10,8 @@ listening to the audio is still a manual step (see RUNBOOK "Before anything is s
 import argparse, json, re, subprocess, sys
 
 LIVE = ("published", "scheduled", "sent")
+MIN_CREATOR_SECONDS = 25   # shorter clips are band edits or fragments, not stories
+ORIGINAL_SECONDS = (35, 63)
 
 
 def status(ep, platform):
@@ -23,6 +25,23 @@ def creator_of(ep):
         return (m.group(1) or m.group(2)).lower()
     m = re.search(r"@([\w.]+)", f"{ep.get('series', '')} {ep.get('credit', '')}")
     return m.group(1).lower().rstrip(".") if m else None
+
+
+def direction(ep, duration, platform):
+    """Hunter's 2026-12-24 directions: only ToonSprout originals and approved creators' story videos go out."""
+    if status(ep, platform).startswith("parked"):
+        return [("FAIL", f"{ep['id']} is parked")]
+    who = creator_of(ep)
+    if ep.get("category") == "original":
+        lo, hi = ORIGINAL_SECONDS
+        if not lo <= duration <= hi:
+            return [("FAIL", f"original is {duration:.1f} s, directions say 35-60 s")]
+        return [("OK", f"original, {duration:.1f} s")]
+    if not who or who == "toonsprout0" or not re.search(r"tiktok\.com/@|youtube\.com/@", str(ep.get("source", ""))):
+        return [("FAIL", "not a ToonSprout original or a creator's own video (film clips and band edits are retired)")]
+    if duration < MIN_CREATOR_SECONDS:
+        return [("FAIL", f"{duration:.1f} s clip, not a story")]
+    return [("OK", f"@{who} story, {duration:.1f} s")]
 
 
 def rights(ep, platform, perms):
@@ -77,7 +96,11 @@ def order(ep, platform, episodes):
     return [("FAIL", f"Part {part - 1} of {ep.get('series')} is not published or scheduled on {platform}")]
 
 
-def media(path, is_original):
+def seconds(path):
+    return float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path]))
+
+
+def media(path):
     p = json.loads(subprocess.check_output(["ffprobe", "-v", "error", "-show_streams", "-show_format", "-of", "json", path]))
     v = next((s for s in p["streams"] if s["codec_type"] == "video"), None)
     a = next((s for s in p["streams"] if s["codec_type"] == "audio"), None)
@@ -88,9 +111,7 @@ def media(path, is_original):
     wh = (v["width"], v["height"])
     out.append(("OK" if wh == (1080, 1920) else "FAIL", f"{wh[0]}x{wh[1]}"))
     out.append(("OK" if size <= 100_000_000 else "FAIL", f"{size / 1e6:.1f} MB (limit 100)"))
-    if is_original and not 35 <= dur <= 63:
-        out.append(("WARN", f"{dur:.1f} s, target is 35-60 s"))
-    elif dur > 180:
+    if dur > 180:
         out.append(("FAIL", f"{dur:.1f} s is too long for a Short"))
     else:
         out.append(("OK", f"{dur:.1f} s"))
@@ -139,9 +160,8 @@ def main():
     ep = next((e for e in eps if e["id"] == a.id), None)
     if not ep:
         sys.exit(f"FAIL {a.id} is not in the inventory")
-    original = ep.get("category") == "original" or "original toonsprout" in str(ep.get("license", "")).lower()
-    results = (rights(ep, a.platform, perms) + duplicates(ep, a.platform, eps) + order(ep, a.platform, eps)
-               + media(a.file, original) + text(a.platform, a.caption, a.title, ep))
+    results = (direction(ep, seconds(a.file), a.platform) + rights(ep, a.platform, perms) + duplicates(ep, a.platform, eps) + order(ep, a.platform, eps)
+               + media(a.file) + text(a.platform, a.caption, a.title, ep))
     for level, msg in results:
         print(f"{level:4} {msg}")
     failed = any(level == "FAIL" for level, _ in results)

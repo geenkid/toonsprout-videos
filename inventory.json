@@ -2585,7 +2585,7 @@
    },
    "category": "original",
    "youtube": {
-    "status": "rendered"
+    "status": "parked (flat 2D, off the 2026-12-24 directions)"
    }
   },
   {
@@ -3878,7 +3878,9 @@
    "category": "original",
    "render": "scripts/blocky/episodes/ep1.js",
    "tiktok": {
-    "status": "rendered"
+    "status": "scheduled",
+    "buffer_post_id": "6b2da0daa2e9933895119656",
+    "due": "2026-12-25T12:00:00-05:00"
    },
    "youtube": {
     "status": "rendered"
@@ -3902,7 +3904,9 @@
    "category": "original",
    "render": "scripts/blocky/episodes/ep2.js",
    "tiktok": {
-    "status": "rendered"
+    "status": "scheduled",
+    "buffer_post_id": "6b2da0f59b795f9a8dce5d16",
+    "due": "2026-12-26T12:00:00-05:00"
    },
    "youtube": {
     "status": "rendered"
@@ -3926,7 +3930,9 @@
    "category": "original",
    "render": "scripts/blocky/episodes/ep3.js",
    "tiktok": {
-    "status": "rendered"
+    "status": "scheduled",
+    "buffer_post_id": "6b2da0f617c09749fe26977b",
+    "due": "2026-12-27T12:00:00-05:00"
    },
    "youtube": {
     "status": "rendered"
@@ -3950,7 +3956,9 @@
    "category": "original",
    "render": "scripts/blocky/episodes/ep4.js",
    "tiktok": {
-    "status": "rendered"
+    "status": "scheduled",
+    "buffer_post_id": "6b2da135a2e993389511a3bf",
+    "due": "2026-12-28T12:00:00-05:00"
    },
    "youtube": {
     "status": "rendered"
@@ -3974,7 +3982,9 @@
    "category": "original",
    "render": "scripts/blocky/episodes/ep5.js",
    "tiktok": {
-    "status": "rendered"
+    "status": "scheduled",
+    "buffer_post_id": "6b2da136bc1a406ff0caf2f0",
+    "due": "2026-12-29T12:00:00-05:00"
    },
    "youtube": {
     "status": "rendered"
@@ -3998,7 +4008,9 @@
    "category": "original",
    "render": "scripts/blocky/episodes/ep6.js",
    "tiktok": {
-    "status": "rendered"
+    "status": "scheduled",
+    "buffer_post_id": "6b2da13661e424a9f8c28990",
+    "due": "2026-12-30T12:00:00-05:00"
    },
    "youtube": {
     "status": "rendered"
@@ -4022,7 +4034,9 @@
    "category": "original",
    "render": "scripts/blocky/episodes/ep7.js",
    "tiktok": {
-    "status": "rendered"
+    "status": "scheduled",
+    "buffer_post_id": "6b2da137bc1a406ff0caf2f3",
+    "due": "2026-12-31T12:00:00-05:00"
    },
    "youtube": {
     "status": "rendered"
@@ -4046,7 +4060,9 @@
    "category": "original",
    "render": "scripts/blocky/episodes/ep8.js",
    "tiktok": {
-    "status": "rendered"
+    "status": "scheduled",
+    "buffer_post_id": "6b2da138799bc4be8f44e21e",
+    "due": "2027-01-01T12:00:00-05:00"
    },
    "youtube": {
     "status": "rendered"
@@ -5052,9 +5068,9 @@
  },
  "inventory_notes_2026_11_30": "Daily run 2026-11-30 (7:44 PM ET): YouTube still LOCKED in Buffer. TikTok 11-30: HH3-6, Llamigos 2 (7 AM extra slot) and 3 huss posts sent; In This Town Part 1 (2 PM reminder post, scheduled by another session) FAILED: no mobile device linked for Buffer reminders; Part 2 (Dec 1 2 PM) will fail the same way. WARNING: since 11-29 afternoon, story episodes get 0-2 views each (ED4, Llamigos 1-2, HH1-5) while huss posts get 28-111; Sunshine Makers 1-2 are missing from TikTok's video list in Windsor. TikTok queue (4/day 9/12/4/7, huss at 7 PM) is full through 2026-12-05 7 PM, so nothing new was scheduled or rendered.",
  "huss_schedule": {
-  "status": "HUSS-ONLY since 2026-12-01 (Hunter: \"Only post huss huss huss videos\")",
-  "rule": "ToonSprout posts only @larpniverse (and creators Hunter names) huss / In This Town episodes. No story episodes. TikTok slots 12 PM + 7 PM ET while backlog lasts, then 1/day (7 PM) as new uploads appear; never repost. Max 4/day (9 AM, 12 PM, 4 PM, 7 PM) only if supply allows. YouTube: same episodes, 2/day cap + rolling-24h rule, once Buffer unlocks the channel. Band edits (6 s film clips with the hook): at most 1/day, 4 PM ET only (2026-12-14 growth fix).",
-  "scheduled_through": "larpniverse 7722470709070466317 Dec 24 7 PM ET; band edits 1/day at 4 PM through 2026-12-25. 7 PM open from Dec 25.",
+  "status": "Replaced 2026-12-24 by RUNBOOK \"STOP\" and \"Content mix\"",
+  "rule": "Only ToonSprout originals and approved creators' story videos. Band edits and film clips are retired. See RUNBOOK.",
+  "scheduled_through": "larpniverse 7722470709070466317 Dec 24 7 PM ET. 7 PM and 9 PM open from Dec 25.",
   "larpniverse_reviewed": {
    "used": [
     "7711316653946047757",
@@ -5104,7 +5120,11 @@
   "next_up": [
    "Sleep part 4 / 1347 Part 2 when @larpniverse posts them"
   ],
-  "sustainable_rate": "@larpniverse posted ~22 videos Nov 13-Dec 1, ~13 usable: about 0.7 usable/day. After the backlog (Dec 5) expect ~1 huss post/day unless Hunter names more creators."
+  "sustainable_rate": "@larpniverse posted ~22 videos Nov 13-Dec 1, ~13 usable: about 0.7 usable/day. After the backlog (Dec 5) expect ~1 huss post/day unless Hunter names more creators.",
+  "retired_drafts": {
+   "6b2c1ecb2f4e19e22100c463": "huss_spritefright_11, moved to draft 2026-12-24",
+   "6b2d705f7d6a8c0c228bc5cb": "huss_spritefright_12, moved to draft 2026-12-24"
+  }
  },
  "inventory_notes_2026_12_01": "Daily routine 2026-12-01 2:15 PM ET: story-film episodes still 0-3 views; huss/trend posts 54-166. Dec 3 TikTok filled to 5: 9 AM In This Town 1 (original), 12 PM + 7 PM larpniverse (already there), 4 PM huss_llamigos_1, 9 PM huss_cosmos_1; In This Town 2 on Dec 4 9 AM. Network to archive.org/blender.org still blocked.",
  "inventory_notes_2026_12_01_run": "Daily run 2026-12-01 7:44 PM ET (huss-only mode per Hunter 12-01). TikTok sent today: Sunshine Makers 3 (9 AM, pre-huss-only queue), larpniverse vampire (12 PM, 104 views), people disappeared (7 PM, 114 views in 40 min). Sunshine Makers 2-3 are missing from TikTok's video list in Windsor. Added the 4 larpniverse episodes scheduled at 12 PM Dec 1-4 (were only on PR #6 branch) and huss_schedule from PR #6. One new @larpniverse upload (7714357865871379726) skipped: sponsored ad. Queue full through Dec 5 7 PM; nothing new scheduled or rendered. YouTube still locked in Buffer.",
