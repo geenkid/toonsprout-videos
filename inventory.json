@@ -2520,10 +2520,11 @@
    },
    "category": "original",
    "youtube": {
-    "status": "scheduled",
+    "status": "published",
     "via": "windsor",
     "video_id": "bdoW4A2IzSU",
-    "due": "2026-12-24T12:00:00-05:00"
+    "due": "2026-12-24T12:00:00-05:00",
+    "link": "https://www.youtube.com/watch?v=bdoW4A2IzSU"
    }
   },
   {
