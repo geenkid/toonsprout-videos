@@ -195,6 +195,8 @@ export const ANIMS = {
   lie: t => ({ alz: .12, arz: .12 }),
   crouch: t => ({ y: -.2, llx: -.9, lrx: -.9, lean: .4, hx: -.25, alx: -.5, arx: -.5 }),
   touch: t => ({ arx: -1.6, arz: 0, alx: 0, hx: .05, lean: .08 }),
+  sidetouch: t => ({ arx: -.25, arz: 1.5, alx: .1, roll: -.06, hz: -.08 }),
+  sidepoke: t => ({ arx: -.25, arz: 1.5 + S(t * 16) * .12, alx: .1, roll: -.06 + S(t * 16) * .03, hz: -.08 }),
   tug: t => ({ alx: -2.9, arx: -2.9, alz: -.25, arz: -.25, roll: S(t * 18) * .07, y: Math.abs(S(t * 9)) * .05, hx: .1 }),
 };
 
@@ -274,6 +276,7 @@ export const CASTING = {
   wren: { skin: 0xd9f0e4, shirt: 0xf4f0ff, skirt: 0xb9a8ea, pants: 0x9a8bd0, shoes: 0x6b5aa8, hair: 0x7fd8e8, style: 'long', sprout: 'bloomtwig', lash: 1, scale: .93, brow: '#3f8fa0', eye: '#0d5a6b', blush: 'rgba(120,160,255,.35)' },
   baker: { skin: 0xc98a62, shirt: 0xffffff, apron: 0xffd9b0, pants: 0x555577, hair: 0x4a2c1a, style: 'bald', sprout: 'pepper', wide: 1.25, scale: 1.2 },
   mail: { skin: 0xffd2a8, shirt: 0x3f7fe0, sash: 0x7a4b2a, pants: 0x27406e, hair: 0xc9862c, style: 'flat', hairH: .14, sprout: 'dandelion', scale: 1.12 },
+  milkman: { skin: 0xf0b98e, shirt: 0xffffff, stripe: 0x7fd0ff, pants: 0xffffff, shoes: 0x2b5f9a, hair: 0x7fd0ff, style: 'flat', hairH: .14, sprout: 'tulip', sproutOpt: { c: 0xff5f7a }, scale: 1.12, brow: '#5a3a20' },
   grandma: { skin: 0xf2c6a4, shirt: 0x9bd46a, skirt: 0x5fa04a, pants: 0x6a5a5a, hair: 0xf2f2f2, style: 'puffs', sprout: 'mushroom', scale: .98, brow: '#bbb' },
   giant: { skin: 0xf6b184, shirt: 0x4fb4ff, pants: 0x2d5fa8, hair: 0x58b83e, style: 'mop', sprout: 'none', brow: '#2e6b1e', scale: 1, stripe: 0xffffff },
 };

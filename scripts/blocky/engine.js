@@ -93,7 +93,7 @@ function badge(ep, T, a) {
 }
 
 /* ---------- shots ---------- */
-let EP, TM, SHOTS, cur = null, props = [];
+let EP, TM, SHOTS, cur = null, props = [], hidden = [];
 const E = { lin: x => x, io: x => x * x * (3 - 2 * x), out: x => 1 - Math.pow(1 - x, 3), in: x => x * x * x, snap: x => 1 - Math.pow(1 - Math.min(1, x * 2.2), 4) };
 export const lerp = (a, b, k) => a + (b - a) * k;
 const V = new THREE.Vector3();
@@ -111,6 +111,7 @@ function begin(i) {
   const set = getSet(s.set); set.visible = true; const L = LIGHTS[s.light ?? 'day']; if (set.bunting) set.bunting.visible = !s.clear;
   scene.background = sky(L.sky); scene.fog = L.fog ? new THREE.Fog(...L.fog) : null; hemi.color.set(L.hemi[0]); hemi.groundColor.set(L.hemi[1]); hemi.intensity = L.hemi[2]; sun.color.set(L.sun[0]); sun.intensity = L.sun[1]; stars.visible = !!L.stars; point.intensity = 0;
   if (set.win) set.win.emissiveIntensity = L.win ?? 0; if (set.lampMat) set.lampMat.emissiveIntensity = L.lamp ?? .2;
+  hidden.forEach(m => { m.visible = true; }); hidden = (s.hide ?? []).map(k => set[k]); hidden.forEach(m => { m.visible = false; }); // e.g. hide: ['painting'] once it has fallen
   const big = s.set === 'giant', e = big ? 46 : s.wideShadow ? 20 : 11; Object.assign(sun.shadow.camera, { left: -e, right: e, top: e, bottom: -e, near: 1, far: big ? 260 : 60 }); sun.shadow.camera.updateProjectionMatrix();
   const c = cur = { i, s, set, t: 0, T0: f0 / FPS, dur: (f1 - f0) / FPS, A: {}, crowd: [], once: new Set(), shake: s.shake ?? 0, flash: 0, dark: 0, lines: 0, cam: null, S: set, light: point, burst, lerp, E, sun, hemi, THREE };
   c.add = o => { scene.add(o); props.push(o); return o; }; // props live for one shot only
@@ -149,7 +150,7 @@ function step(render) {
     if (c.flash > 0) { g2.fillStyle = `rgba(255,255,255,${Math.min(1, c.flash)})`; g2.fillRect(0, 0, W, H); }
     const tb = EP.badge ?? 1.7; if (T < tb) badge(EP, T, (tb - T) / .2);
     caption(T, s.capY ?? 1430);
-    const end = TM.dur + (EP.tail ?? .5), eb = end - 1.25; if (T > eb && EP.next) { const k = E.out(Math.min(1, (T - eb) / .25)); g2.save(); g2.translate(W / 2, 330 - (1 - k) * 260); g2.fillStyle = '#e8332f'; g2.strokeStyle = '#17101f'; g2.lineWidth = 14; g2.font = '74px "Lilita One"'; g2.font = `${Math.min(74, 74 * 720 / g2.measureText(EP.next).width)}px "Lilita One"`; g2.textAlign = 'center'; g2.textBaseline = 'middle'; const w = g2.measureText(EP.next).width / 2 + 60; g2.beginPath(); g2.roundRect(-w, -66, w * 2, 132, 66); g2.stroke(); g2.fill(); g2.fillStyle = '#fff'; g2.fillText(EP.next, 0, 5); g2.restore(); }
+    const end = TM.dur + (EP.tail ?? .5), eb = end - 1.25; if (T > eb && EP.next) { const k = E.out(Math.min(1, (T - eb) / .25)); g2.save(); g2.translate(W / 2, EP.nextY ? EP.nextY : 330 - (1 - k) * 260); if (EP.nextY) g2.scale(k, k); g2.fillStyle = '#e8332f'; g2.strokeStyle = '#17101f'; g2.lineWidth = 14; g2.font = '74px "Lilita One"'; g2.font = `${Math.min(74, 74 * 720 / g2.measureText(EP.next).width)}px "Lilita One"`; g2.textAlign = 'center'; g2.textBaseline = 'middle'; const w = g2.measureText(EP.next).width / 2 + 60; g2.beginPath(); g2.roundRect(-w, -66, w * 2, 132, 66); g2.stroke(); g2.fill(); g2.fillStyle = '#fff'; g2.fillText(EP.next, 0, 5); g2.restore(); }
   }
   c.flash = Math.max(0, c.flash - DT * 5); c.t += DT;
 }

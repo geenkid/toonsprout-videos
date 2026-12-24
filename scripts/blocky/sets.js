@@ -105,7 +105,7 @@ export const SETS = {
     for (let z = -16; z < 16; z += 2.4) box(g, 11, 2, 2.8, 0xb87358, 0, 8.6 + r(), z, .6); box(g, 14, 12, 2, 0xa9684e, 0, 4, -17, .4);
     g.children.forEach(m => { m.castShadow = false; }); // keep the walls from shading the actors
     // hanging roots, really the underside of the town
-    for (let i = 0; i < 46; i++) { const h = 1.2 + r() * 3.4, x = (r() - .5) * 9; const b = box(g, .16 + r() * .2, h, .16 + r() * .2, [0x6b4a2c, 0x7d5a36, 0x5a7a34][i % 3], x, 8 - h / 2, -14 + r() * 26, .07); b.rotation.z = (r() - .5) * .4; }
+    for (let i = 0; i < 46; i++) { const h = 1.2 + r() * 3.4, x0 = (r() - .5) * 9, z = -14 + r() * 26, x = z > -2 && Math.abs(x0) < 2.4 ? x0 + Math.sign(x0) * 2.4 : x0; const b = box(g, .16 + r() * .2, h, .16 + r() * .2, [0x6b4a2c, 0x7d5a36, 0x5a7a34][i % 3], x, 8 - h / 2, z, .07); b.rotation.z = (r() - .5) * .4; b.castShadow = false; }
     S.glow = new THREE.MeshLambertMaterial({ color: 0x8affc8, emissive: 0x3dffa0, emissiveIntensity: .9 });
     for (let i = 0; i < 30; i++) { const sx = i % 2 ? 1 : -1, x = sx * (3.1 + r() * 1.2), z = -14 + r() * 26, s = .5 + r() * .9; const m = G(); box(m, .14, .4, .14, 0xe8fff2, 0, .2, 0, .05); box(m, .5, .22, .5, S.glow, 0, .46, 0, .1); m.scale.setScalar(s); g.add(at(m, x, 0, z)); }
     for (let i = 0; i < 7; i++) { const l = box(g, .3, .4, .3, new THREE.MeshLambertMaterial({ color: 0xffe9a0, emissive: 0xffb52e, emissiveIntensity: 1 }), (r() - .5) * 6, 3.6 + r() * 2, -11 + i * 3.2, .1); (S.lan ??= []).push(l); }
@@ -128,9 +128,9 @@ export const SETS = {
     S.kid = new Actor({ ...CASTING.giant }); S.kid.root.scale.setScalar(1); S.kid.scale = 10; S.kid.root.scale.setScalar(10); g.add(S.kid.root);
     const town = miniTown(3); town.scale.setScalar(.034); town.position.set(0, .985, 0); S.kid.head.add(town); S.town = town;
     const fl = ground('#8fd06b', '#7cc25a', 400, 24); g.add(fl);
-    S.others = [];
+    S.others = []; S.friends = G(); g.add(S.friends); // other giants: hidden until the ep 8 reveal
     [[-34, -42, 11, 0x9a5d3a, 0xff6b6b, 0x3a2a55], [32, -50, 12, 0xffd2a8, 0x7bd35c, 0x8a3f1c], [-62, -84, 13, 0xf2b48c, 0xb77bff, 0x4a8f3a], [66, -92, 12, 0x7c4a2c, 0xffa63d, 0x2f7a3a], [2, -110, 14, 0xffc79c, 0xff8fc4, 0x57a83e]].forEach(([x, z, s, skin, shirt, hair], i) => {
-      const a = new Actor({ skin, shirt, hair, style: ['mop', 'puffs', 'long'][i % 3], pants: 0x35507a, sprout: 'none', phase: i * 1.3, expr: 'happy' }); a.scale = s; a.root.scale.setScalar(s); a.root.position.set(x, 0, z); a.root.rotation.y = -x * .008; const m = miniTown(i + 5); m.scale.setScalar(.034); m.position.y = .985; a.head.add(m); a.town = m; g.add(a.root); S.others.push(a);
+      const a = new Actor({ skin, shirt, hair, style: ['mop', 'puffs', 'long'][i % 3], pants: 0x35507a, sprout: 'none', phase: i * 1.3, expr: 'happy' }); a.scale = s; a.root.scale.setScalar(s); a.root.position.set(x, 0, z); a.root.rotation.y = -x * .008; const m = miniTown(i + 5); m.scale.setScalar(.034); m.position.y = .985; a.head.add(m); a.town = m; S.friends.add(a.root); S.others.push(a);
     });
     for (let i = 0; i < 16; i++) { const r = rng(i + 40); r(); g.add(at(cloud(3 + r() * 4), (r() - .5) * 170, 24 + r() * 26, -50 - r() * 90)); }
     for (let i = 0; i < 26; i++) { const r = rng(i + 90); r(); const x = (r() - .5) * 150; g.add(at(tree(1.6 + r()), x, 0, Math.abs(x) < 16 ? -24 - r() * 60 : -r() * 80)); }
