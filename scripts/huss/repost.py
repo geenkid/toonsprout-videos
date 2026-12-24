@@ -4,10 +4,20 @@ with the creator's permission): upscale to 1080x1920, add a short follow nudge e
 follow end card. No in-video credit (Hunter, 2026-11-30).
 The early nudge (2026-12-14): only 2-18% of viewers reach the end card, while average watch time is 15-45 s,
 so a 3.5 s "follow" banner at 7 s is seen by most viewers.
-usage: repost.py SOURCE.mp4 OUT.mp4"""
+--plain only scales to 1080x1920 and re-encodes: no banner, no end card, nothing added or cut. Use it for every creator
+whose permission record does not say editing is allowed.
+usage: repost.py SOURCE.mp4 OUT.mp4 [--plain]"""
 import subprocess, sys
 F = "/usr/share/fonts/opentype/inter/Inter-Black.otf"
 src, out = sys.argv[1:3]
+if "--plain" in sys.argv[3:]:
+    dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", src]))
+    rate = int(min(6_000_000, 90_000_000 * 8 / dur - 160_000))  # GitHub and Windsor refuse files over 100 MB
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", src, "-map", "0:v:0", "-map", "0:a:0",
+                    "-vf", "scale=1080:1920:force_original_aspect_ratio=decrease:flags=lanczos,pad=1080:1920:(ow-iw)/2:(oh-ih)/2,setsar=1",
+                    "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-maxrate", str(rate), "-bufsize", str(2 * rate), "-pix_fmt", "yuv420p",
+                    "-c:a", "aac", "-b:a", "160k", "-ar", "44100", "-movflags", "+faststart", out], check=True)
+    sys.exit()
 d = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", src]))
 E = 1.6
 end = f"enable='gte(t,{d:.3f})'"
