@@ -2517,6 +2517,13 @@
       "fetched_at": "2026-12-04T19:50:00-05:00"
      }
     }
+   },
+   "category": "original",
+   "youtube": {
+    "status": "scheduled",
+    "via": "windsor",
+    "video_id": "bdoW4A2IzSU",
+    "due": "2026-12-24T12:00:00-05:00"
    }
   },
   {
@@ -2574,6 +2581,10 @@
       "fetched_at": "2026-12-04T19:50:00-05:00"
      }
     }
+   },
+   "category": "original",
+   "youtube": {
+    "status": "rendered"
    }
   },
   {
