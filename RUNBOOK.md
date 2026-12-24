@@ -201,3 +201,7 @@ Hunter reported that @larpniverse also gave permission to use their "huss huss" 
 - Skip videos built on other people's IP or music (e.g. Tung Tung Tung, Fortnite pirate token, the "Golden Tree" song video, edgy ones such as "Chicago ahh town" and "hypergamy"). Don't repost the 91M-view party original (7707635922652630285); it's too widely seen.
 - Ready on media (not yet posted unless inventory says so): 7711816396260064525 (people disappeared), 7710222607064288542 (haunted farmhouse), 7709956179715230989 (Checkmate), 7710334846748429599 (Promises), 7707058457534369037 (Showers cost millions).
 - Watch reach: TikTok can limit reposted content as "unoriginal". If views stay low, add more ToonSprout value (hook card, commentary) or go back to the licensed-film recuts.
+
+## Sprout Town originals (since 2026-12-24)
+
+Hunter asked on 2026-12-24 for original animated stories beside authorized creator videos. **Sprout Town** is ToonSprout's own connected 8-episode blocky 3D series (inventory `series: "Sprout Town"`, `category: "original"`). Post in order, one at a time, with the caption from inventory and the cover at `thumbnail_offset_ms`. The world, fixed character looks, writing rules and build steps are in `scripts/blocky/README.md`.
