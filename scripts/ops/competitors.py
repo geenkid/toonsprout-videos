@@ -7,6 +7,7 @@ CREATORS.json is a list of {"handle", "platform", "profile_url"}. Everything wri
 profile on the day of the run. A profile that cannot be read is listed with its error and no numbers.
 """
 import argparse, concurrent.futures, datetime, json, re, statistics, subprocess, urllib.request
+import xml.etree.ElementTree as ET
 
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
       "Accept-Language": "en-US"}
@@ -25,16 +26,17 @@ def number(s):
 
 
 def measure_youtube(url, n):
-    """Read the channel's Shorts page: yt-dlp's fast listing has no view counts for Shorts. No post dates here."""
+    """Shorts come from the channel's public Shorts feed (exact views and dates, latest 15); subscribers from its page."""
     h = page(url)
+    cid = re.search(r'"(?:externalId|channelId)":"UC([\w-]{22})"', h)
+    if not cid:
+        raise RuntimeError("no channel id on the page")
+    root = ET.fromstring(page(f"https://www.youtube.com/feeds/videos.xml?playlist_id=UUSH{cid.group(1)}"))
+    ns = {"a": "http://www.w3.org/2005/Atom", "m": "http://search.yahoo.com/mrss/", "y": "http://www.youtube.com/xml/schemas/2015"}
+    es = [{"url": f"https://www.youtube.com/shorts/{e.findtext('y:videoId', None, ns)}", "title": e.findtext("a:title", None, ns),
+           "timestamp": datetime.datetime.fromisoformat(e.findtext("a:published", None, ns)).timestamp(),
+           "view_count": int(e.find(".//m:statistics", ns).get("views"))} for e in root.findall("a:entry", ns)][:n]
     subs = re.search(r"([\d.,]+(?:[KMB]| (?:thousand|million|billion))?) subscribers", h)
-    es = []
-    for vid, label in re.findall(r'"entityId":"shorts-shelf-item-([\w-]{11})","accessibilityText":"((?:[^"\\]|\\.)*)"', h)[:n]:
-        label = json.loads(f'"{label}"')
-        m = re.search(r"^(.*), ([\d.,]+(?: (?:thousand|million|billion))?) views", label)
-        if m:
-            es.append({"url": f"https://www.youtube.com/shorts/{vid}", "title": m.group(1),
-                       "view_count": number(m.group(2))})
     return {"entries": es, "channel_follower_count": number(subs.group(1)) if subs else None}
 
 
@@ -71,10 +73,11 @@ def measure(c, ytdlp, n):
     out.update(followers=d.get("channel_follower_count"), videos_read=len(es),
                median_recent_views=statistics.median([e["view_count"] for e in es]) if es else None,
                median_duration_s=statistics.median([e["duration"] for e in es if e.get("duration")] or [0]) or None)
+    if c["platform"] == "tiktok":
+        stamps = stamps[3:]  # up to 3 pinned videos sit at the top of a profile and can be months old
     if len(stamps) > 1:
-        # Pinned videos can be months old, so use the gap between consecutive posts, not the full span.
-        gap = statistics.median([b - a for a, b in zip(stamps, stamps[1:])])
-        out["posts_per_week"] = round(7 * 86400 / gap, 1) if gap else None
+        span = stamps[-1] - stamps[0]
+        out["posts_per_week"] = round((len(stamps) - 1) * 7 * 86400 / span, 1) if span else None
         out["last_post"] = datetime.datetime.fromtimestamp(stamps[-1], datetime.timezone.utc).date().isoformat()
     if top:
         out["top_recent"] = {"url": top.get("url") or top.get("webpage_url"), "views": top["view_count"], "title": (top.get("title") or "")[:120]}
