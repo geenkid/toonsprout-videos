@@ -4067,6 +4067,344 @@
    "youtube": {
     "status": "rendered"
    }
+  },
+  {
+   "series": "In This Town (@thefave_gif animation)",
+   "category": "creator",
+   "license": "Animation and voice by @thefave_gif, used with the creator's permission (TikTok; confirmed by Hunter 2026-12-24)",
+   "evidence": "records/permissions.json",
+   "credit": "animation & voice: @thefave_gif (used with permission)",
+   "review": "creator's own story and original sound; no other people's songs, characters, brands or promo seen or heard (transcript + contact sheet checked 2026-12-24)",
+   "youtube": {
+    "status": "skip (creator's permission does not mention YouTube)"
+   },
+   "id": "thefave_gif-7722524421730176295",
+   "title": "The giant eye in the ground",
+   "source": "https://www.tiktok.com/@thefave_gif/video/7722524421730176295",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/huss/thefave_gif/7722524421730176295_nc.mp4",
+   "duration_s": 93.0,
+   "thumbnail_offset_ms": 1000,
+   "render": "repost.py --plain (scaled only, nothing added), 2026-12-24",
+   "caption": "In this town, there's a giant eye in the ground, and 4,000 people have held it shut for 300 years 👁️ Would you let go? 👇 #inthistown #roblox #robloxstory #animation #storytime\n🎬🔊 animation & voice: @thefave_gif (used with permission)",
+   "tiktok": {
+    "status": "published",
+    "buffer_post_id": "6b2da59417c09749fe283b64",
+    "due": "2026-12-24T18:07:00-05:00",
+    "sent_at": "2026-12-24T23:08:42Z",
+    "url": "https://www.tiktok.com/@toonsprout0/video/7723010864818834701"
+   }
+  },
+  {
+   "series": "In This Town (@zanetv1 animation)",
+   "category": "creator",
+   "license": "Animation and voice by @zanetv1, used with the creator's permission (TikTok; confirmed by Hunter 2026-12-24)",
+   "evidence": "records/permissions.json",
+   "credit": "animation & voice: @zanetv1 (used with permission)",
+   "review": "creator's own story and original sound; no other people's songs, characters, brands or promo seen or heard (transcript + contact sheet checked 2026-12-24)",
+   "youtube": {
+    "status": "skip (creator's permission does not mention YouTube)"
+   },
+   "id": "zanetv1-7721024233219853590",
+   "title": "The giant hand is closing",
+   "source": "https://www.tiktok.com/@zanetv1/video/7721024233219853590",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/huss/zanetv1/7721024233219853590_nc.mp4",
+   "duration_s": 172.4,
+   "thumbnail_offset_ms": 3000,
+   "render": "repost.py --plain (scaled only, nothing added), 2026-12-24",
+   "caption": "In this town, a giant hand closes one more finger at a time ✋ Would you run or stay? 👇 #inthistown #roblox #robloxstory #animation #storytime\n🎬🔊 animation & voice: @zanetv1 (used with permission)",
+   "tiktok": {
+    "status": "scheduled",
+    "buffer_post_id": "6b2da7a6a2e993389513eaf9",
+    "due": "2026-12-27T19:00:00-05:00"
+   }
+  },
+  {
+   "series": "In This Town (@toby.rblxx animation)",
+   "category": "creator",
+   "license": "Animation and voice by @toby.rblxx, used with the creator's permission (TikTok; confirmed by Hunter 2026-12-24)",
+   "evidence": "records/permissions.json",
+   "credit": "animation & voice: @toby.rblxx (used with permission)",
+   "review": "creator's own story and original sound; no other people's songs, characters, brands or promo seen or heard (transcript + contact sheet checked 2026-12-24)",
+   "youtube": {
+    "status": "skip (creator's permission does not mention YouTube)"
+   },
+   "id": "toby.rblxx-7722221103288028430",
+   "title": "Your future kid visits for one day",
+   "source": "https://www.tiktok.com/@toby.rblxx/video/7722221103288028430",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/huss/toby.rblxx/7722221103288028430_nc.mp4",
+   "duration_s": 78.6,
+   "thumbnail_offset_ms": 1000,
+   "render": "repost.py --plain (scaled only, nothing added), 2026-12-24",
+   "caption": "In this town, your future kid gets to visit you for one day 🥲 What would you ask them? 👇 #inthistown #roblox #robloxstory #animation #storytime\n🎬🔊 animation & voice: @toby.rblxx (used with permission)",
+   "tiktok": {
+    "status": "scheduled",
+    "buffer_post_id": "6b2da7a79b795f9a8dd0ac8d",
+    "due": "2026-12-29T19:00:00-05:00"
+   }
+  },
+  {
+   "series": "In This Town (@storiesbymarcus animation)",
+   "category": "creator",
+   "license": "Animation and voice by @storiesbymarcus, used with the creator's permission (TikTok; confirmed by Hunter 2026-12-24)",
+   "evidence": "records/permissions.json",
+   "credit": "animation & voice: @storiesbymarcus (used with permission)",
+   "review": "creator's own story and original sound; no other people's songs, characters, brands or promo seen or heard (transcript + contact sheet checked 2026-12-24)",
+   "youtube": {
+    "status": "skip (creator's permission does not mention YouTube)"
+   },
+   "id": "storiesbymarcus-7716352973869157665",
+   "title": "Everyone is born with a beast",
+   "source": "https://www.tiktok.com/@storiesbymarcus/video/7716352973869157665",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/huss/storiesbymarcus/7716352973869157665_nc.mp4",
+   "duration_s": 104.6,
+   "thumbnail_offset_ms": 300,
+   "render": "repost.py --plain (scaled only, nothing added), 2026-12-24",
+   "caption": "In this world, everyone is born with a beast hidden in an egg 🥚 What do you think is inside yours? 👇 #inthistown #roblox #robloxstory #animation #storytime\n🎬🔊 animation & voice: @storiesbymarcus (used with permission)",
+   "tiktok": {
+    "status": "scheduled",
+    "buffer_post_id": "6b2da7a39b795f9a8dd0aad6",
+    "due": "2026-12-25T19:00:00-05:00"
+   }
+  },
+  {
+   "series": "In This Town (@jexario animation)",
+   "category": "creator",
+   "license": "Animation and voice by @jexario, used with the creator's permission (TikTok; confirmed by Hunter 2026-12-24)",
+   "evidence": "records/permissions.json",
+   "credit": "animation & voice: @jexario (used with permission)",
+   "review": "creator's own story and original sound; the narrator says 'golden Lamborghini' once, the car shown is generic with no logo; no songs, characters or promo in the video (transcript + 40-frame sheet checked 2026-12-24)",
+   "youtube": {
+    "status": "skip (creator's permission does not mention YouTube)"
+   },
+   "id": "jexario-7715493566721854759",
+   "title": "The upside-down town shows tomorrow",
+   "source": "https://www.tiktok.com/@jexario/video/7715493566721854759",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/huss/jexario/7715493566721854759_nc.mp4",
+   "duration_s": 129.4,
+   "thumbnail_offset_ms": 3000,
+   "render": "repost.py --plain (scaled only, nothing added), 2026-12-24",
+   "caption": "In this town, there's another town upside down above us, and it shows us tomorrow 🙃 Would you look up? 👇 #inthistown #roblox #robloxstory #animation #storytime\n🎬🔊 animation & voice: @jexario (used with permission)",
+   "tiktok": {
+    "status": "scheduled",
+    "buffer_post_id": "6b2da7a57d6a8c0c229efa52",
+    "due": "2026-12-26T19:00:00-05:00"
+   }
+  },
+  {
+   "series": "In This Town (@joeys.town animation)",
+   "category": "creator",
+   "license": "Animation and voice by @joeys.town, used with the creator's permission (TikTok; confirmed by Hunter 2026-12-24)",
+   "evidence": "records/permissions.json",
+   "credit": "animation & voice: @joeys.town (used with permission)",
+   "review": "creator's own story and original sound; no other people's songs, characters, brands or promo seen or heard (transcript + contact sheet checked 2026-12-24)",
+   "youtube": {
+    "status": "skip (creator's permission does not mention YouTube)"
+   },
+   "id": "joeys.town-7722561241864031518",
+   "title": "The monster learns one new thing every night",
+   "source": "https://www.tiktok.com/@joeys.town/video/7722561241864031518",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/huss/joeys.town/7722561241864031518_nc.mp4",
+   "duration_s": 100.2,
+   "thumbnail_offset_ms": 300,
+   "render": "repost.py --plain (scaled only, nothing added), 2026-12-24",
+   "caption": "In this town, the monster learns one new thing every night... and last night it learned to open doors 🚪 Would you open yours? 👇 #inthistown #roblox #robloxstory #animation #storytime\n🎬🔊 animation & voice: @joeys.town (used with permission)",
+   "tiktok": {
+    "status": "scheduled",
+    "buffer_post_id": "6b2da7a817c09749fe28fa3d",
+    "due": "2026-12-31T19:00:00-05:00"
+   }
+  },
+  {
+   "series": "In This Town (@oddblockville animation)",
+   "category": "creator",
+   "license": "Animation and voice by @oddblockville, used with the creator's permission (TikTok; confirmed by Hunter 2026-12-24)",
+   "evidence": "records/permissions.json",
+   "credit": "animation & voice: @oddblockville (used with permission)",
+   "review": "creator's own story and original sound; no other people's songs, characters, brands or promo seen or heard (transcript + contact sheet checked 2026-12-24)",
+   "youtube": {
+    "status": "skip (creator's permission does not mention YouTube)"
+   },
+   "id": "oddblockville-7718438414827261198",
+   "title": "The town freezes for one minute",
+   "source": "https://www.tiktok.com/@oddblockville/video/7718438414827261198",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/huss/oddblockville/7718438414827261198_nc.mp4",
+   "duration_s": 87.5,
+   "thumbnail_offset_ms": 1000,
+   "render": "repost.py --plain (scaled only, nothing added), 2026-12-24",
+   "caption": "In this town, everybody freezes for one minute at midnight. Last night, one kid didn't ⏰ Would you go outside? 👇 #inthistown #roblox #robloxstory #animation #storytime\n🎬🔊 animation & voice: @oddblockville (used with permission)",
+   "tiktok": {
+    "status": "scheduled",
+    "buffer_post_id": "6b2da7a961e424a9f8c4adff",
+    "due": "2026-12-30T21:00:00-05:00"
+   }
+  },
+  {
+   "series": "In This Town (@leostoryvault animation)",
+   "category": "creator",
+   "license": "Animation and voice by @leostoryvault, used with the creator's permission (TikTok; confirmed by Hunter 2026-12-24)",
+   "evidence": "records/permissions.json",
+   "credit": "animation & voice: @leostoryvault (used with permission)",
+   "review": "creator's own story and original sound; no other people's songs, characters, brands or promo seen or heard (transcript + contact sheet checked 2026-12-24)",
+   "youtube": {
+    "status": "skip (creator's permission does not mention YouTube)"
+   },
+   "id": "leostoryvault-7722318636303633678",
+   "title": "Your door color decides your power",
+   "source": "https://www.tiktok.com/@leostoryvault/video/7722318636303633678",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/huss/leostoryvault/7722318636303633678_nc.mp4",
+   "duration_s": 147.9,
+   "thumbnail_offset_ms": 1000,
+   "render": "repost.py --plain (scaled only, nothing added), 2026-12-24",
+   "caption": "In this town, the color of your door decides your power 🚪 What color is yours? 👇 #inthistown #roblox #robloxstory #animation #storytime\n🎬🔊 animation & voice: @leostoryvault (used with permission)",
+   "tiktok": {
+    "status": "scheduled",
+    "buffer_post_id": "6b2da86ea2e9933895143612",
+    "due": "2026-12-29T21:00:00-05:00"
+   }
+  },
+  {
+   "series": "In This Town (@oddbloxx1 animation)",
+   "category": "creator",
+   "license": "Animation and voice by @oddbloxx1, used with the creator's permission (TikTok; confirmed by Hunter 2026-12-24)",
+   "evidence": "records/permissions.json",
+   "credit": "animation & voice: @oddbloxx1 (used with permission)",
+   "review": "creator's own story and original sound; no other people's songs, characters, brands or promo seen or heard (transcript + contact sheet checked 2026-12-24)",
+   "youtube": {
+    "status": "skip (creator's permission does not mention YouTube)"
+   },
+   "id": "oddbloxx1-7713009622298201375",
+   "title": "Your eye color decides your power",
+   "source": "https://www.tiktok.com/@oddbloxx1/video/7713009622298201375",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/huss/oddbloxx1/7713009622298201375_nc.mp4",
+   "duration_s": 116.9,
+   "thumbnail_offset_ms": 1000,
+   "render": "repost.py --plain (scaled only, nothing added), 2026-12-24",
+   "caption": "In this town, your eye color decides your power 👀 What color are yours? 👇 #inthistown #roblox #robloxstory #animation #storytime\n🎬🔊 animation & voice: @oddbloxx1 (used with permission)",
+   "tiktok": {
+    "status": "scheduled",
+    "buffer_post_id": "6b2da86c17c09749fe293bf1",
+    "due": "2026-12-26T21:00:00-05:00"
+   }
+  },
+  {
+   "series": "In This Town (@storytime_3d animation)",
+   "category": "creator",
+   "license": "Animation and voice by @storytime_3d, used with the creator's permission (TikTok; confirmed by Hunter 2026-12-24)",
+   "evidence": "records/permissions.json",
+   "credit": "animation & voice: @storytime_3d (used with permission)",
+   "review": "creator's own story and original sound; no other people's songs, characters, brands or promo seen or heard (transcript + contact sheet checked 2026-12-24)",
+   "youtube": {
+    "status": "skip (creator's permission does not mention YouTube)"
+   },
+   "id": "storytime_3d-7719945452983995661",
+   "title": "We live in a giant's bathroom sink",
+   "source": "https://www.tiktok.com/@storytime_3d/video/7719945452983995661",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/huss/storytime_3d/7719945452983995661_nc.mp4",
+   "duration_s": 70.0,
+   "thumbnail_offset_ms": 1000,
+   "render": "repost.py --plain (scaled only, nothing added), 2026-12-24",
+   "caption": "In this town, we all live in a giant's bathroom sink 🚰 Would you move in? 👇 #inthistown #roblox #robloxstory #animation #storytime\n🎬🔊 animation & voice: @storytime_3d (used with permission)",
+   "tiktok": {
+    "status": "scheduled",
+    "buffer_post_id": "6b2da86da2e993389514360e",
+    "due": "2026-12-28T21:00:00-05:00"
+   }
+  },
+  {
+   "series": "In This Town (@storytowntales animation)",
+   "category": "creator",
+   "license": "Animation and voice by @storytowntales, used with the creator's permission (TikTok; confirmed by Hunter 2026-12-24)",
+   "evidence": "records/permissions.json",
+   "credit": "animation & voice: @storytowntales (used with permission)",
+   "review": "creator's own story and original sound; no other people's songs, characters, brands or promo seen or heard (transcript + contact sheet checked 2026-12-24)",
+   "youtube": {
+    "status": "skip (creator's permission does not mention YouTube)"
+   },
+   "id": "storytowntales-7717786358814706965",
+   "title": "$10,000 a day to guard an empty gym",
+   "source": "https://www.tiktok.com/@storytowntales/video/7717786358814706965",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/huss/storytowntales/7717786358814706965_nc.mp4",
+   "duration_s": 77.7,
+   "thumbnail_offset_ms": 1000,
+   "render": "repost.py --plain (scaled only, nothing added), 2026-12-24",
+   "caption": "In this town, a millionaire pays $10,000 a day to keep an empty gym empty 🏋️ Would you take the job? 👇 #inthistown #roblox #robloxstory #animation #storytime\n🎬🔊 animation & voice: @storytowntales (used with permission)",
+   "tiktok": {
+    "status": "scheduled",
+    "buffer_post_id": "6b2da9fd61e424a9f8c55da6",
+    "due": "2026-12-25T21:00:00-05:00"
+   }
+  },
+  {
+   "series": "In This Town (@elii.rbl animation)",
+   "category": "creator",
+   "license": "Animation and voice by @elii.rbl, used with the creator's permission (TikTok; confirmed by Hunter 2026-12-24)",
+   "evidence": "records/permissions.json",
+   "credit": "animation & voice: @elii.rbl (used with permission)",
+   "review": "creator's own story and original sound; no other people's songs, characters, brands or promo seen or heard (transcript + contact sheet checked 2026-12-24)",
+   "youtube": {
+    "status": "skip (creator's permission does not mention YouTube)"
+   },
+   "id": "elii.rbl-7713777056558927118",
+   "title": "Everyone says the opposite of what they feel",
+   "source": "https://www.tiktok.com/@elii.rbl/video/7713777056558927118",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/huss/elii.rbl/7713777056558927118_nc.mp4",
+   "duration_s": 124.8,
+   "thumbnail_offset_ms": 3000,
+   "render": "repost.py --plain (scaled only, nothing added), 2026-12-24",
+   "caption": "In this town, everyone is mean to the people they like 😳 So what about the bully? 👇 #inthistown #roblox #robloxstory #animation #storytime\n🎬🔊 animation & voice: @elii.rbl (used with permission)",
+   "tiktok": {
+    "status": "scheduled",
+    "buffer_post_id": "6b2daa91a2e993389514f749",
+    "due": "2026-12-30T19:00:00-05:00"
+   }
+  },
+  {
+   "series": "In This Town (@in.this.world.stories animation)",
+   "category": "creator",
+   "license": "Animation and voice by @in.this.world.stories, used with the creator's permission (TikTok; confirmed by Hunter 2026-12-24)",
+   "evidence": "records/permissions.json",
+   "credit": "animation & voice: @in.this.world.stories (used with permission)",
+   "review": "creator's own story and original sound; no other people's songs, characters, brands or promo seen or heard (transcript + contact sheet checked 2026-12-24)",
+   "youtube": {
+    "status": "skip (creator's permission does not mention YouTube)"
+   },
+   "id": "in.this.world.stories-7719241970362666279",
+   "title": "The silly well",
+   "source": "https://www.tiktok.com/@in.this.world.stories/video/7719241970362666279",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/huss/in.this.world.stories/7719241970362666279_nc.mp4",
+   "duration_s": 110.7,
+   "thumbnail_offset_ms": 1000,
+   "render": "repost.py --plain (scaled only, nothing added), 2026-12-24",
+   "caption": "In this town, one sip from the silly well makes you silly for life 🤪 Would you drink it? 👇 #inthistown #roblox #robloxstory #animation #storytime\n🎬🔊 animation & voice: @in.this.world.stories (used with permission)",
+   "tiktok": {
+    "status": "scheduled",
+    "buffer_post_id": "6b2daa9217c09749fe29f746",
+    "due": "2026-12-27T21:00:00-05:00"
+   }
+  },
+  {
+   "series": "In This Town (@capiostories animation)",
+   "category": "creator",
+   "license": "Animation and voice by @capiostories, used with the creator's permission (TikTok; confirmed by Hunter 2026-12-24)",
+   "evidence": "records/permissions.json",
+   "credit": "animation & voice: @capiostories (used with permission)",
+   "review": "creator's own story and original sound; no other people's songs, characters, brands or promo seen or heard (transcript + contact sheet checked 2026-12-24)",
+   "youtube": {
+    "status": "skip (creator's permission does not mention YouTube)"
+   },
+   "id": "capiostories-7719006774912666894",
+   "title": "The doll maker",
+   "source": "https://www.tiktok.com/@capiostories/video/7719006774912666894",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/huss/capiostories/7719006774912666894_nc.mp4",
+   "duration_s": 171.8,
+   "thumbnail_offset_ms": 1000,
+   "render": "repost.py --plain (scaled only, nothing added), 2026-12-24",
+   "caption": "In this town, nobody ever gets hurt, and the doll maker knows why 🪆 Did you see it coming? 👇 #inthistown #roblox #robloxstory #animation #storytime\n🎬🔊 animation & voice: @capiostories (used with permission)",
+   "tiktok": {
+    "status": "scheduled",
+    "buffer_post_id": "6b2daa90855b53063118cec3",
+    "due": "2026-12-28T19:00:00-05:00"
+   }
   }
  ],
  "test_posts": [
@@ -5070,7 +5408,7 @@
  "huss_schedule": {
   "status": "Replaced 2026-12-24 by RUNBOOK \"STOP\" and \"Content mix\"",
   "rule": "Only ToonSprout originals and approved creators' story videos. Band edits and film clips are retired. See RUNBOOK.",
-  "scheduled_through": "larpniverse 7722470709070466317 Dec 24 7 PM ET. 7 PM and 9 PM open from Dec 25.",
+  "scheduled_through": "Approved creators at 7 PM and 9 PM ET, Dec 25-31, one creator each. Open: 9 PM Dec 31, then 7 PM and 9 PM from Jan 1.",
   "larpniverse_reviewed": {
    "used": [
     "7711316653946047757",
@@ -5124,6 +5462,207 @@
   "retired_drafts": {
    "6b2c1ecb2f4e19e22100c463": "huss_spritefright_11, moved to draft 2026-12-24",
    "6b2d705f7d6a8c0c228bc5cb": "huss_spritefright_12, moved to draft 2026-12-24"
+  },
+  "creators_reviewed": {
+   "thefave_gif": {
+    "used": [
+     "7722524421730176295"
+    ],
+    "skipped": {}
+   },
+   "zanetv1": {
+    "used": [
+     "7721024233219853590"
+    ],
+    "skipped": {}
+   },
+   "toby.rblxx": {
+    "used": [
+     "7722221103288028430"
+    ],
+    "skipped": {}
+   },
+   "storiesbymarcus": {
+    "used": [
+     "7716352973869157665"
+    ],
+    "skipped": {}
+   },
+   "inthistownall": {
+    "used": [],
+    "skipped": {
+     "7715589983108648223": "visible Adidas logo on a main character's tracksuit"
+    }
+   },
+   "jexario": {
+    "used": [
+     "7715493566721854759"
+    ],
+    "skipped": {}
+   },
+   "joeys.town": {
+    "used": [
+     "7722561241864031518"
+    ],
+    "skipped": {}
+   },
+   "leostoryvault": {
+    "used": [
+     "7722318636303633678"
+    ],
+    "skipped": {}
+   },
+   "oddblockville": {
+    "used": [
+     "7718438414827261198"
+    ],
+    "skipped": {}
+   },
+   "oddbloxx1": {
+    "used": [
+     "7713009622298201375"
+    ],
+    "skipped": {}
+   },
+   "storytime_3d": {
+    "used": [
+     "7719945452983995661"
+    ],
+    "skipped": {}
+   },
+   "storytowntales": {
+    "used": [
+     "7717786358814706965"
+    ],
+    "skipped": {}
+   },
+   "capiostories": {
+    "used": [
+     "7719006774912666894"
+    ],
+    "skipped": {}
+   },
+   "elii.rbl": {
+    "used": [
+     "7713777056558927118"
+    ],
+    "skipped": {}
+   },
+   "in.this.world.stories": {
+    "used": [
+     "7719241970362666279"
+    ],
+    "skipped": {}
+   },
+   "biplexic": {
+    "used": [],
+    "skipped": {
+     "7722250948910779662": "profanity"
+    }
+   },
+   "quieck5": {
+    "used": [],
+    "skipped": {
+     "7721782834599546130": "tagged #angelengine, someone else's horror characters"
+    }
+   },
+   "synelite1": {
+    "used": [],
+    "skipped": {
+     "7719422262838840615": "Satoru Gojo reference (others' IP)"
+    }
+   },
+   "noobertrants": {
+    "used": [],
+    "skipped": {
+     "7714721849040588046": "Goku / Naruto / JJK references (others' IP)"
+    }
+   },
+   "zaylento.yt": {
+    "used": [],
+    "skipped": {
+     "7722306542468566305": "ad for a paid tutorial inside the video"
+    }
+   },
+   "talesbyyoshi": {
+    "used": [],
+    "skipped": {
+     "7715273326184107294": "built on a dance song"
+    }
+   },
+   "ledblocks": {
+    "used": [],
+    "skipped": {
+     "7719298368018713869": "built on a dance song"
+    }
+   },
+   "neyroblox23": {
+    "used": [],
+    "skipped": {
+     "7712482559254400286": "18.4M views, too widely seen; uses the @larpniverse blue-hoodie character"
+    }
+   },
+   "jaylore999": {
+    "used": [],
+    "skipped": {
+     "7721194962729143565": "sword fight with blood"
+    }
+   },
+   "roculstudios": {
+    "used": [],
+    "skipped": {},
+    "note": "captions credit other creators, so those videos are not this creator's to clear; use only one that is clearly their own (checked 2026-12-24)"
+   },
+   "nitestrs": {
+    "used": [],
+    "skipped": {},
+    "note": "no 30-180 s video in the last 30 days (checked 2026-12-24)"
+   },
+   "tinychaos_studio": {
+    "used": [],
+    "skipped": {},
+    "note": "no 30-180 s video in the last 30 days (checked 2026-12-24)"
+   },
+   "blocktown.animation": {
+    "used": [],
+    "skipped": {},
+    "note": "recent videos are German ads for a video tool (checked 2026-12-24)"
+   },
+   "u_ujuneyour": {
+    "used": [],
+    "skipped": {},
+    "note": "recent videos use Undertale music (checked 2026-12-24)"
+   },
+   "plot.universe1": {
+    "used": [],
+    "skipped": {},
+    "note": "some videos use a Zelda sound (checked 2026-12-24)"
+   },
+   "rulebloxx": {
+    "used": [],
+    "skipped": {},
+    "note": "some videos use Xoetsy's 'In this town (Spedup)' sound (checked 2026-12-24)"
+   },
+   "officialorionx": {
+    "used": [],
+    "skipped": {},
+    "note": "some videos use Xoetsy's 'In this town (Spedup)' sound (checked 2026-12-24)"
+   },
+   "grunklyxd": {
+    "used": [],
+    "skipped": {},
+    "note": "some edgy titles, check each (checked 2026-12-24)"
+   },
+   "drunklyxd": {
+    "used": [],
+    "skipped": {},
+    "note": "some tag a real person, check each (checked 2026-12-24)"
+   },
+   "gavin.facts": {
+    "used": [],
+    "skipped": {},
+    "note": "mostly not this story style (checked 2026-12-24)"
+   }
   }
  },
  "inventory_notes_2026_12_01": "Daily routine 2026-12-01 2:15 PM ET: story-film episodes still 0-3 views; huss/trend posts 54-166. Dec 3 TikTok filled to 5: 9 AM In This Town 1 (original), 12 PM + 7 PM larpniverse (already there), 4 PM huss_llamigos_1, 9 PM huss_cosmos_1; In This Town 2 on Dec 4 9 AM. Network to archive.org/blender.org still blocked.",
