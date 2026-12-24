@@ -33,7 +33,8 @@ def rects_in_mask(mask):
     return out
 
 
-def v_rects_mask(mask=LSHAPE, name="mg_lgrid_rectangles", c=230, trap=None, STEP=0.5):
+def v_rects_mask(mask=LSHAPE, name="mg_lgrid_rectangles", c=230, trap=None, STEP=0.5,
+                 note="The missing corner breaks the formula"):
     R, C = len(mask), len(mask[0]); S_w, S_h = C * c, R * c
     G0 = ((W - S_w) // 2, 560 + (760 - S_h) // 2)
     rects = rects_in_mask(mask); total = len(rects)
@@ -74,7 +75,7 @@ def v_rects_mask(mask=LSHAPE, name="mg_lgrid_rectangles", c=230, trap=None, STEP
         s = 1 + 0.15 * max(0, 1 - lt * 3)
         text(img, f"= {total}", 1380, int(130 * s), fill=YEL)
         text(img, "RECTANGLES", 1530, 80, fill=YEL)
-        text(img, "The missing corner breaks the formula", 280, 58)
+        text(img, note, 280, 58)
         if lt > 1.5: text(img, f"Got {total}? Follow for a harder one", 1680, 50, weight="ExtraBold")
     Rv = 15; rt = total * STEP
     sc = [(0, 2.5, hook), (2.5, 12.5, think), (12.5, Rv, sus), (Rv, Rv + rt, rev), (Rv + rt, Rv + rt + 6, final)]
