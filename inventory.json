@@ -3858,6 +3858,198 @@
     "buffer_post_id": "6b2c6beea67e7d5caa5f8201",
     "due": "2026-12-24T19:00:00-05:00"
    }
+  },
+  {
+   "id": "sprouttown-1",
+   "series": "Sprout Town",
+   "part": 1,
+   "total": 8,
+   "title": "The Dead Twig",
+   "hook": "In this town, a plant grows out of your head when you turn ten.",
+   "caption": "Everybody got a power. I got a dead twig 🌱 What would grow on YOUR head? (Sprout Town, ep 1)\n#inthistown #animation #storytime #3danimation",
+   "youtube_title": "In this town, a plant grows out of your head when you turn ten",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/sprouttown/sprout_ep1.mp4",
+   "cover_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/sprouttown/sprout_ep1_cover.jpg",
+   "thumbnail_offset_ms": 900,
+   "duration_s": 39.2,
+   "license": "Original ToonSprout work",
+   "evidence": "Made with scripts/blocky (original characters, script, 3D animation, synthesized music and effects; stock Kokoro-82M voices, Apache 2.0)",
+   "category": "original",
+   "render": "scripts/blocky/episodes/ep1.js",
+   "tiktok": {
+    "status": "rendered"
+   },
+   "youtube": {
+    "status": "rendered"
+   }
+  },
+  {
+   "id": "sprouttown-2",
+   "series": "Sprout Town",
+   "part": 2,
+   "total": 8,
+   "title": "The Power Thief",
+   "hook": "In this town, you can steal any power with one touch. But only if you're me.",
+   "caption": "One touch and your power is mine... for 60 seconds 👀 Whose power would you take? (Sprout Town, ep 2)\n#inthistown #animation #superpowers #storytime",
+   "youtube_title": "In this town, you can steal any power with one touch",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/sprouttown/sprout_ep2.mp4",
+   "cover_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/sprouttown/sprout_ep2_cover.jpg",
+   "thumbnail_offset_ms": 900,
+   "duration_s": 36.7,
+   "license": "Original ToonSprout work",
+   "evidence": "Made with scripts/blocky (original characters, script, 3D animation, synthesized music and effects; stock Kokoro-82M voices, Apache 2.0)",
+   "category": "original",
+   "render": "scripts/blocky/episodes/ep2.js",
+   "tiktok": {
+    "status": "rendered"
+   },
+   "youtube": {
+    "status": "rendered"
+   }
+  },
+  {
+   "id": "sprouttown-3",
+   "series": "Sprout Town",
+   "part": 3,
+   "total": 8,
+   "title": "The 9 O'Clock Bell",
+   "hook": "In this town, nobody remembers what happens after nine o'clock.",
+   "caption": "I tied myself to my bed to find out where everybody goes at 9 😨 Would you follow them? (Sprout Town, ep 3)\n#inthistown #animation #scarystory #storytime",
+   "youtube_title": "In this town, nobody remembers what happens after nine o'clock",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/sprouttown/sprout_ep3.mp4",
+   "cover_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/sprouttown/sprout_ep3_cover.jpg",
+   "thumbnail_offset_ms": 900,
+   "duration_s": 36.6,
+   "license": "Original ToonSprout work",
+   "evidence": "Made with scripts/blocky (original characters, script, 3D animation, synthesized music and effects; stock Kokoro-82M voices, Apache 2.0)",
+   "category": "original",
+   "render": "scripts/blocky/episodes/ep3.js",
+   "tiktok": {
+    "status": "rendered"
+   },
+   "youtube": {
+    "status": "rendered"
+   }
+  },
+  {
+   "id": "sprouttown-4",
+   "series": "Sprout Town",
+   "part": 4,
+   "total": 8,
+   "title": "The Fake Flower",
+   "hook": "In this town, the bigger your flower, the stronger your power.",
+   "caption": "Nobody has ever seen the mayor use her power. So I touched it 🌼 Did you see that coming? (Sprout Town, ep 4)\n#inthistown #animation #plottwist #storytime",
+   "youtube_title": "In this town, the bigger your flower, the stronger your power",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/sprouttown/sprout_ep4.mp4",
+   "cover_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/sprouttown/sprout_ep4_cover.jpg",
+   "thumbnail_offset_ms": 900,
+   "duration_s": 40.2,
+   "license": "Original ToonSprout work",
+   "evidence": "Made with scripts/blocky (original characters, script, 3D animation, synthesized music and effects; stock Kokoro-82M voices, Apache 2.0)",
+   "category": "original",
+   "render": "scripts/blocky/episodes/ep4.js",
+   "tiktok": {
+    "status": "rendered"
+   },
+   "youtube": {
+    "status": "rendered"
+   }
+  },
+  {
+   "id": "sprouttown-5",
+   "series": "Sprout Town",
+   "part": 5,
+   "total": 8,
+   "title": "The Girl in the Well",
+   "hook": "In this town, you never, ever look down the well.",
+   "caption": "I jumped in. Somebody was waiting for me 🕳️ What do you think it is? (Sprout Town, ep 5)\n#inthistown #animation #mystery #storytime",
+   "youtube_title": "In this town, you never, ever look down the well",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/sprouttown/sprout_ep5.mp4",
+   "cover_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/sprouttown/sprout_ep5_cover.jpg",
+   "thumbnail_offset_ms": 900,
+   "duration_s": 37.8,
+   "license": "Original ToonSprout work",
+   "evidence": "Made with scripts/blocky (original characters, script, 3D animation, synthesized music and effects; stock Kokoro-82M voices, Apache 2.0)",
+   "category": "original",
+   "render": "scripts/blocky/episodes/ep5.js",
+   "tiktok": {
+    "status": "rendered"
+   },
+   "youtube": {
+    "status": "rendered"
+   }
+  },
+  {
+   "id": "sprouttown-6",
+   "series": "Sprout Town",
+   "part": 6,
+   "total": 8,
+   "title": "The Kid Nobody Remembers",
+   "hook": "In this town, if your plant dies, everybody forgets you.",
+   "caption": "I saved my bully. Send this to someone who would remember you 🥲 (Sprout Town, ep 6)\n#inthistown #animation #sadstory #storytime",
+   "youtube_title": "In this town, if your plant dies, everybody forgets you",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/sprouttown/sprout_ep6.mp4",
+   "cover_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/sprouttown/sprout_ep6_cover.jpg",
+   "thumbnail_offset_ms": 900,
+   "duration_s": 35.3,
+   "license": "Original ToonSprout work",
+   "evidence": "Made with scripts/blocky (original characters, script, 3D animation, synthesized music and effects; stock Kokoro-82M voices, Apache 2.0)",
+   "category": "original",
+   "render": "scripts/blocky/episodes/ep6.js",
+   "tiktok": {
+    "status": "rendered"
+   },
+   "youtube": {
+    "status": "rendered"
+   }
+  },
+  {
+   "id": "sprouttown-7",
+   "series": "Sprout Town",
+   "part": 7,
+   "total": 8,
+   "title": "Nothing Past Here",
+   "hook": "In this town, there is a sign that says, nothing past here.",
+   "caption": "We walked past the sign. Nobody was ready for this 😳 Would you go? (Sprout Town, ep 7)\n#inthistown #animation #plottwist #storytime",
+   "youtube_title": "In this town, there is a sign that says, nothing past here",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/sprouttown/sprout_ep7.mp4",
+   "cover_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/sprouttown/sprout_ep7_cover.jpg",
+   "thumbnail_offset_ms": 900,
+   "duration_s": 35.3,
+   "license": "Original ToonSprout work",
+   "evidence": "Made with scripts/blocky (original characters, script, 3D animation, synthesized music and effects; stock Kokoro-82M voices, Apache 2.0)",
+   "category": "original",
+   "render": "scripts/blocky/episodes/ep7.js",
+   "tiktok": {
+    "status": "rendered"
+   },
+   "youtube": {
+    "status": "rendered"
+   }
+  },
+  {
+   "id": "sprouttown-8",
+   "series": "Sprout Town",
+   "part": 8,
+   "total": 8,
+   "title": "The Giant Woke Up",
+   "hook": "In this town, the ground is somebody's head. And he just woke up.",
+   "caption": "He only needed one person to say it 🎂 Tag someone with a birthday soon. (Sprout Town, ep 8)\n#inthistown #animation #birthday #storytime",
+   "youtube_title": "In this town, the ground is somebody's head",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/sprouttown/sprout_ep8.mp4",
+   "cover_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/sprouttown/sprout_ep8_cover.jpg",
+   "thumbnail_offset_ms": 900,
+   "duration_s": 38.8,
+   "license": "Original ToonSprout work",
+   "evidence": "Made with scripts/blocky (original characters, script, 3D animation, synthesized music and effects; stock Kokoro-82M voices, Apache 2.0)",
+   "category": "original",
+   "render": "scripts/blocky/episodes/ep8.js",
+   "tiktok": {
+    "status": "rendered"
+   },
+   "youtube": {
+    "status": "rendered"
+   }
   }
  ],
  "test_posts": [
@@ -4084,6 +4276,17 @@
    "accent": "FF8C28",
    "added": "2026-11-30",
    "note": "Huss Huss Huss trend riff requested by Hunter for ToonSprout only (not MindGlitch)."
+  },
+  "Sprout Town": {
+   "tags": [
+    "comedy",
+    "original",
+    "mystery",
+    "blocky"
+   ],
+   "accent": "FFC81F",
+   "added": "2026-12-24",
+   "note": "Original connected series, 8 episodes. Post in order; never put 'Part N' in the title."
   }
  },
  "tag_priors": {

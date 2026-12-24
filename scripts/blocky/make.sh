@@ -9,6 +9,6 @@ node render.mjs lines "$EP" "$T/lines.json"
 node render.mjs frames "$EP" "$T/timing.json" "$T/f" "$W"
 MOOD=$(node -e "import('./episodes/$EP.js').then(m=>console.log(m.default.music))")
 "$PY" audio.py "$T" "$T/f/info.json" "$MOOD" "$T/mix.wav"
-ffmpeg -v error -y -framerate 30 -i "$T/f/%05d.jpg" -i "$T/mix.wav" -af "loudnorm=I=-14:TP=-1.5:LRA=9,aresample=48000" -vf "scale=out_color_matrix=bt709:out_range=tv,format=yuv420p" \
+ffmpeg -v error -y -framerate 30 -i "$T/f/%05d.jpg" -i "$T/mix.wav" -af "loudnorm=I=-14:TP=-1.5:LRA=9,aresample=48000,alimiter=limit=0.78:level=false" -vf "scale=out_color_matrix=bt709:out_range=tv,format=yuv420p" \
   -c:v libx264 -preset medium -crf 19 -maxrate 12M -bufsize 24M -colorspace bt709 -color_primaries bt709 -color_trc bt709 -c:a aac -b:a 192k -movflags +faststart "$OUT"
 echo "$OUT"
