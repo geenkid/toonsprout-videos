@@ -36,18 +36,22 @@ Hunter (2026-12-24): "Use approved creator videos alongside original ToonSprout 
 
 ### YouTube through Windsor (free)
 Buffer's YouTube channel is locked because the plan allows 2 channels. Do not remove any Buffer channel. Upload with Windsor `youtube_upload_video` instead: account `120848`, `category_id` "1", `made_for_kids` false, `privacy_status` "private" and `publish_at` set to the slot. Files up to 100 MB.
-- First list the channel (`get_data`, connector `youtube`) and skip any title already there. After an upload error, list again before one retry, because the upload may have finished.
-- At most 1 a day. Store `"youtube": {"status": "scheduled", "via": "windsor", "video_id": ..., "due": ...}`.
-- The next run marks it `published` only when `privacy_status` is `public`. If it is still private after its time, report it and stop uploading.
-- `in-this-town-1` was uploaded 2026-12-24 as `bdoW4A2IzSU`, due 12 PM ET. If it went public, `in-this-town-2` is next.
+- Free plan: 1 upload a day, counted from midnight Pacific (3 AM ET). So each evening run uploads one episode for the next day's 12 PM slot. If the limit is already used, skip that day.
+- First check the public Shorts feed (below) and `youtube.video_id` in inventory, and never upload a title that is already there. After an upload error other than the daily limit, stop and report instead of retrying: a private upload can't be seen in the feed.
+- Store `"youtube": {"status": "scheduled", "via": "windsor", "video_id": ..., "due": ...}`.
+- Mark it `published` only when the video is in the public feed. If it is missing an hour after its time, report it and stop uploading.
+- `in-this-town-1` (`bdoW4A2IzSU`) went public 2026-12-24. Next: `in-this-town-2`, then Sprout Town in order.
 
 ### Performance tracking (every run)
-1. Windsor `get_data`, `date_preset` `last_29dT` (the trial refuses more than 30 days), saved to files:
-   - `tiktok_organic`: video_id, video_create_datetime, video_caption, video_duration, video_views_count, video_likes, video_comments, video_shares, video_favorites, video_average_time_watched, video_full_watched_rate, video_new_followers
-   - `youtube`: video, video_title, video_description, published_at, privacy_status, video_view_count, video_like_count, video_comment_count, average_view_duration, average_view_percentage, shares, subscribers_gained
-2. `python3 -I scripts/ops/track.py --tiktok FILE --youtube FILE` updates `records/performance.json` and `.csv`.
-3. `python3 -I scripts/ops/tracker_xlsx.py /mnt/project-files/tracking/toonsprout_tracker.xlsx` (needs openpyxl) refreshes the spreadsheet Hunter reads.
-4. If Windsor stops answering, for example when its trial ends, use Buffer `list_posts` with `includeMetrics` for TikTok and say which numbers are missing. Never pay, and never fill gaps with estimates.
+Windsor's trial ended 2026-12-24. Its free plan reads only 1 account, so with TikTok and YouTube both connected `get_data` is paused. Don't upgrade, and don't deselect an account unless Hunter picks that. Free sources:
+1. TikTok counts: `yt-dlp -J --flat-playlist https://www.tiktok.com/@toonsprout0 > tt.json`
+2. TikTok average watch time: Buffer `list_posts` (status sent, `includeMetrics`, last 30 posts), result saved to a file.
+3. YouTube: `curl "https://www.youtube.com/feeds/videos.xml?playlist_id=UUSH0TY1EZrEvoBvpowytWHwlg" > yt.xml`. A video in this feed is public, so this also confirms uploads.
+4. `python3 -I scripts/ops/track.py --tiktok-public tt.json --buffer FILE --youtube-feed yt.xml` updates `records/performance.json` and `.csv`.
+5. `python3 -I scripts/ops/tracker_xlsx.py /mnt/project-files/tracking/toonsprout_tracker.xlsx` (needs openpyxl) refreshes the spreadsheet Hunter reads.
+6. Followers in total: `"followerCount"` on the public profile page. Completion rate and new followers per video are not available from these sources; older values stay with their date. Never estimate them.
+
+If Windsor reads work again, use `--tiktok` / `--youtube` with `get_data` results (`date_preset` `last_29dT`; `tiktok_organic`: video_id, video_create_datetime, video_caption, video_duration, video_views_count, video_likes, video_comments, video_shares, video_favorites, video_average_time_watched, video_full_watched_rate, video_new_followers).
 
 ### Weekly review (its own scheduled task)
 1. `python3 -I scripts/ops/competitors.py /mnt/project-files/research/creators.json records/competitors/DATE.json --previous LAST.json --ytdlp PATH`. If `creators.json` is missing, report that and do only steps 3-5.

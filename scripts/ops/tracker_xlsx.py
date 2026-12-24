@@ -49,10 +49,10 @@ def main():
     ps = sorted(perf["videos"].values(), key=lambda v: v["published_et"], reverse=True)
     rows = [[v["published_et"][:16].replace("T", " "), v["platform"], names.get(v["category"], v["category"]), v["title"], v["url"], v["duration_s"]]
             + [v["latest"].get(k) for k in ("views", "avg_watch_s", "completion_rate", "likes", "comments", "shares", "favorites", "new_followers")]
-            + [v["updated"]] for v in ps]
+            + [v["updated"], v.get("carried_from", {}).get("completion_rate")] for v in ps]
     sheet(wb, "Posts and results", ["Published (ET)", "Platform", "Type", "Title or caption", "Link", "Length (s)", "Views", "Average watch (s)",
-                                    "Completion rate", "Likes", "Comments", "Shares", "Favorites", "New followers", "Numbers from"], rows,
-          [17, 10, 20, 60, 34, 10, 10, 12, 12, 8, 10, 8, 10, 10, 13], {6: "0", 7: "#,##0", 8: "0.0", 9: "0.0%"})
+                                    "Completion rate", "Likes", "Comments", "Shares", "Favorites", "New followers", "Numbers from", "Completion and followers from, if older"], rows,
+          [17, 10, 20, 60, 34, 10, 10, 12, 12, 8, 10, 8, 10, 10, 13, 20], {6: "0", 7: "#,##0", 8: "0.0", 9: "0.0%"})
 
     rows = [["@" + c["handle"], c["status"], c["authorized_on"], c["evidence"]["type"], "yes" if c["evidence"]["copy_on_file"] else "no", c["covers"],
              c["platforms"].get("tiktok"), c["platforms"].get("youtube"), c["editing"], c["monetization"], c["attribution"], c["profile"]]
