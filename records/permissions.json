@@ -1,0 +1,24 @@
+{
+ "_note": "Who ToonSprout may repost, and on what terms. This repo is PUBLIC: never put email addresses, phone numbers, message text or screenshots here. Keep copies of the permission messages in the private project folder (/mnt/project-files/permissions/<handle>/) and only set copy_on_file to true. A creator who is not listed with status 'authorized' is not cleared.",
+ "_field_values": "Terms are 'yes', 'no' or 'not stated'. 'not stated' means nobody has confirmed it, so treat it as not allowed for a new use.",
+ "creators": [
+  {
+   "handle": "larpniverse",
+   "profile": "https://www.tiktok.com/@larpniverse",
+   "status": "authorized",
+   "authorized_on": "2026-11-30",
+   "evidence": {
+    "type": "text message to Hunter, reported by Hunter in the project",
+    "copy_on_file": false
+   },
+   "covers": "Sounds and 'huss huss' character animation from @larpniverse's own 'In this town' videos",
+   "platforms": {"tiktok": "yes", "youtube": "not stated"},
+   "editing": "not stated (ToonSprout only upscales and adds a follow banner and end card)",
+   "monetization": "not stated",
+   "attribution": "No in-video credit needed (Hunter, 2026-11-30). Captions credit '@larpniverse'.",
+   "third_party_rule": "The permission covers only what @larpniverse owns. Skip videos with other people's music, characters, brands or likenesses, sponsored ads and coin promos.",
+   "expires": null
+  }
+ ],
+ "waiting_for_details": "Hunter says other creators gave permission by email (2026-12-24). None is cleared until Hunter gives the username and the terms."
+}
