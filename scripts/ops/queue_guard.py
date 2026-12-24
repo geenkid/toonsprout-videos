@@ -10,6 +10,7 @@ Exit code 0 = queue is clean, 1 = something to move, 2 = the list can't be trust
 import argparse, datetime, json, os, sys
 from zoneinfo import ZoneInfo
 
+sys.dont_write_bytecode = True
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from preflight import direction, order, rights
 
