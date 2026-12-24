@@ -3,16 +3,32 @@
 This branch (`pipeline`) holds the tooling and the content inventory. Finished videos live on the `media` branch and are served from
 `https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/<series>/<file>.mp4`.
 
+## STOP: what may be posted to ToonSprout (Hunter, 2026-12-24; applies to every task and session)
+
+Only two kinds of video go on `toonsprout0` or the ToonSprout YouTube channel:
+1. **ToonSprout originals** in the blocky 3D style (Sprout Town now): 35-60 s, high-pitched narration, big synced captions, hook in the first 2 s, a twist, episode number in the title or caption.
+2. **Approved creators' own story videos**, under the rules in "Content mix".
+
+**Retired, never make or schedule again:** the 6-second "huss" band edits (`huss_<film>_N.mp4`), clips and episodes cut from Blender or public-domain films, and the flat 2D "In This Town Part 1/2". On 2026-12-24 a Sprite Fright band edit still went out at 4 PM because an old rule allowed one a day; Hunter flagged it as not following the directions.
+
+Only the "ToonSprout daily video run" schedules ToonSprout posts. Any other task, including "MindGlitch + ToonSprout daily content and analytics", must leave ToonSprout alone even if its own prompt says to fill empty slots. An empty slot is intentional.
+
+### Queue guard (first and last step of every daily run)
+1. Buffer `list_posts` for channel `6b05c0f28541f09ecb8c900c`, status `scheduled`, `first: 100`; save the result to a file.
+2. `python3 -I scripts/ops/queue_guard.py FILE`. It checks every queued post against the inventory, the directions, the permission record, the slots and the episode order, whichever task made it.
+3. Move each post it prints as `DRAFT` to draft: `edit_post` with `saveToDraft: true`. Don't delete it and don't move it to another day. If it printed STOP, fetch the list again.
+4. Run it again until it says 0 to move. Name anything it caught, and which task made it, in the report.
+
 ## CONTENT MIX (since 2026-12-24, overrides everything below)
 
-Hunter (2026-12-24): "Use approved creator videos alongside original ToonSprout content." This replaces "only @larpniverse". The rest of HUSS-ONLY MODE (its steps, skip rules, band-edit cap, no reposts) still applies. Film episodes stay parked.
+Hunter (2026-12-24): "Use approved creator videos alongside original ToonSprout content." This replaces "only @larpniverse". The rest of HUSS-ONLY MODE (its steps, skip rules, no reposts) still applies. Film episodes stay parked.
 
 **Slots (ET).** An empty slot is better than a repost or an unapproved video.
 
 | Slot | TikTok | YouTube |
 |---|---|---|
 | 12 PM | next original ToonSprout episode | next original ToonSprout episode |
-| 4 PM | at most one 6 s band edit | |
+| 4 PM | nothing (band edits retired 2026-12-24) | |
 | 7 PM | approved creator video; an original if none is ready | |
 | 9 PM | second approved creator video, by a different creator (test from 2026-12-25); empty if none is ready | |
 
@@ -40,7 +56,7 @@ Buffer's YouTube channel is locked because the plan allows 2 channels. Do not re
 - First check the public Shorts feed (below) and `youtube.video_id` in inventory, and never upload a title that is already there. After an upload error other than the daily limit, stop and report instead of retrying: a private upload can't be seen in the feed.
 - Store `"youtube": {"status": "scheduled", "via": "windsor", "video_id": ..., "due": ...}`.
 - Mark it `published` only when the video is in the public feed. If it is missing an hour after its time, report it and stop uploading.
-- `in-this-town-1` (`bdoW4A2IzSU`) went public 2026-12-24. Next: `in-this-town-2`, then Sprout Town in order.
+- `in-this-town-1` (`bdoW4A2IzSU`) went public 2026-12-24. Next: Sprout Town in order, starting with `sprouttown-1`. `in-this-town-2` is parked: it is flat 2D and does not match the directions.
 
 ### Performance tracking (every run)
 Windsor's trial ended 2026-12-24. Its free plan reads only 1 account, so with TikTok and YouTube both connected `get_data` is paused. Don't upgrade, and don't deselect an account unless Hunter picks that. Free sources:
@@ -69,7 +85,7 @@ Hunter: "Only post huss huss huss videos." Story episodes (Blender films, public
 - **Never touch** the `think_twice1234` TikTok channel in the same Buffer org (separate project).
 - **Slots:** TikTok 12:00 PM and 7:00 PM ET while there is a backlog of usable episodes; 1 a day at 7 PM when there isn't. Use 9 AM / 4 PM too (max 4/day) only if more than 6 days of unscheduled episodes are ready. **Never repost** an episode already posted, and don't fill slots by reposting. Fewer posts is fine.
 - **YouTube:** same episodes, max 2/day with the rolling-24 h rule ("Slots" below). The Buffer YouTube channel is locked (3 channels on a 2-channel plan) as of 2026-12-01, so skip YouTube until it unlocks.
-- **Band edits (6 s film clips with the huss hook, `huss_<film>_N.mp4`, made by the MindGlitch + ToonSprout task): at most ONE a day, at 4:00 PM ET only.** Growth check 2026-12-14: Dec 3-13 the 38 band edits (4/day) brought 2 followers (0.25 per 1,000 views, ~4 s watch) while the 17 @larpniverse story reposts brought 9 (1.3 per 1,000, ~19 s watch), and the near-identical 6 s clips crowded the stories out of the profile grid. Vary the caption opening; don't start every caption with "in this town everybody goes out partying except me".
+- **Band edits (6 s film clips with the huss hook): RETIRED 2026-12-24. Never make or schedule one.** They got 0.25 new followers per 1,000 views and ~4 s watch time, against 1.3 and ~19 s for creator stories (Dec 3-13).
 - **Reposts go at 7 PM ET first** (Dec 3-13 avg 575 views at 7 PM vs 165 at 12 PM). Use 12 PM only when 2+ unscheduled reposts are ready.
 - **Supply:** @larpniverse posts about one video a day and roughly 60% are usable, so expect about 1 new huss episode a day. `huss_schedule.larpniverse_reviewed` in inventory.json lists every video already used or skipped (with reason).
 
@@ -78,7 +94,7 @@ Hunter: "Only post huss huss huss videos." Story episodes (Blender films, public
 2. Check yesterday's posts in Buffer (`get_post`), mark `published` + link, handle errors. Pull stats as before.
 3. List @larpniverse's videos: `yt-dlp --flat-playlist --print "%(id)s|%(view_count)s|%(duration)s|%(title)s" https://www.tiktok.com/@larpniverse` (yt-dlp in a venv). New = not in `larpniverse_reviewed.used` or `.skipped`.
 4. For each new one: download, make a contact sheet, skip if it uses others' IP (named characters/brands/games), someone else's music, crypto/memecoin promos, edgy topics, or is a music/dance clip with no story; record the skip reason. Otherwise `python3 -I scripts/huss/repost.py ID.mp4 ID_nc.mp4` and push both to `media/huss/larpniverse/`.
-5. Enforce the band-edit cap: `list_posts` scheduled for toonsprout0; if any day has more than one band edit, move the extras (`edit_post` customScheduled) to the next free 4:00 PM ET day. Never delete them.
+5. Run the queue guard (top of this file).
 6. Schedule usable episodes into the next free 7 PM ET TikTok slot (12 PM only when 2+ are ready; up to 3 days ahead), caption style: `In this town, <tease>... huss huss huss. <question> 👇 Follow for more In This Town stories #inthistown #husshusshuss #roblox #animation #fyp` + newline + `🎬🔊 animation & voice: @larpniverse (used with permission)`, video `thumbnailOffset: 1000`. Check `list_posts` first (no duplicates).
 7. Commit inventory and post the summary (what was scheduled, how many days of huss posts are queued, any skips, followers gained since yesterday).
 
@@ -178,7 +194,7 @@ python3 -I scripts/render.py SRC SRT START END "TITLE" "PART n of N" "Hook|line 
 
 1080x1920, blurred background, burned subtitles, hook text for the first 3.5 s, progress bar, halfway follow nudge, 2.5 s end card, cover as the first frames, H.264 capped at 3.5 Mbps so files stay under 100 MB (an ~85 s part is ~40 MB). Use an empty SRT file for films with no dialogue. Final video length = END - START + 2.6 s. Look at a few frames (cover, 1 s, halfway, end card) before pushing.
 
-## Huss huss huss trend edits (since 2026-11-30)
+## Huss huss huss trend edits (RETIRED 2026-12-24, kept for reference only: do not make these)
 
 Hunter asked ToonSprout to join the TikTok "huss huss huss" / "In this town everybody goes out partying except me" trend. The edits are ~6 s meme cuts of our licensed films timed to the original hook audio.
 
@@ -188,7 +204,7 @@ Hunter asked ToonSprout to join the TikTok "huss huss huss" / "In this town ever
 - **Post text:** `in this town everybody goes out partying except me <emoji> huss huss huss #hussHussHuss #inthistown #<film> #cartoon #animation #fyp` + newline + credits. TikTok only (YouTube is locked in Buffer). Video asset `thumbnailOffset: 500`.
 - **Schedule:** see `huss_schedule` in inventory.json (slot choice pending with Hunter as of 2026-11-30). Huss edits count toward the 4-a-day TikTok total.
 
-### Storytime episodes (Hunter's reference style, 2026-11-30)
+### Storytime episodes (RETIRED 2026-12-24: film footage, do not make these)
 Hunter's references are ~75-90 s "In this town…" storytimes: one narrator, word-by-word captions with a yellow keyword, "HUSS!" pops, twist ending. ToonSprout version: a full @larpniverse story audio (with permission) re-cut over one licensed film.
 1. Download the story: `yt-dlp -o story.mp4 https://www.tiktok.com/@larpniverse/video/<id>` (install yt-dlp in a venv). Only @larpniverse stories are covered by the permission.
 2. Word timings: `python -I scripts/huss/words.py story.wav words.json` (16 kHz mono wav; faster-whisper small.en).
