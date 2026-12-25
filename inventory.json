@@ -3855,9 +3855,11 @@
    "duration_s": 121.2,
    "render": "repost.py with early FOLLOW banner (7-10.5 s), 2026-12-23",
    "tiktok": {
-    "status": "scheduled",
+    "status": "published",
     "buffer_post_id": "6b2c6beea67e7d5caa5f8201",
-    "due": "2026-12-24T19:00:00-05:00"
+    "due": "2026-12-24T19:00:00-05:00",
+    "sent_at": "2026-12-25T00:02:49Z",
+    "url": "https://www.tiktok.com/@toonsprout0/video/7723024998843157773"
    }
   },
   {
@@ -6875,5 +6877,6 @@
    ]
   }
  },
- "inventory_notes_2026_12_23_run": "7:45 PM ET run: Dec 23 posts both sent: band bbb_8 (4 PM, Buffer 6b297c2a3a7452f35c579fb8) -> https://tiktok.com/@toonsprout0/video/7722607961016716557; bury-grows-a-tree (7 PM) -> https://tiktok.com/@toonsprout0/video/7722653978856672525. New @larpniverse upload 7722470709070466317 (creature steals your voice) rendered, pushed to media and scheduled Dec 24 7 PM ET (Buffer 6b2c6beea67e7d5caa5f8201). Queue: band edits 4 PM Dec 24 (spritefright_10) and Dec 25 (spritefright_11), within the 1/day cap; 7 PM open from Dec 25. Followers 17 (+1), likes 963 (+23). YouTube still locked."
+ "inventory_notes_2026_12_23_run": "7:45 PM ET run: Dec 23 posts both sent: band bbb_8 (4 PM, Buffer 6b297c2a3a7452f35c579fb8) -> https://tiktok.com/@toonsprout0/video/7722607961016716557; bury-grows-a-tree (7 PM) -> https://tiktok.com/@toonsprout0/video/7722653978856672525. New @larpniverse upload 7722470709070466317 (creature steals your voice) rendered, pushed to media and scheduled Dec 24 7 PM ET (Buffer 6b2c6beea67e7d5caa5f8201). Queue: band edits 4 PM Dec 24 (spritefright_10) and Dec 25 (spritefright_11), within the 1/day cap; 7 PM open from Dec 25. Followers 17 (+1), likes 963 (+23). YouTube still locked.",
+ "inventory_notes_2026_12_24_run": "7:43 PM ET run: Dec 24 posts confirmed: band edit (4 PM, before it was retired) https://www.tiktok.com/@toonsprout0/video/7722978979786788109, @thefave_gif (6:08 PM) 7723010864818834701, @larpniverse creature-steals-your-voice (7 PM) 7723024998843157773; YouTube bdoW4A2IzSU is public. No Buffer errors. Queue guard: 21 scheduled, 0 to move; every media URL returns 200; nothing new scheduled because slots are full through Dec 31 7 PM (9 PM Dec 31 open, last original Jan 1 12 PM). YouTube: Windsor's 1 upload/day was already used on Dec 24, so no Short on Dec 25; next upload is sprouttown-1 in the Dec 25 evening run for Dec 26 12 PM. Followers 18 (+1), likes 999 (+36). Note: Buffer list_posts with several statuses at once returned an empty list; query one status per call."
 }
