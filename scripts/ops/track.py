@@ -9,7 +9,7 @@ Each run updates the latest numbers and adds one snapshot per video per day, so 
 today's source does not return keeps its last measured value, and "carried_from" says which day that value is from.
 Nothing is estimated.
 """
-import argparse, collections, csv, datetime, json, os, statistics
+import argparse, collections, csv, datetime, json, os, re, statistics
 import xml.etree.ElementTree as ET_XML
 from zoneinfo import ZoneInfo
 
@@ -40,9 +40,12 @@ def category(text, dur):
         return "band", "larpniverse"
     if "blender" in t or "cc by" in t or "public domain" in t:
         return "film", None
-    if "voice: @larpniverse" in t or "larpniverse" in t:
+    who = re.search(r"voice: @([\w.]+)", t)
+    if who:
+        return "creator", who.group(1).rstrip(".")
+    if "larpniverse" in t:
         return "creator", "larpniverse"
-    if "original toonsprout" in t or "toonsprout original" in t:
+    if "original toonsprout" in t or "toonsprout original" in t or "sprout town" in t:
         return "original", None
     return "other", None
 
