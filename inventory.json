@@ -4082,6 +4082,206 @@
    }
   },
   {
+   "id": "sprouttown-9",
+   "series": "Sprout Town",
+   "season": 2,
+   "part": 9,
+   "total": 16,
+   "title": "The Town on Fire",
+   "hook": "In this town, everybody's head is on fire. And nobody seems to care.",
+   "caption": "I tried to put one kid out. Big mistake 🔥 Would you live here? (Sprout Town, ep 9)\n#inthistown #animation #plottwist #storytime",
+   "youtube_title": "In this town, everybody's head is on fire",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/sprouttown/sprout_ep9.mp4",
+   "cover_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/sprouttown/sprout_ep9_cover.jpg",
+   "thumbnail_offset_ms": 900,
+   "duration_s": 35.2,
+   "license": "Original ToonSprout work",
+   "evidence": "Made with scripts/blocky (original characters, script, 3D animation, synthesized music and effects; stock Kokoro-82M voices, Apache 2.0)",
+   "category": "original",
+   "render": "scripts/blocky/episodes/ep9.js",
+   "tiktok": {
+    "status": "rendered"
+   },
+   "youtube": {
+    "status": "rendered"
+   }
+  },
+  {
+   "id": "sprouttown-10",
+   "series": "Sprout Town",
+   "season": 2,
+   "part": 10,
+   "total": 16,
+   "title": "Ten Minute Summer",
+   "hook": "In this town, summer only lasts ten minutes.",
+   "caption": "I climbed above the clouds to yell at winter. It wasn't winter 🥶 What would you do with ten minutes? (Sprout Town, ep 10)\n#inthistown #animation #winter #storytime",
+   "youtube_title": "In this town, summer only lasts ten minutes",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/sprouttown/sprout_ep10.mp4",
+   "cover_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/sprouttown/sprout_ep10_cover.jpg",
+   "thumbnail_offset_ms": 900,
+   "duration_s": 35.7,
+   "license": "Original ToonSprout work",
+   "evidence": "Made with scripts/blocky (original characters, script, 3D animation, synthesized music and effects; stock Kokoro-82M voices, Apache 2.0)",
+   "category": "original",
+   "render": "scripts/blocky/episodes/ep10.js",
+   "tiktok": {
+    "status": "rendered"
+   },
+   "youtube": {
+    "status": "rendered"
+   }
+  },
+  {
+   "id": "sprouttown-11",
+   "series": "Sprout Town",
+   "season": 2,
+   "part": 11,
+   "total": 16,
+   "title": "The Stolen Houses",
+   "hook": "In this town, one house goes missing every single night.",
+   "caption": "Mine was next. With my mom inside 🏠 Where do you think they went? (Sprout Town, ep 11)\n#inthistown #animation #mystery #storytime",
+   "youtube_title": "In this town, one house goes missing every single night",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/sprouttown/sprout_ep11.mp4",
+   "cover_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/sprouttown/sprout_ep11_cover.jpg",
+   "thumbnail_offset_ms": 900,
+   "duration_s": 38.9,
+   "license": "Original ToonSprout work",
+   "evidence": "Made with scripts/blocky (original characters, script, 3D animation, synthesized music and effects; stock Kokoro-82M voices, Apache 2.0)",
+   "category": "original",
+   "render": "scripts/blocky/episodes/ep11.js",
+   "tiktok": {
+    "status": "rendered"
+   },
+   "youtube": {
+    "status": "rendered"
+   }
+  },
+  {
+   "id": "sprouttown-12",
+   "series": "Sprout Town",
+   "season": 2,
+   "part": 12,
+   "total": 16,
+   "title": "Nothing Grows Here",
+   "hook": "In this town, nothing grows. Not even hair.",
+   "caption": "He stole our whole town because he never had one 🥲 Would you forgive him? (Sprout Town, ep 12)\n#inthistown #animation #wholesome #storytime",
+   "youtube_title": "In this town, nothing grows",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/sprouttown/sprout_ep12.mp4",
+   "cover_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/sprouttown/sprout_ep12_cover.jpg",
+   "thumbnail_offset_ms": 900,
+   "duration_s": 38.1,
+   "license": "Original ToonSprout work",
+   "evidence": "Made with scripts/blocky (original characters, script, 3D animation, synthesized music and effects; stock Kokoro-82M voices, Apache 2.0)",
+   "category": "original",
+   "render": "scripts/blocky/episodes/ep12.js",
+   "tiktok": {
+    "status": "rendered"
+   },
+   "youtube": {
+    "status": "rendered"
+   }
+  },
+  {
+   "id": "sprouttown-13",
+   "series": "Sprout Town",
+   "season": 2,
+   "part": 13,
+   "total": 16,
+   "title": "The Tiny Voice",
+   "hook": "In this town, if your plant starts talking, you never answer it.",
+   "caption": "Mine said help. So we got a magnifying glass 🔍 What did you think it was? (Sprout Town, ep 13)\n#inthistown #animation #plottwist #storytime",
+   "youtube_title": "In this town, if your plant starts talking, you never answer it",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/sprouttown/sprout_ep13.mp4",
+   "cover_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/sprouttown/sprout_ep13_cover.jpg",
+   "thumbnail_offset_ms": 900,
+   "duration_s": 36.3,
+   "license": "Original ToonSprout work",
+   "evidence": "Made with scripts/blocky (original characters, script, 3D animation, synthesized music and effects; stock Kokoro-82M voices, Apache 2.0)",
+   "category": "original",
+   "render": "scripts/blocky/episodes/ep13.js",
+   "tiktok": {
+    "status": "rendered"
+   },
+   "youtube": {
+    "status": "rendered"
+   }
+  },
+  {
+   "id": "sprouttown-14",
+   "series": "Sprout Town",
+   "season": 2,
+   "part": 14,
+   "total": 16,
+   "title": "Don't Sneeze",
+   "hook": "In this town, I am not allowed to sneeze. Ever.",
+   "caption": "There's a tiny town on my head and I'm their weather 🤧 How long could you hold it? (Sprout Town, ep 14)\n#inthistown #animation #funny #storytime",
+   "youtube_title": "In this town, I am not allowed to sneeze",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/sprouttown/sprout_ep14.mp4",
+   "cover_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/sprouttown/sprout_ep14_cover.jpg",
+   "thumbnail_offset_ms": 900,
+   "duration_s": 35.9,
+   "license": "Original ToonSprout work",
+   "evidence": "Made with scripts/blocky (original characters, script, 3D animation, synthesized music and effects; stock Kokoro-82M voices, Apache 2.0)",
+   "category": "original",
+   "render": "scripts/blocky/episodes/ep14.js",
+   "tiktok": {
+    "status": "rendered"
+   },
+   "youtube": {
+    "status": "rendered"
+   }
+  },
+  {
+   "id": "sprouttown-15",
+   "series": "Sprout Town",
+   "season": 2,
+   "part": 15,
+   "total": 16,
+   "title": "Nobody Move",
+   "hook": "In this town, nobody is allowed to take one single step.",
+   "caption": "I lost a whole town. It's somewhere on the floor 👣 Did you spot it first? (Sprout Town, ep 15)\n#inthistown #animation #funny #storytime",
+   "youtube_title": "In this town, nobody is allowed to take one single step",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/sprouttown/sprout_ep15.mp4",
+   "cover_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/sprouttown/sprout_ep15_cover.jpg",
+   "thumbnail_offset_ms": 900,
+   "duration_s": 35.4,
+   "license": "Original ToonSprout work",
+   "evidence": "Made with scripts/blocky (original characters, script, 3D animation, synthesized music and effects; stock Kokoro-82M voices, Apache 2.0)",
+   "category": "original",
+   "render": "scripts/blocky/episodes/ep15.js",
+   "tiktok": {
+    "status": "rendered"
+   },
+   "youtube": {
+    "status": "rendered"
+   }
+  },
+  {
+   "id": "sprouttown-16",
+   "series": "Sprout Town",
+   "season": 2,
+   "part": 16,
+   "total": 16,
+   "title": "The Sky Has a Face",
+   "hook": "In this town, the sky has a face. And sometimes, it picks its nose.",
+   "caption": "It's not dead. It's just early 🌱 Send this to someone who needs it. (Sprout Town, ep 16)\n#inthistown #animation #wholesome #storytime",
+   "youtube_title": "In this town, the sky has a face",
+   "file_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/sprouttown/sprout_ep16.mp4",
+   "cover_url": "https://raw.githubusercontent.com/geenkid/toonsprout-videos/media/sprouttown/sprout_ep16_cover.jpg",
+   "thumbnail_offset_ms": 900,
+   "duration_s": 35.3,
+   "license": "Original ToonSprout work",
+   "evidence": "Made with scripts/blocky (original characters, script, 3D animation, synthesized music and effects; stock Kokoro-82M voices, Apache 2.0)",
+   "category": "original",
+   "render": "scripts/blocky/episodes/ep16.js",
+   "tiktok": {
+    "status": "rendered"
+   },
+   "youtube": {
+    "status": "rendered"
+   }
+  },
+  {
    "series": "In This Town (@thefave_gif animation)",
    "category": "creator",
    "license": "Animation and voice by @thefave_gif, used with the creator's permission (TikTok; confirmed by Hunter 2026-12-24)",
@@ -4660,7 +4860,7 @@
    ],
    "accent": "FFC81F",
    "added": "2026-12-24",
-   "note": "Original connected series, 8 episodes. Post in order; never put 'Part N' in the title."
+   "note": "Original connected series: season 1 is ep 1-8, season 2 is ep 9-16. Post in order; never put 'Part N' in the title."
   }
  },
  "tag_priors": {

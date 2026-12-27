@@ -43,6 +43,7 @@ const KINDS = {
   spores: { c: [0xffffff, 0xf4f4ff], s: [.07, .07, .07], v: 1.6, up: 1, g: .2, life: 2, e: .5, drag: 1.5 },
   petals: { c: [0xffffff, 0xffe9f2, 0xffd0e4], s: [.15, .03, .1], v: 2.5, up: 2.5, g: 2, life: 1.8, e: .3, drag: 1.4 },
   tear: { c: [0x6ec8ff], s: [.07, .12, .07], v: .7, up: 1, g: 9, life: .6, e: .4, drag: .5 },
+  snow: { c: [0xffffff, 0xe8f2ff], s: [.09, .09, .09], v: .8, up: -1.4, g: .8, life: 3.2, e: .6, drag: .8 },
   heart: { c: [0xff5f9a, 0xff8fc4], s: [.16, .16, .08], v: 1.4, up: 2.2, g: -.6, life: 1.4, e: .6, drag: 1.2, shrink: 1 },
 };
 function burst(kind, p, n = 24, o = {}) {
@@ -63,7 +64,7 @@ function stepParts(dt) {
 }
 
 /* ---------- captions ---------- */
-const COL = { pip: '#ffffff', brick: '#ff8f7a', mayor: '#dca6ff', juno: '#7df3e6', wren: '#9fe6ff', mom: '#ffb3d1', giant: '#a6ff8a', crowd: '#ffd9a0' };
+const COL = { ash: '#ffb070', moe: '#d9b8ff', dot: '#ffb0d4', pip: '#ffffff', brick: '#ff8f7a', mayor: '#dca6ff', juno: '#7df3e6', wren: '#9fe6ff', mom: '#ffb3d1', giant: '#a6ff8a', crowd: '#ffd9a0' };
 let CH = [];
 function chunk(timing) {
   CH = []; timing.lines.forEach((l, li) => {
@@ -74,14 +75,14 @@ function chunk(timing) {
 }
 const clean = w => w.replace(/[.,:…]+$/, '').toUpperCase();
 function caption(T, y) {
-  const c = CH.find(c => T >= c.s - .02 && T < c.e - .001); if (!c) return;
+  const nar = EP.narr ?? 'pip', c = CH.find(c => T >= c.s - .02 && T < c.e - .001); if (!c) return;
   let size = 112; g2.font = `${size}px "Lilita One"`; const txt = c.ws.map(w => clean(w.w)), sp = () => g2.measureText(' ').width; let tw = txt.reduce((a, w) => a + g2.measureText(w).width, 0) + sp() * (txt.length - 1);
   if (tw > 900) { size *= 900 / tw; g2.font = `${size}px "Lilita One"`; tw = 900; }
   const pop = Math.min(1, (T - c.s + .04) / .09), sc = .82 + .18 * (1 - Math.pow(1 - pop, 3)) + Math.sin(pop * Math.PI) * .05;
   g2.save(); g2.translate(W / 2, y); g2.scale(sc, sc); g2.textAlign = 'left'; g2.textBaseline = 'middle'; g2.lineJoin = 'round'; let x = -tw / 2; const s = sp();
   const pos = txt.map(w => { const p = x; x += g2.measureText(w).width + s; return p; });
   g2.strokeStyle = '#17101f'; g2.lineWidth = 26; txt.forEach((w, i) => g2.strokeText(w, pos[i], 0)); g2.fillStyle = '#17101f'; txt.forEach((w, i) => g2.fillText(w, pos[i], 9));
-  txt.forEach((w, i) => { const a = T >= c.ws[i].s - .02 && T < (c.ws[i + 1]?.s ?? c.e) - .02; g2.fillStyle = a ? '#ffdf2b' : COL[c.v]; g2.fillText(w, pos[i], 0); }); g2.restore();
+  txt.forEach((w, i) => { const a = T >= c.ws[i].s - .02 && T < (c.ws[i + 1]?.s ?? c.e) - .02; g2.fillStyle = a ? '#ffdf2b' : c.v === nar ? '#ffffff' : c.v === 'pip' ? '#ffe39a' : COL[c.v]; g2.fillText(w, pos[i], 0); }); g2.restore();
 }
 function badge(ep, T, a) {
   // first moments double as the cover frame: series name + episode title
@@ -106,15 +107,16 @@ export async function load(ep, timing) {
   return { frames: Math.round(end * FPS), shots: SHOTS.map(x => [x.f0, x.f1]), cues };
 }
 function begin(i) {
-  const { s, f0, f1 } = SHOTS[i]; parts.forEach(m => scene.remove(m)); parts = []; props.forEach(m => scene.remove(m)); props = []; pr = rng(i * 17 + 5);
+  const { s, f0, f1 } = SHOTS[i]; parts.forEach(m => scene.remove(m)); parts = []; props.forEach(m => m.parent?.remove(m)); props = []; pr = rng(i * 17 + 5);
   for (const k in sets) sets[k].visible = false; Object.values(actors).forEach(a => { a.reset(); a.root.visible = false; }); crowdPool.forEach(a => { if (a) { a.reset(); a.root.visible = false; } });
   const set = getSet(s.set); set.visible = true; const L = LIGHTS[s.light ?? 'day']; if (set.bunting) set.bunting.visible = !s.clear;
   scene.background = sky(L.sky); scene.fog = L.fog ? new THREE.Fog(...L.fog) : null; hemi.color.set(L.hemi[0]); hemi.groundColor.set(L.hemi[1]); hemi.intensity = L.hemi[2]; sun.color.set(L.sun[0]); sun.intensity = L.sun[1]; stars.visible = !!L.stars; point.intensity = 0;
   if (set.win) set.win.emissiveIntensity = L.win ?? 0; if (set.lampMat) set.lampMat.emissiveIntensity = L.lamp ?? .2;
-  hidden.forEach(m => { m.visible = true; }); hidden = (s.hide ?? []).map(k => set[k]); hidden.forEach(m => { m.visible = false; }); // e.g. hide: ['painting'] once it has fallen
+  set.restore?.(); set.low = 1; set.snow?.forEach(m => { m.visible = !!s.snow; }); hidden.forEach(m => { m.visible = true; }); hidden = (s.hide ?? []).map(k => set[k]); hidden.forEach(m => { m.visible = false; }); // e.g. hide: ['painting'] once it has fallen
   const big = s.set === 'giant', e = big ? 46 : s.wideShadow ? 20 : 11; Object.assign(sun.shadow.camera, { left: -e, right: e, top: e, bottom: -e, near: 1, far: big ? 260 : 60 }); sun.shadow.camera.updateProjectionMatrix();
   const c = cur = { i, s, set, t: 0, T0: f0 / FPS, dur: (f1 - f0) / FPS, A: {}, crowd: [], once: new Set(), shake: s.shake ?? 0, flash: 0, dark: 0, lines: 0, cam: null, S: set, light: point, burst, lerp, E, sun, hemi, THREE };
   c.add = o => { scene.add(o); props.push(o); return o; }; // props live for one shot only
+  c.put = (parent, o) => { parent.add(o); props.push(o); return o; }; // same, attached to a head, hand or set
   c.w = (l, w) => wordT(l, w) - c.T0;
   c.ev = (t0, fn, id) => { const k = id ?? t0; if (c.t >= t0 && !c.once.has(k)) { c.once.add(k); fn(); } };
   c.k = (a, b, e = 'io') => E[e](Math.max(0, Math.min(1, (c.t - a) / (b - a))));
@@ -134,9 +136,9 @@ const CROWDS = {
 function step(render) {
   const c = cur, s = c.s, T = c.T0 + c.t;
   const line = TM.lines.findIndex(l => T >= l.start && T < l.end), L = TM.lines[line], env = L ? TM.env[Math.min(TM.env.length - 1, Math.floor(T * FPS))] ?? 0 : 0;
-  for (const n in c.A) c.A[n].talk = L && L.v === n && (n !== 'pip' || s.say) ? env : s.shout === n ? .9 : 0;
+  for (const n in c.A) c.A[n].talk = L && L.v === n && (n !== (EP.narr ?? 'pip') || s.say) ? env : s.shout === n ? .9 : 0;
   c.crowd.forEach(a => { a.talk = L?.v === 'crowd' ? env : 0; });
-  c.camAdd = [0, 0, 0]; s.run?.(c.t, c);
+  c.env = L ? env : 0; c.v = L?.v; s.run?.(c.t, c);
   for (const n in c.A) c.A[n].update(c.t, DT); c.crowd.forEach(a => a.update(c.t, DT)); c.set.tick?.(T, DT); c.set.hold?.(T, DT); stepParts(DT);
   const k = (s.ease ? E[s.ease] : E.io)(Math.min(1, c.t / Math.max(.1, s.camT ?? c.dur))), a = s.cam, b = s.to ?? a, q = c.cam ?? a.map((v, i) => lerp(v, b[i] ?? v, k)), big = s.set === 'giant' ? 10 : 1, mv = s.still ? 1 : big;
   const sh = c.shake * mv, n = (f, p) => Math.sin(T * f + p) * .6 + Math.sin(T * f * 1.7 + p * 2.3) * .4;
