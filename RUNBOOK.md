@@ -72,6 +72,7 @@ If Windsor reads work again, use `--tiktok` / `--youtube` with `get_data` result
 ### Weekly review (its own scheduled task)
 1. `python3 -I scripts/ops/competitors.py /mnt/project-files/research/creators.json records/competitors/DATE.json --previous LAST.json --ytdlp PATH`. If `creators.json` is missing, report that and do only steps 3-5.
 2. Read the top recent video of the 10 creators whose median views rose most: hook, length, theme. Add new creators to `creators.json` only with a working profile link and measured numbers.
+   `change_vs_last` compares the latest 15 videos, so for channels that post daily it mostly shows how new those videos are. Before calling a creator or theme rising, also check follower growth and which topics beat that channel's own median.
 3. Compare our groups in `records/performance.json`: median views, watch time, completion, follows per 1,000 views, and results by hour. Ignore a group with fewer than 5 videos.
 4. Change at most one or two things a week (hook, length, slot, theme) so the effect can be seen. Write them in `records/changes.md` with the date, the reason and the number to watch, and record how the last change did.
 5. Report what changed and why.
@@ -224,4 +225,4 @@ Hunter reported that @larpniverse also gave permission to use their "huss huss" 
 
 ## Sprout Town originals (since 2026-12-24)
 
-Hunter asked on 2026-12-24 for original animated stories beside authorized creator videos. **Sprout Town** is ToonSprout's own connected blocky 3D series (inventory `series: "Sprout Town"`, `category: "original"`). Season 1 is ep 1-8 (last one posts Jan 1); season 2 is ep 9-16 and takes the TikTok 12 PM ET slot from Jan 2, 2027, one a day (YouTube follows in order once it reaches ep 8). Post in order, one at a time, with the caption from inventory and the cover at `thumbnail_offset_ms`. The world, fixed character looks, writing rules and build steps are in `scripts/blocky/README.md`.
+Hunter asked on 2026-12-24 for original animated stories beside authorized creator videos. **Sprout Town** is ToonSprout's own connected blocky 3D series (inventory `series: "Sprout Town"`, `category: "original"`). Season 1 is ep 1-8 (last one posts Jan 1); season 2 is ep 9-16 and takes the TikTok 12 PM ET slot from Jan 2, 2027, one a day (YouTube follows in order once it reaches ep 8). **Season 3 test (from the 2026-12-27 review):** make 2 of its 8 episodes a "kid opens a business" story with the usual rule hook, so they can be compared with the other 6 (see `records/changes.md`). Post in order, one at a time, with the caption from inventory and the cover at `thumbnail_offset_ms`. The world, fixed character looks, writing rules and build steps are in `scripts/blocky/README.md`.
