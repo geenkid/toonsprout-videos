@@ -224,4 +224,4 @@ Hunter reported that @larpniverse also gave permission to use their "huss huss" 
 
 ## Sprout Town originals (since 2026-12-24)
 
-Hunter asked on 2026-12-24 for original animated stories beside authorized creator videos. **Sprout Town** is ToonSprout's own connected 8-episode blocky 3D series (inventory `series: "Sprout Town"`, `category: "original"`). Post in order, one at a time, with the caption from inventory and the cover at `thumbnail_offset_ms`. The world, fixed character looks, writing rules and build steps are in `scripts/blocky/README.md`.
+Hunter asked on 2026-12-24 for original animated stories beside authorized creator videos. **Sprout Town** is ToonSprout's own connected blocky 3D series (inventory `series: "Sprout Town"`, `category: "original"`). Season 1 is ep 1-8 (last one posts Jan 1); season 2 is ep 9-16 and takes the TikTok 12 PM ET slot from Jan 2, 2027, one a day (YouTube follows in order once it reaches ep 8). Post in order, one at a time, with the caption from inventory and the cover at `thumbnail_offset_ms`. The world, fixed character looks, writing rules and build steps are in `scripts/blocky/README.md`.
