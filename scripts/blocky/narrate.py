@@ -27,6 +27,9 @@ CAST = {
     "wren":  ("af_sky", 1.22, 0.98, 1.0),
     "mom":   ("af_bella", 1.10, 1.0, 1.0),
     "giant": ("am_onyx", 0.80, 1.05, 1.25),
+    "ash":   ("am_michael", 1.30, 1.0, 1.0),
+    "moe":   ("bm_george", 0.82, 1.05, 1.2),
+    "dot":   ("af_bella", 1.34, 0.95, 1.0),     # tiny girl on the leaf, narrates ep 16
     "crowd": ("af_nova", 1.15, 1.0, 1.0),
 }
 WEAK = {"a": "ɐ", "an": "ɐn", "the": "ðə", "to": "tə", "of": "əv", "and": "ænd", "in": "ɪn", "on": "ɔn", "at": "æt",

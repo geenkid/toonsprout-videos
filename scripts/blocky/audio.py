@@ -98,6 +98,10 @@ def sfx(n):
     if n == 'twinkle': return sfx('sparkle') * .6
     if n == 'step': return lp(noise(.1), 900) * dec(.1, 45) * 1.1
     if n == 'heal': return np.pad(sfx('sparkle'), (0, int(.4 * SR))) + sum(np.sin(2 * np.pi * hz(m) * T(len(sfx('sparkle')) / SR + .4)[:len(sfx('sparkle')) + int(.4 * SR)]) for m in (60, 64, 67)) * env(len(sfx('sparkle')) + int(.4 * SR), .2, .5) * .1
+    if n == 'freeze': d = .8; return hp(noise(d), 4500) * dec(d, 7) * .35 + np.pad(sfx('sparkle'), (0, max(0, int(d * SR) - len(sfx('sparkle')))))[:int(d * SR)] * .8 + sweep(1800, 600, d) * dec(d, 8) * .15
+    if n == 'wind': d = 2.6; return swell_noise(d, 300, 1100, .5) * 1.1
+    if n == 'sneeze': return np.concatenate([swell_noise(.3, 900, 4200, .85) * .7, (lp(noise(.9), 5200) * dec(.9, 7) * 1.3 + sweep(420, 90, .9, .4) * dec(.9, 6) * .7)])
+    if n == 'pluck': return sweep(180, 620, .16, .5) * env(int(.16 * SR), .002, .06) * .8 + lp(noise(.16), 900) * dec(.16, 30)
     raise KeyError(n)
 
 
@@ -116,6 +120,7 @@ MOODS = {  # bpm, chords (midi roots + quality), melody density, drums
     'spooky': (92, [(45, 'm'), (46, 'M'), (45, 'm'), (44, 'd')], .32, .35),
     'sad': (84, [(45, 'm'), (41, 'M'), (48, 'M'), (43, 'M')], .4, .12),
     'epic': (132, [(45, 'm'), (41, 'M'), (48, 'M'), (43, 'M')], .7, 1.2),
+    'tense': (120, [(45, 'm'), (44, 'd'), (41, 'M'), (40, 'M')], .4, .9),
     'warm': (104, [(41, 'M'), (43, 'M'), (45, 'm'), (48, 'M')], .6, .5),
 }
 Q = {'M': (0, 4, 7, 12), 'm': (0, 3, 7, 12), 'd': (0, 3, 6, 12)}

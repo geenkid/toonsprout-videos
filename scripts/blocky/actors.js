@@ -87,6 +87,16 @@ export const SPROUTS = {
   fern(g) { for (let i = 0; i < 6; i++) { const p = grp(g); p.rotation.y = i * 1.05; const b = box(p, 0.12, 0.05, 0.45, 0x55c14a, 0, 0.18, 0.2, 0.02); b.rotation.x = -0.6; } },
   sunflower(g) { stem(g, 0.38); const f = grp(g, 0, 0.5, 0); f.rotation.x = 1.0; petals(f, 11, 0.24, 0.12, 0.22, 0xffd21f, 0, 0.1); box(f, 0.32, 0.1, 0.32, 0x6b3f1c, 0, 0.03, 0, 0.05); },
   bonsai(g) { box(g, 0.12, 0.35, 0.12, 0x7a4b2a, 0, 0.17, 0, 0.04); box(g, 0.5, 0.2, 0.4, 0x3f9c46, 0.05, 0.42, 0, 0.09); box(g, 0.3, 0.18, 0.3, 0x55b85a, -0.08, 0.58, 0, 0.08); },
+  flame(g, s) {
+    const e = { emissive: 0xff6a10, emissiveIntensity: .9 }, k = s?.s ?? 1;
+    box(g, .62 * k, .5 * k, .5 * k, 0xff5a1f, 0, .2 * k, 0, .18, e); box(g, .4 * k, .62 * k, .4 * k, 0xff9a1f, .04, .42 * k, .03, .16, e).rotation.z = .16;
+    box(g, .24 * k, .55 * k, .26 * k, 0xffd84a, -.05, .5 * k, .1, .1, { emissive: 0xffb52e, emissiveIntensity: 1 }).rotation.z = -.14; box(g, .2 * k, .4 * k, .2 * k, 0xff5a1f, -.22 * k, .42 * k, 0, .08, e).rotation.z = .3; box(g, .16 * k, .34 * k, .16 * k, 0xff9a1f, .25 * k, .4 * k, 0, .07, e).rotation.z = -.35;
+  },
+  candle(g) { box(g, .16, .42, .16, 0xff9ad5, 0, .2, 0, .04); for (const y of [.1, .24]) box(g, .17, .05, .17, 0xffffff, 0, y, 0, .02); box(g, .13, .2, .13, 0xffb52e, 0, .52, 0, .06, { emissive: 0xffa020 }); },
+  rose(g) { stem(g, .4); box(g, .34, .28, .34, 0xe8304a, 0, .52, 0, .12); box(g, .22, .14, .22, 0xff6a80, 0, .68, 0, .06); },
+  pineapple(g) { box(g, .46, .62, .46, 0xf2b02a, 0, .33, 0, .18); for (let i = 0; i < 12; i++) box(g, .07, .07, .5, 0xc9801a, -.14 + (i % 3) * .14, .14 + Math.floor(i / 3) * .13, 0, .02); petals(g, 7, .1, .1, .34, 0x4caf3f, .7, 1.0); },
+  // Pip's leaf with somebody's town on it (season 2)
+  towntwig(g, s) { SPROUTS.twig(g); const l = box(g, .78, .07, .62, 0x6fe04a, .2, .72, 0, .035, { emissive: 0x2c7a12 }); l.name = 'leaf'; if (s?.town) { const t = s.town; t.scale.setScalar(.02); t.position.set(.2, .76, 0); g.add(t); } },
   berry(g) { stem(g, 0.24); [[0, .36, 0], [.14, .28, .05], [-.14, .3, .02], [.03, .26, .15]].forEach(([x, y, z]) => box(g, 0.17, 0.17, 0.17, 0x4666ff, x, y, z, 0.08)); },
 };
 export const CROWD_SPROUTS = ['tulip', 'mushroom', 'fern', 'sunflower', 'bonsai', 'berry', 'pepper', 'dandelion'];
@@ -242,7 +252,7 @@ export class Actor {
   setSprout(name, opt) {
     if (this.spName === name && !opt) return; this.spName = name; this.sprout.clear(); this.sprout.scale.setScalar(1); SPROUTS[name](this.sprout, opt);
   }
-  reset() { this.pose = null; this.anim = 'idle'; this.t0 = 0; this.expr = this.o.expr ?? 'neutral'; this.talk = 0; this.look = [0, 0]; this.phase = this.o.phase ?? 0; this.wob = 0; this.wv = 0; this.spin = 0; this.speed = 1; this.yaw = null; this.snap = true; this.root.visible = true; this.root.rotation.set(0, 0, 0); this.head.scale.setScalar(1); this.root.scale.setScalar(this.scale); this.sprout.visible = true; this.sprout.scale.setScalar(1); if (this.spName !== (this.o.sprout ?? 'none') || this.dirty) { this.dirty = false; this.spName = null; this.setSprout(this.o.sprout ?? 'none', this.o.sproutOpt); } }
+  reset() { this.pose = null; this.flat = 0; this.droop = 0; this.fix = null; this.anim = 'idle'; this.t0 = 0; this.expr = this.o.expr ?? 'neutral'; this.talk = 0; this.look = [0, 0]; this.phase = this.o.phase ?? 0; this.wob = 0; this.wv = 0; this.spin = 0; this.speed = 1; this.yaw = null; this.snap = true; this.root.visible = true; this.root.rotation.set(0, 0, 0); this.head.scale.setScalar(1); this.root.scale.setScalar(this.scale); this.sprout.visible = true; this.sprout.scale.setScalar(1); if (this.spName !== (this.o.sprout ?? 'none') || this.dirty) { this.dirty = false; this.spName = null; this.setSprout(this.o.sprout ?? 'none', this.o.sproutOpt); } }
   play(a, t) { if (a !== this.anim) { this.anim = a; this.t0 = t ?? this.now ?? 0; } return this; }
   f(e) { this.expr = e; return this; }
   at(x, z, y = 0) { this.root.position.set(x, y, z); return this; }
@@ -252,7 +262,7 @@ export class Actor {
     const tgt = { ...base, ...ANIMS[this.anim](this.anim === 'shock' ? t - this.t0 : T) };
     if (!this.pose || this.snap) { this.pose = tgt; this.snap = false; this.wx = 0; }
     else { const k = 1 - Math.exp(-dt * 20); for (const j in tgt) this.pose[j] += (tgt[j] - this.pose[j]) * k; }
-    const p = this.pose;
+    const p = this.fix ? { ...this.pose, ...this.fix } : this.pose; // fix: joints an episode sets by hand
     this.body.position.y = .5 + p.y; this.torso.rotation.set(p.lean, p.tw, p.roll);
     this.body.scale.set(1 - p.sq * .5, 1 + p.sq, 1 - p.sq * .5);
     this.head.rotation.set(p.hx + this.look[1] * .25, p.hy + this.look[0] * .5, p.hz);
@@ -260,7 +270,9 @@ export class Actor {
     // springy sprout: reacts to head motion
     const drive = p.hz + p.roll + p.y * .8 + p.hx * .5; const a = -90 * this.wob - 7 * this.wv + 420 * ((this.pd ?? drive) - drive); this.pd = drive;
     this.wv = Math.max(-9, Math.min(9, this.wv + a * dt)); this.wob = Math.max(-.6, Math.min(.6, this.wob + this.wv * dt));
-    this.sprout.rotation.set(this.wob * .5, this.spin, this.wob + S(t * 2.3 + this.phase) * .04);
+    if (this.spName === 'flame') this.sprout.scale.set(1 + S(t * 19 + this.phase) * .06, 1 + S(t * 23 + this.phase * 3) * .13, 1);
+    if (this.flat) this.sprout.scale.y = this.flat; // a flame going down
+    this.sprout.rotation.set(this.wob * .5 + (this.droop ?? 0), this.spin, this.wob + S(t * 2.3 + this.phase) * .04);
     const bl = ((t + this.phase * 1.7 + 1.1) % 3.1) < .1 && this.expr !== 'trance';
     this.face.draw(this.expr, this.talk, bl, this.look[0], this.look[1]);
   }
@@ -278,6 +290,9 @@ export const CASTING = {
   mail: { skin: 0xffd2a8, shirt: 0x3f7fe0, sash: 0x7a4b2a, pants: 0x27406e, hair: 0xc9862c, style: 'flat', hairH: .14, sprout: 'dandelion', scale: 1.12 },
   milkman: { skin: 0xf0b98e, shirt: 0xffffff, stripe: 0x7fd0ff, pants: 0xffffff, shoes: 0x2b5f9a, hair: 0x7fd0ff, style: 'flat', hairH: .14, sprout: 'tulip', sproutOpt: { c: 0xff5f7a }, scale: 1.12, brow: '#5a3a20' },
   grandma: { skin: 0xf2c6a4, shirt: 0x9bd46a, skirt: 0x5fa04a, pants: 0x6a5a5a, hair: 0xf2f2f2, style: 'puffs', sprout: 'mushroom', scale: .98, brow: '#bbb' },
+  ash: { skin: 0xd99a72, shirt: 0x4a4658, stripe: 0xff8a2f, pants: 0x2f2c3d, shoes: 0xff6a2f, hair: 0x2b2028, style: 'flat', sprout: 'flame', brow: '#1d1418', scale: .93 },
+  dot: { skin: 0xf0b088, shirt: 0xff7fb0, stripe: 0xffffff, pants: 0x4a78d8, shoes: 0xffffff, hair: 0xe0762c, style: 'puffs', sprout: 'none', lash: 1, brow: '#8a3f10', scale: .93 },
+  moe: { skin: 0xdcbfe0, shirt: 0x6f6a9c, stripe: 0x9a94c8, pants: 0x45416a, shoes: 0x2f2c48, sprout: 'none', brow: '#7a5a88', eye: '#3a2a5c', scale: 1, blush: 'rgba(200,90,170,.35)' },
   giant: { skin: 0xf6b184, shirt: 0x4fb4ff, pants: 0x2d5fa8, hair: 0x58b83e, style: 'mop', sprout: 'none', brow: '#2e6b1e', scale: 1, stripe: 0xffffff },
 };
 const pick = (r, a) => a[Math.floor(r() * a.length)];
