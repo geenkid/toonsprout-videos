@@ -3983,10 +3983,11 @@
     "sent_at": "2026-12-28T17:09:52.498Z"
    },
    "youtube": {
-    "status": "scheduled",
+    "status": "published",
     "via": "windsor",
     "video_id": "45ENduacfkk",
-    "due": "2026-12-29T12:00:00-05:00"
+    "due": "2026-12-29T12:00:00-05:00",
+    "link": "https://www.youtube.com/shorts/45ENduacfkk"
    }
   },
   {
@@ -4007,9 +4008,11 @@
    "category": "original",
    "render": "scripts/blocky/episodes/ep5.js",
    "tiktok": {
-    "status": "scheduled",
+    "status": "published",
     "buffer_post_id": "6b2da136bc1a406ff0caf2f0",
-    "due": "2026-12-29T12:00:00-05:00"
+    "due": "2026-12-29T12:00:00-05:00",
+    "link": "https://www.tiktok.com/@toonsprout0/video/7724774370677148958",
+    "sent_at": "2026-12-29T17:10:55.963Z"
    },
    "youtube": {
     "status": "rendered"
@@ -4364,9 +4367,11 @@
    "render": "repost.py --plain (scaled only, nothing added), 2026-12-24",
    "caption": "In this town, your future kid gets to visit you for one day 🥲 What would you ask them? 👇 #inthistown #roblox #robloxstory #animation #storytime\n🎬🔊 animation & voice: @toby.rblxx (used with permission)",
    "tiktok": {
-    "status": "scheduled",
+    "status": "published",
     "buffer_post_id": "6b2da7a79b795f9a8dd0ac8d",
-    "due": "2026-12-29T19:00:00-05:00"
+    "due": "2026-12-29T19:00:00-05:00",
+    "link": "https://www.tiktok.com/@toonsprout0/video/7724881211415481614",
+    "sent_at": "2026-12-30T00:05:32.422Z"
    }
   },
   {
@@ -4538,9 +4543,11 @@
    "render": "repost.py --plain (scaled only, nothing added), 2026-12-24",
    "caption": "In this town, we all live in a giant's bathroom sink 🚰 Would you move in? 👇 #inthistown #roblox #robloxstory #animation #storytime\n🎬🔊 animation & voice: @storytime_3d (used with permission)",
    "tiktok": {
-    "status": "scheduled",
+    "status": "published",
     "buffer_post_id": "6b2da86da2e993389514360e",
-    "due": "2026-12-28T21:00:00-05:00"
+    "due": "2026-12-28T21:00:00-05:00",
+    "link": "https://www.tiktok.com/@toonsprout0/video/7724540513835126029",
+    "sent_at": "2026-12-29T02:03:22.732Z"
    }
   },
   {
@@ -7153,5 +7160,6 @@
  "inventory_notes_2026_12_25_run": "7:43 PM ET run: Dec 25 posts confirmed: sprouttown-1 (12 PM) https://www.tiktok.com/@toonsprout0/video/7723288112884878605, @storiesbymarcus (7 PM) https://www.tiktok.com/@toonsprout0/video/7723396122567249183. @storytowntales is due 9 PM. No Buffer errors. Queue guard: 19 scheduled, 0 to move; all media URLs return 200; nothing new scheduled on TikTok because slots are full through Dec 31 7 PM (9 PM Dec 31 open, last original Jan 1 12 PM). YouTube: sprouttown-1 uploaded (gQeal4jtYYY), public Dec 26 12 PM; next is sprouttown-2 in the Dec 26 evening run. Followers 18 (0), likes 1,010 (+11). @larpniverse creature-steals-your-voice (7723024998843157773) has only 4 views after 24 h.",
  "inventory_notes_2026_12_26_run": "7:43 PM ET run: posts since the last run confirmed: @storytowntales (Dec 25 9 PM) 7723426983400574221, sprouttown-2 (12 PM) 7723659941382278413, @jexario (7 PM) 7723767532997315854; YouTube sprouttown-1 (gQeal4jtYYY) is public. @oddbloxx1 is due 9 PM. No Buffer errors. Queue guard: 16 scheduled, 0 to move; all media URLs return 200; nothing new scheduled on TikTok because slots are full through Dec 31 7 PM (9 PM Dec 31 open, last original Jan 1 12 PM). YouTube: sprouttown-2 uploaded (EFMkA6b3usg), public Dec 27 12 PM; next is sprouttown-3 in the Dec 27 evening run. Followers 18 (0), likes 1,020 (+10). Saved Buffer results are wrapped in a JSON list: write out [0].text before queue_guard.py or track.py, or track.py silently skips watch time.",
  "inventory_notes_2026_12_27_run": "7:43 PM ET run: confirmed @oddbloxx1 (Dec 26 9 PM) 7723798152423247118, sprouttown-3 (12 PM) 7724031028402195725, @zanetv1 (7 PM) 7724138477322849550; YouTube sprouttown-2 (EFMkA6b3usg) is public. @in.this.world.stories is due 9 PM. Queue guard: 13 scheduled, 0 to move. YouTube: sprouttown-3 uploaded (0MlGLCDi_y4), public Dec 28 12 PM; next is sprouttown-4 in the Dec 28 evening run. BLOCKED: Buffer upload_asset (create_post now takes media by asset id) answered 'requires additional permissions, reconnect the connector'. No new Buffer post can be made until Hunter reconnects Buffer; the 13 queued posts are not affected. Ready for Dec 31 9 PM: inthistownall-7719276168070860063 (on media, preflight OK, status rendered). Then sprouttown-9 from Jan 2 12 PM.",
- "inventory_notes_2026_12_28_run": "7:43 PM ET run: confirmed on TikTok @in.this.world.stories (Dec 27 9 PM) 7724169318484823309, sprouttown-4 (12 PM) 7724402913463864590, @capiostories (7 PM) 7724510008733420813; YouTube sprouttown-3 (0MlGLCDi_y4) is public. @storytime_3d is due 9 PM. Queue guard: 10 scheduled, 0 to move. YouTube: sprouttown-4 uploaded (45ENduacfkk), public Dec 29 12 PM; next is sprouttown-5 in the Dec 29 evening run. The dotted handle @in.this.world.stories tags the right account on TikTok, although Buffer previews it as @in. STILL BLOCKED: Buffer upload_asset needs Hunter to reconnect Buffer, so no new TikTok post can be made. Waiting: inthistownall-7719276168070860063 (Dec 31 9 PM), then sprouttown-9 from Jan 2 12 PM. The last queued TikTok post is Jan 1 12 PM. Followers 18, unchanged."
+ "inventory_notes_2026_12_28_run": "7:43 PM ET run: confirmed on TikTok @in.this.world.stories (Dec 27 9 PM) 7724169318484823309, sprouttown-4 (12 PM) 7724402913463864590, @capiostories (7 PM) 7724510008733420813; YouTube sprouttown-3 (0MlGLCDi_y4) is public. @storytime_3d is due 9 PM. Queue guard: 10 scheduled, 0 to move. YouTube: sprouttown-4 uploaded (45ENduacfkk), public Dec 29 12 PM; next is sprouttown-5 in the Dec 29 evening run. The dotted handle @in.this.world.stories tags the right account on TikTok, although Buffer previews it as @in. STILL BLOCKED: Buffer upload_asset needs Hunter to reconnect Buffer, so no new TikTok post can be made. Waiting: inthistownall-7719276168070860063 (Dec 31 9 PM), then sprouttown-9 from Jan 2 12 PM. The last queued TikTok post is Jan 1 12 PM. Followers 18, unchanged.",
+ "inventory_notes_2026_12_29_run": "7:43 PM ET run: confirmed on TikTok @storytime_3d (Dec 28 9 PM) 7724540513835126029, sprouttown-5 (12 PM) 7724774370677148958, @toby.rblxx (7 PM) 7724881211415481614; YouTube sprouttown-4 (45ENduacfkk) is public. @leostoryvault is due 9 PM. Queue guard: 7 scheduled, 0 to move. The dotted handle @toby.rblxx tags the right account on TikTok. BLOCKED: (1) Buffer upload_asset still needs Hunter to reconnect Buffer, so no new TikTok post can be made; last queued post is Jan 1 12 PM. Waiting: inthistownall-7719276168070860063 (Dec 31 9 PM), then sprouttown-9 from Jan 2 12 PM. (2) Windsor refused the sprouttown-5 YouTube upload: the free plan now says 1 upload a WEEK, reset Monday midnight Pacific. Next try: the Jan 4 evening run, sprouttown-5. Followers 18, unchanged."
 }

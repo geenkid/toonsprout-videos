@@ -52,7 +52,7 @@ Hunter (2026-12-24): "Use approved creator videos alongside original ToonSprout 
 
 ### YouTube through Windsor (free)
 Buffer's YouTube channel is locked because the plan allows 2 channels. Do not remove any Buffer channel. Upload with Windsor `youtube_upload_video` instead: account `120848`, `category_id` "1", `made_for_kids` false, `privacy_status` "private" and `publish_at` set to the slot. Files up to 100 MB.
-- Free plan: 1 upload a day, counted from midnight Pacific (3 AM ET). So each evening run uploads one episode for the next day's 12 PM slot. If the limit is already used, skip that day.
+- Free plan: 1 upload a WEEK since 2026-12-29 (it was 1 a day before), reset Monday midnight Pacific (3 AM ET). So the Monday evening run uploads the next episode for Tuesday 12 PM. Skip YouTube on the other days; never upgrade.
 - First check the public Shorts feed (below) and `youtube.video_id` in inventory, and never upload a title that is already there. After an upload error other than the daily limit, stop and report instead of retrying: a private upload can't be seen in the feed.
 - Store `"youtube": {"status": "scheduled", "via": "windsor", "video_id": ..., "due": ...}`.
 - Mark it `published` only when the video is in the public feed. If it is missing an hour after its time, report it and stop uploading.
