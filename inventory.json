@@ -4064,9 +4064,11 @@
    "category": "original",
    "render": "scripts/blocky/episodes/ep7.js",
    "tiktok": {
-    "status": "scheduled",
+    "status": "published",
     "buffer_post_id": "6b2da137bc1a406ff0caf2f3",
-    "due": "2026-12-31T12:00:00-05:00"
+    "due": "2026-12-31T12:00:00-05:00",
+    "link": "https://www.tiktok.com/@toonsprout0/video/7725517145374739726",
+    "sent_at": "2026-12-31T17:13:20.827Z"
    },
    "youtube": {
     "status": "rendered"
@@ -4447,9 +4449,11 @@
    "render": "repost.py --plain (scaled only, nothing added), 2026-12-24",
    "caption": "In this town, the monster learns one new thing every night... and last night it learned to open doors 🚪 Would you open yours? 👇 #inthistown #roblox #robloxstory #animation #storytime\n🎬🔊 animation & voice: @joeys.town (used with permission)",
    "tiktok": {
-    "status": "scheduled",
+    "status": "published",
     "buffer_post_id": "6b2da7a817c09749fe28fa3d",
-    "due": "2026-12-31T19:00:00-05:00"
+    "due": "2026-12-31T19:00:00-05:00",
+    "link": "https://www.tiktok.com/@toonsprout0/video/7725623640372317454",
+    "sent_at": "2027-01-01T00:07:13.480Z"
    }
   },
   {
@@ -4471,9 +4475,11 @@
    "render": "repost.py --plain (scaled only, nothing added), 2026-12-24",
    "caption": "In this town, everybody freezes for one minute at midnight. Last night, one kid didn't ⏰ Would you go outside? 👇 #inthistown #roblox #robloxstory #animation #storytime\n🎬🔊 animation & voice: @oddblockville (used with permission)",
    "tiktok": {
-    "status": "scheduled",
+    "status": "published",
     "buffer_post_id": "6b2da7a961e424a9f8c4adff",
-    "due": "2026-12-30T21:00:00-05:00"
+    "due": "2026-12-30T21:00:00-05:00",
+    "link": "https://www.tiktok.com/@toonsprout0/video/7725282895761345806",
+    "sent_at": "2026-12-31T02:04:29.275Z"
    }
   },
   {
@@ -7168,5 +7174,6 @@
  "inventory_notes_2026_12_27_run": "7:43 PM ET run: confirmed @oddbloxx1 (Dec 26 9 PM) 7723798152423247118, sprouttown-3 (12 PM) 7724031028402195725, @zanetv1 (7 PM) 7724138477322849550; YouTube sprouttown-2 (EFMkA6b3usg) is public. @in.this.world.stories is due 9 PM. Queue guard: 13 scheduled, 0 to move. YouTube: sprouttown-3 uploaded (0MlGLCDi_y4), public Dec 28 12 PM; next is sprouttown-4 in the Dec 28 evening run. BLOCKED: Buffer upload_asset (create_post now takes media by asset id) answered 'requires additional permissions, reconnect the connector'. No new Buffer post can be made until Hunter reconnects Buffer; the 13 queued posts are not affected. Ready for Dec 31 9 PM: inthistownall-7719276168070860063 (on media, preflight OK, status rendered). Then sprouttown-9 from Jan 2 12 PM.",
  "inventory_notes_2026_12_28_run": "7:43 PM ET run: confirmed on TikTok @in.this.world.stories (Dec 27 9 PM) 7724169318484823309, sprouttown-4 (12 PM) 7724402913463864590, @capiostories (7 PM) 7724510008733420813; YouTube sprouttown-3 (0MlGLCDi_y4) is public. @storytime_3d is due 9 PM. Queue guard: 10 scheduled, 0 to move. YouTube: sprouttown-4 uploaded (45ENduacfkk), public Dec 29 12 PM; next is sprouttown-5 in the Dec 29 evening run. The dotted handle @in.this.world.stories tags the right account on TikTok, although Buffer previews it as @in. STILL BLOCKED: Buffer upload_asset needs Hunter to reconnect Buffer, so no new TikTok post can be made. Waiting: inthistownall-7719276168070860063 (Dec 31 9 PM), then sprouttown-9 from Jan 2 12 PM. The last queued TikTok post is Jan 1 12 PM. Followers 18, unchanged.",
  "inventory_notes_2026_12_29_run": "7:43 PM ET run: confirmed on TikTok @storytime_3d (Dec 28 9 PM) 7724540513835126029, sprouttown-5 (12 PM) 7724774370677148958, @toby.rblxx (7 PM) 7724881211415481614; YouTube sprouttown-4 (45ENduacfkk) is public. @leostoryvault is due 9 PM. Queue guard: 7 scheduled, 0 to move. The dotted handle @toby.rblxx tags the right account on TikTok. BLOCKED: (1) Buffer upload_asset still needs Hunter to reconnect Buffer, so no new TikTok post can be made; last queued post is Jan 1 12 PM. Waiting: inthistownall-7719276168070860063 (Dec 31 9 PM), then sprouttown-9 from Jan 2 12 PM. (2) Windsor refused the sprouttown-5 YouTube upload: the free plan now says 1 upload a WEEK, reset Monday midnight Pacific. Next try: the Jan 4 evening run, sprouttown-5. Followers 18, unchanged.",
- "inventory_notes_2026_12_30_run": "7:43 PM ET run: confirmed on TikTok (Buffer status sent + public profile) @leostoryvault (Dec 29 9 PM) 7724911667418582286, sprouttown-6 (12 PM) 7725145703596526862, @elii.rbl (7 PM) 7725252619089759502. @oddblockville is due 9 PM. Queue guard: 4 scheduled, 0 to move. No YouTube post was due and none was tried (1 upload a week; next: sprouttown-5 in the Jan 4 evening run). STILL BLOCKED: Buffer upload_asset needs Hunter to reconnect Buffer, so nothing new was scheduled; last queued post is Jan 1 12 PM. Waiting: inthistownall-7719276168070860063 (Dec 31 9 PM), then sprouttown-9 from Jan 2 12 PM. Followers 17 (18 yesterday)."
+ "inventory_notes_2026_12_30_run": "7:43 PM ET run: confirmed on TikTok (Buffer status sent + public profile) @leostoryvault (Dec 29 9 PM) 7724911667418582286, sprouttown-6 (12 PM) 7725145703596526862, @elii.rbl (7 PM) 7725252619089759502. @oddblockville is due 9 PM. Queue guard: 4 scheduled, 0 to move. No YouTube post was due and none was tried (1 upload a week; next: sprouttown-5 in the Jan 4 evening run). STILL BLOCKED: Buffer upload_asset needs Hunter to reconnect Buffer, so nothing new was scheduled; last queued post is Jan 1 12 PM. Waiting: inthistownall-7719276168070860063 (Dec 31 9 PM), then sprouttown-9 from Jan 2 12 PM. Followers 17 (18 yesterday).",
+ "inventory_notes_2026_12_31_run": "7:43 PM ET run: confirmed on TikTok (Buffer status sent + public profile) @oddblockville (Dec 30 9 PM) 7725282895761345806, sprouttown-7 (12 PM) 7725517145374739726, @joeys.town (7 PM) 7725623640372317454. Queue guard: 1 scheduled (sprouttown-8, Jan 1 12 PM), 0 to move. No YouTube post was due and none was tried (next: sprouttown-5 in the Jan 4 evening run). STILL BLOCKED: Buffer upload_asset needs Hunter to reconnect Buffer, so nothing new was scheduled; the TikTok queue is empty after Jan 1 12 PM. The Dec 31 9 PM slot stays empty. Waiting: inthistownall-7719276168070860063 (next free 7 or 9 PM slot), then sprouttown-9 from Jan 2 12 PM. Followers 18 (17 yesterday)."
 }
